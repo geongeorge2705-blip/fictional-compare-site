@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+.cache/
+.turbo/
+coverage/
+.venv/
+__pycache__/
+*.pyc
+.opencode-audit-*.md

@@ -1,0 +1,80 @@
+name: Weekly Deep Update, GitHub Dataset Sync & Expansion
+
+on:
+  schedule:
+    # Runs automatically every Sunday at 04:00 UTC (GitHub Actions free tier)
+    - cron: "0 4 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  weekly-deep-update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run weekly deep live sync (20 characters 7d pageviews, spikes, AniList, HN)
+        run: npm run sync:weekly
+
+      - name: Sync 4 open-source GitHub datasets (superhero-api, starwars-api, fivethirtyeight, anime-offline-database)
+        run: npm run sync:github
+
+      - name: Regenerate programmatic sitemap snapshot
+        run: npm run sitemap
+
+      - name: Bump Service Worker cache version
+        run: npm run sw:bump -- "v$(date -u +%Y%m%d)"
+
+      - name: Validate schema, JSON-LD, hreflang & 1,720 characters
+        run: npm run validate
+
+      - name: Run full unit & HTTP integration tests
+        run: npm test
+
+      - name: Write Weekly Deep Update & Growth Report
+        env:
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+        run: |
+          set -euo pipefail
+          node -e '
+            const fs = require("fs");
+            const p = JSON.parse(fs.readFileSync("data/live-pulse.json","utf8"));
+            const g = JSON.parse(fs.readFileSync("data/github-enrichment.json","utf8"));
+            const lines = [
+              "## fictional Weekly Deep Update (" + p.date + ")",
+              "- **Tracked Characters Refreshed (7d Pageviews):** " + p.wikiLeaderboard.length,
+              "- **Open-Source GitHub Datasets Enriched:** " + g.enrichedCount + " characters across " + g.repos.filter(r=>r.status==="verified").length + "/" + g.repos.length + " repos",
+              "- **Top 5 Weekly Popularity Leaders:**",
+              ...p.wikiLeaderboard.slice(0, 5).map((c, i) => "  " + (i + 1) + ". **" + c.name + "** (" + c.universe + ") — " + c.views7d.toLocaleString() + " reads (" + (c.trendPct >= 0 ? "+" : "") + c.trendPct + "%)"),
+              "- **Top 3 Comic-Book Appearance Leaders (FiveThirtyEight):**",
+              ...g.topComicAppearances.slice(0, 3).map((c, i) => "  " + (i + 1) + ". **" + c.name + "** — " + c.appearances.toLocaleString() + " issues (debut " + c.debutYear + ")"),
+              "- **Next Weekly Deep Run:** `" + p.nextWeeklyDeepUtc + "`"
+            ];
+            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
+            console.log(lines.join("\n"));
+          '
+          if [ -n "${ALERT_WEBHOOK_URL:-}" ]; then
+            MSG=$(node -e 'const p=JSON.parse(require("fs").readFileSync("data/live-pulse.json","utf8")); const g=JSON.parse(require("fs").readFileSync("data/github-enrichment.json","utf8")); console.log(JSON.stringify({content:`fictional Weekly Deep Update (${p.date}): ${g.enrichedCount} GitHub-enriched chars | #1 7d Wiki: ${p.wikiLeaderboard[0]?.name||"n/a"} | https://fictional.cloud.run`}));')
+            curl -sf -X POST -H "Content-Type: application/json" -d "$MSG" "$ALERT_WEBHOOK_URL" || true
+          fi
+
+      - name: Commit weekly deep update
+        run: |
+          if [ -n "$(git status --porcelain data/live-pulse.json data/github-enrichment.json sw.js sitemap.xml)" ]; then
+            git config user.name "fictional-opencode-bot"
+            git config user.email "bot@fictional.cloud.run"
+            git add data/live-pulse.json data/github-enrichment.json sw.js sitemap.xml
+            git commit -m "feat(weekly): deep live & GitHub dataset update ($(date -u +%F))"
+            git push
+          else
+            echo "No weekly changes to commit."
+          fi

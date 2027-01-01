@@ -1,0 +1,5919 @@
+{
+  "version": "4.4.0",
+  "date": "2027-01-01",
+  "refreshedAt": "2027-01-01T14:35:19.131Z",
+  "enrichedCount": 403,
+  "repos": [
+    {
+      "repo": "akabab/superhero-api",
+      "url": "https://github.com/akabab/superhero-api",
+      "license": "MIT",
+      "status": "verified",
+      "totalRecords": 563,
+      "matchedCharacters": 312,
+      "provides": "Full names, publishers, first appearances, heights/weights, occupations, team affiliations"
+    },
+    {
+      "repo": "akabab/starwars-api",
+      "url": "https://github.com/akabab/starwars-api",
+      "license": "MIT",
+      "status": "verified",
+      "totalRecords": 87,
+      "matchedCharacters": 21,
+      "provides": "Star Wars homeworlds, species, and faction affiliations"
+    },
+    {
+      "repo": "fivethirtyeight/data",
+      "url": "https://github.com/fivethirtyeight/data/tree/master/comic-characters",
+      "license": "CC BY 4.0",
+      "status": "verified",
+      "totalRecords": 23272,
+      "matchedCharacters": 151,
+      "provides": "Historical Marvel & DC comic appearance counts and debut years"
+    },
+    {
+      "repo": "manami-project/anime-offline-database",
+      "url": "https://github.com/manami-project/anime-offline-database",
+      "license": "CC BY-SA 4.0",
+      "status": "verified",
+      "latestRelease": "2026-27",
+      "publishedAt": "2026-07-04T15:39:29Z",
+      "releaseUrl": "https://github.com/manami-project/anime-offline-database/releases/tag/2026-27",
+      "provides": "Cross-referenced MAL/AniList/AniDB/Kitsu anime catalog release tracker"
+    }
+  ],
+  "topComicAppearances": [
+    {
+      "name": "Spider-Man",
+      "universe": "Marvel",
+      "appearances": 4043,
+      "debutYear": 1962
+    },
+    {
+      "name": "Captain America",
+      "universe": "Marvel",
+      "appearances": 3360,
+      "debutYear": 1941
+    },
+    {
+      "name": "Batman",
+      "universe": "DC",
+      "appearances": 3093,
+      "debutYear": 1939
+    },
+    {
+      "name": "Wolverine",
+      "universe": "Marvel",
+      "appearances": 3061,
+      "debutYear": 1974
+    },
+    {
+      "name": "Iron Man",
+      "universe": "Marvel",
+      "appearances": 2961,
+      "debutYear": 1963
+    },
+    {
+      "name": "Superman",
+      "universe": "DC",
+      "appearances": 2496,
+      "debutYear": 1986
+    },
+    {
+      "name": "Thor",
+      "universe": "Marvel",
+      "appearances": 2258,
+      "debutYear": 1950
+    },
+    {
+      "name": "Hulk",
+      "universe": "Marvel",
+      "appearances": 2017,
+      "debutYear": 1962
+    },
+    {
+      "name": "Wonder Woman",
+      "universe": "DC",
+      "appearances": 1231,
+      "debutYear": 1941
+    },
+    {
+      "name": "Aquaman",
+      "universe": "DC",
+      "appearances": 1121,
+      "debutYear": 1941
+    },
+    {
+      "name": "Jean Grey",
+      "universe": "Marvel",
+      "appearances": 1107,
+      "debutYear": 1963
+    },
+    {
+      "name": "Vision",
+      "universe": "Marvel",
+      "appearances": 1007,
+      "debutYear": 1968
+    }
+  ],
+  "characters": {
+    "a-bomb": {
+      "name": "A-Bomb",
+      "fullName": "Richard Milhouse Jones",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Hulk Vol 2 #2 (April, 2008) (as A-Bomb)",
+      "placeOfBirth": "Scarsdale, Arizona",
+      "height": "203 cm",
+      "weight": "441 kg",
+      "occupation": "Musician, adventurer, author; formerly talk show host",
+      "groupAffiliation": "Hulk Family; Excelsior (sponsor), Avengers (honorary member); formerly partner of the Hulk, Captain America and Captain Marvel; Teen Brigade; ally of Rom",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "abe-sapien": {
+      "name": "Abe Sapien",
+      "fullName": "Abraham Sapien",
+      "publisher": "Dark Horse Comics",
+      "firstAppearance": "Hellboy: Seed of Destruction (1993)",
+      "placeOfBirth": null,
+      "height": "191 cm",
+      "weight": "65 kg",
+      "occupation": "Paranormal Investigator",
+      "groupAffiliation": "Bureau for Paranormal Research and Defense",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "abomination": {
+      "name": "Abomination",
+      "fullName": "Emil Blonsky",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Tales to Astonish #90",
+      "placeOfBirth": "Zagreb, Yugoslavia",
+      "height": "203 cm",
+      "weight": "441 kg",
+      "occupation": "Ex-Spy",
+      "groupAffiliation": "former member of the crew of the Andromeda Starship, ally of the Abominations and Forgotten",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "absorbing-man": {
+      "name": "Absorbing Man",
+      "fullName": "Carl Creel",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Daredevil #1 (April, 1964) (As Rocky Davis)",
+      "placeOfBirth": "New York City, New York",
+      "height": "193 cm",
+      "weight": "122 kg",
+      "occupation": "Professional criminal; former professional boxer",
+      "groupAffiliation": "Masters of Evil, Lethal Legion; formerly Worthy, Frightful Four: former agent of Loki and They Who Wield Power",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "adam-strange": {
+      "name": "Adam Strange",
+      "fullName": "Adam Strange",
+      "publisher": "DC Comics",
+      "firstAppearance": "Outsiders #6 (April, 1986)",
+      "placeOfBirth": "Chicago, Illinois",
+      "height": "185 cm",
+      "weight": "88 kg",
+      "occupation": "Adventurer, archaelogist, ambassador",
+      "groupAffiliation": "Omega Men, L.E.G.I.O.N., R.E.B.E.L.S., formerly Seven Soldiers of Victory",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 177,
+      "firstAppearanceDate": "1958, December",
+      "debutYear": 1958,
+      "comicStatus": "Living Characters"
+    },
+    "alan-scott": {
+      "name": "Alan Scott",
+      "fullName": "Alan Ladd Wellington Scott",
+      "publisher": "DC Comics",
+      "firstAppearance": "All-American Comics 16 (1940)",
+      "placeOfBirth": "Gotham City",
+      "height": "180 cm",
+      "weight": "90 kg",
+      "occupation": null,
+      "groupAffiliation": "Justice Society of America; Formerly Checkmate; the Sentinels of Magic; Formerly All-Star Squadron",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 969,
+      "firstAppearanceDate": "1940, July",
+      "debutYear": 1940,
+      "comicStatus": "Deceased Characters"
+    },
+    "alfred-pennyworth": {
+      "name": "Alfred Pennyworth",
+      "fullName": "Alfred Thaddeus Crane Pennyworth",
+      "publisher": "DC Comics",
+      "firstAppearance": "Batman #16 (April, 1943)",
+      "placeOfBirth": null,
+      "height": "178 cm",
+      "weight": "72 kg",
+      "occupation": "Butler; Caretaker, former Actor; Field Medic; Government Agent",
+      "groupAffiliation": "Batman Family, Outsiders",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 930,
+      "firstAppearanceDate": "1943, April",
+      "debutYear": 1943,
+      "comicStatus": "Living Characters"
+    },
+    "amazo": {
+      "name": "Amazo",
+      "fullName": null,
+      "publisher": "DC Comics",
+      "firstAppearance": "Brave and the Bold #30 (July, 1960)",
+      "placeOfBirth": null,
+      "height": "257 cm",
+      "weight": "173 kg",
+      "occupation": null,
+      "groupAffiliation": "Formerly the Secret Society of Super Villains",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 71,
+      "firstAppearanceDate": "1960, July",
+      "debutYear": 1960,
+      "comicStatus": "Living Characters"
+    },
+    "animal-man": {
+      "name": "Animal Man",
+      "fullName": "Bernhard Baker",
+      "publisher": "DC Comics",
+      "firstAppearance": "Strange Adventures #180 (September, 1965)",
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "83 kg",
+      "occupation": null,
+      "groupAffiliation": "Formerly Animal Masters, Forgotten Heroes, Justice League of America, Justice League Europe",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "annihilus": {
+      "name": "Annihilus",
+      "fullName": "Annihilus",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four Annual #6 (1968)",
+      "placeOfBirth": "Planet of Arthros, Sector 17A, Negative Zone",
+      "height": "180 cm",
+      "weight": "90 kg",
+      "occupation": "Conqueror, scavenger",
+      "groupAffiliation": "Sometime ally of Blastaar",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 125,
+      "firstAppearanceDate": "Nov-68",
+      "debutYear": 1968,
+      "comicStatus": "Living Characters"
+    },
+    "ant-man": {
+      "name": "Ant-Man",
+      "fullName": "Hank Pym",
+      "publisher": "Giant-Man",
+      "firstAppearance": "Tales to Astonish #27 (January, 1962) (as Hank Pym)  Tales to Astonish #35 (September, 1962) (as Ant-Man)",
+      "placeOfBirth": "Elmsford, New York",
+      "height": "211 cm",
+      "weight": "122 kg",
+      "occupation": "Adventurer, Biochemist, former manager of Avengers Compound",
+      "groupAffiliation": "Avengers Academy, Secret Avengers; formerly Mighty Avengers, Avengers (founding member), Defenders, Future Iron Man's Team",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "anti-monitor": {
+      "name": "Anti-Monitor",
+      "fullName": null,
+      "publisher": "DC Comics",
+      "firstAppearance": "Crisis on Infinite Earths #4",
+      "placeOfBirth": "Moon of Qward",
+      "height": "61.0 meters",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": "Sinestro Corps, Weaponers of Qward, Thunderers of Qward, Shadow Demons",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "anti-venom": {
+      "name": "Anti-Venom",
+      "fullName": "Eddie Brock",
+      "publisher": "Toxin",
+      "firstAppearance": "Amazing Spider-Man #569 (as Anti-Venom)",
+      "placeOfBirth": "San Francisco, California",
+      "height": "229 cm",
+      "weight": "358 kg",
+      "occupation": "Vigilante; former journalist for the Daily Globe",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "apocalypse": {
+      "name": "Apocalypse",
+      "fullName": "En Sabah Nur",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Factor #5 (June, 1986)",
+      "placeOfBirth": "Akkaba, Egypt",
+      "height": "213 cm",
+      "weight": "135 kg",
+      "occupation": "Student; formerly Conqueror; Scientist",
+      "groupAffiliation": "Clan Akkaba, employer of Apocalypse's Horsemen, Dark Riders, former employer of the Alliance of Evil, 198",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "aquaman": {
+      "name": "Aquaman",
+      "fullName": "Orin",
+      "publisher": "DC Comics",
+      "firstAppearance": "More Fun Comics #73 (November, 1941)",
+      "placeOfBirth": "Atlantis",
+      "height": "185 cm",
+      "weight": "146 kg",
+      "occupation": "Protector of the Seas and Oceans, King of Poseidonis",
+      "groupAffiliation": "Justice League, Aquaman Family, Atlantean Royal Family; formerly Black Lantern Corps, Justice League International, Justice League Detroit, U.N.",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 1121,
+      "firstAppearanceDate": "1941, November",
+      "debutYear": 1941,
+      "comicStatus": "Living Characters"
+    },
+    "archangel": {
+      "name": "Archangel",
+      "fullName": "Warren Kenneth Worthington III",
+      "publisher": "Angel",
+      "firstAppearance": "X-Men #1 (September, 1963)",
+      "placeOfBirth": "Centerport, Long Island, New York",
+      "height": "183 cm",
+      "weight": "68 kg",
+      "occupation": "Adventurer, Chairman & principal stockholder of Worthington Industries, Multi-Millionaire, Heir, former terrorist",
+      "groupAffiliation": "X-Men (founding member); X-Force; Mutantes Sans Fronti?res; Hellfire Club; formerly X-Club (founding member); Death's champions; Secret Defenders; X-Factor/X-Terminators (founding ",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "ares": {
+      "name": "Ares",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Thor #129",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "270 kg",
+      "occupation": null,
+      "groupAffiliation": "Avengers, Mighty Avengers, Olympic Pantheon; Warhawks",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 236,
+      "firstAppearanceDate": "Apr-49",
+      "debutYear": 1949,
+      "comicStatus": "Deceased Characters"
+    },
+    "atlas": {
+      "name": "Atlas",
+      "fullName": null,
+      "publisher": "DC Comics",
+      "firstAppearance": "Action Comics #121",
+      "placeOfBirth": "Crystal Mountain",
+      "height": "198 cm",
+      "weight": "126 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "aurora": {
+      "name": "Aurora",
+      "fullName": "Jeanne-Marie Beaubier",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #121 (1979)",
+      "placeOfBirth": "Montreal, Quebec, Canada",
+      "height": "180 cm",
+      "weight": "63 kg",
+      "occupation": "Adventurer; former terrorist, nun, history/geography teacher",
+      "groupAffiliation": "Alpha Flight, Alpha Flight (Space Program), Royal Canadian Mounted Police; formerly Weapon X, ally of the Havok's Brotherhood, Headbangers , Children of the Vault, X-Men (interim m",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "azrael": {
+      "name": "Azrael",
+      "fullName": "Michael Washington Lane",
+      "publisher": "DC Comics",
+      "firstAppearance": "Batman #672 (February, 2008)",
+      "placeOfBirth": "Gotham City",
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Former Police Officer, vigilante",
+      "groupAffiliation": "Order of St. Dumas; formerly Gotham City Police Department; Three Ghosts of Batman",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 37,
+      "firstAppearanceDate": "1985, April",
+      "debutYear": 1985,
+      "comicStatus": "Living Characters"
+    },
+    "bane": {
+      "name": "Bane",
+      "fullName": null,
+      "publisher": "DC Comics",
+      "firstAppearance": "Batman: Vengeance of Bane #1 (January, 1993)",
+      "placeOfBirth": null,
+      "height": "203 cm",
+      "weight": "180 kg",
+      "occupation": null,
+      "groupAffiliation": "Suicide Squad, The Secret Society of Super Villains",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 157,
+      "firstAppearanceDate": "1993, January",
+      "debutYear": 1993,
+      "comicStatus": "Living Characters"
+    },
+    "banshee": {
+      "name": "Banshee",
+      "fullName": "Sean Cassidy",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #28 (January, 1967)",
+      "placeOfBirth": "Cassidy Keep, Ireland",
+      "height": "183 cm",
+      "weight": "77 kg",
+      "occupation": "Currently founder and director of operation for X-Corps, formerly Adventurer and Headmaster at the Massachusetts Academy, in charge of Gener",
+      "groupAffiliation": "Currently X-Corps, formerly Generation X, Factor Three, X-Men",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "batman": {
+      "name": "Batman",
+      "fullName": "Bruce Wayne",
+      "publisher": "DC Comics",
+      "firstAppearance": "Detective Comics #27",
+      "placeOfBirth": "Crest Hill, Bristol Township; Gotham County",
+      "height": "188 cm",
+      "weight": "95 kg",
+      "occupation": "Businessman",
+      "groupAffiliation": "Batman Family, Batman Incorporated, Justice League, Outsiders, Wayne Enterprises, Club of Heroes, formerly White Lantern Corps, Sinestro Corps",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 3093,
+      "firstAppearanceDate": "1939, May",
+      "debutYear": 1939,
+      "comicStatus": "Living Characters"
+    },
+    "beast": {
+      "name": "Beast",
+      "fullName": "Henry Philip McCoy",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-MEN Vol. 1 #1, (in furry ape form) AMAZING ADVENTURES #11, (in current feline form) NEW X-MEN Vol. 1 #114",
+      "placeOfBirth": "Dunfee, Illinois",
+      "height": "180 cm",
+      "weight": "181 kg",
+      "occupation": "Biochemist, formerly Xavier Institute for Higher Learning science and math Instructor, mutant activist, college lecturer, researcher, profes",
+      "groupAffiliation": "Secret Avengers, S.W.O.R.D.; formerly X-Men (founding member); X-Club (founding member); Initiative; 198; X-Treme X-Men; Acolytes (while mind-controlled); Queen's Vengeance; X-Fact",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "beast-boy": {
+      "name": "Beast Boy",
+      "fullName": "Garfield Mark Logan",
+      "publisher": "DC Comics",
+      "firstAppearance": "Doom Patrol #99 (November, 1965)",
+      "placeOfBirth": null,
+      "height": "173 cm",
+      "weight": "68 kg",
+      "occupation": "Adventurer, Struggling Actor",
+      "groupAffiliation": "Teen Titans; former member of the original Doom Patrol, Titans West",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "beta-ray-bill": {
+      "name": "Beta Ray Bill",
+      "fullName": "Beta Ray Bill (translation of his Korbinite name)",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Thor #337",
+      "placeOfBirth": "Burning Galaxy",
+      "height": "201 cm",
+      "weight": "216 kg",
+      "occupation": "Guardian of the Korbinite race",
+      "groupAffiliation": "ally of the Asgardians, Thor Corps, Star Masters",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 153,
+      "firstAppearanceDate": "Nov-83",
+      "debutYear": 1983,
+      "comicStatus": "Living Characters"
+    },
+    "beyonder": {
+      "name": "Beyonder",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Marvel Super-Heroes Secret Wars #1",
+      "placeOfBirth": "Created in the Beyond",
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Former student",
+      "groupAffiliation": "Was once in a merged form with the Molecule Man but is no longer merged with him.",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 81,
+      "firstAppearanceDate": "May-84",
+      "debutYear": 1984,
+      "comicStatus": "Living Characters"
+    },
+    "big-barda": {
+      "name": "Big Barda",
+      "fullName": "Barda Free",
+      "publisher": "DC Comics",
+      "firstAppearance": "Mister Miracle (Volume 1) #4",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "135 kg",
+      "occupation": null,
+      "groupAffiliation": "Apocalypse, New Gods, Birds of Prey, formerly Female Furies, formerly Justice League of America",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 216,
+      "firstAppearanceDate": "1971, October",
+      "debutYear": 1971,
+      "comicStatus": "Deceased Characters"
+    },
+    "bishop": {
+      "name": "Bishop",
+      "fullName": "Lucas Bishop",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Uncanny X-Men #282 (November, 1991)",
+      "placeOfBirth": "A mutant relocation camp in an undisclosed location on an alternate 21st Century Earth",
+      "height": "198 cm",
+      "weight": "124 kg",
+      "occupation": "(current) Adventurer, (former) Commander in the XSE (Xavier's Security Enforcers)",
+      "groupAffiliation": "\"Clean City\"; formerly Stryfe; X-Men; X.S.E. (Storm's team); X-Treme X-Men; X.S.E. (Hecate'e's team); The Twelve",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "bizarro": {
+      "name": "Bizarro",
+      "fullName": "Bizarro",
+      "publisher": "DC Comics",
+      "firstAppearance": "Superboy Vol. 1 #68 (1958)",
+      "placeOfBirth": null,
+      "height": "191 cm",
+      "weight": "155 kg",
+      "occupation": null,
+      "groupAffiliation": "Superman Revenge Squad; Bizarros of Bizarro World; former associate of the Secret Society of Super-Villains; Joker League of Anarchy; former partner of Batzarro",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 96,
+      "firstAppearanceDate": "2000, September",
+      "debutYear": 2000,
+      "comicStatus": "Living Characters"
+    },
+    "black-adam": {
+      "name": "Black Adam",
+      "fullName": "Teth-Adam",
+      "publisher": "DC Comics",
+      "firstAppearance": "Marvel Family #1 (December, 1945)",
+      "placeOfBirth": "Kahndaq, Egypt",
+      "height": "191 cm",
+      "weight": "113 kg",
+      "occupation": null,
+      "groupAffiliation": "None; Formerly the Black Marvel Family, Society of Villains, Injustice Society, Justice Society of America",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "black-bolt": {
+      "name": "Black Bolt",
+      "fullName": "Blackagar Boltagon",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four #45 (December, 1965)",
+      "placeOfBirth": "Attilan, Atlantic Ocean",
+      "height": "188 cm",
+      "weight": "95 kg",
+      "occupation": "King of the Inhumans",
+      "groupAffiliation": "Universal Inhumans; Inhuman Royal Family; formerly Illuminati",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "black-canary": {
+      "name": "Black Canary",
+      "fullName": "Dinah Drake Lance",
+      "publisher": "DC Comics",
+      "firstAppearance": "Flash Comics #86 (August, 1947)",
+      "placeOfBirth": null,
+      "height": "165 cm",
+      "weight": "58 kg",
+      "occupation": "Florist, former private investigator",
+      "groupAffiliation": "Justice Society of America",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "black-cat": {
+      "name": "Black Cat",
+      "fullName": "Felicia Hardy",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #194 (July, 1979)",
+      "placeOfBirth": "Queens, New York",
+      "height": "178 cm",
+      "weight": "54 kg",
+      "occupation": "Cat burglar; Private investigator, founder of Cat's Eye Investigations.",
+      "groupAffiliation": "Formerly Heroes for Hire",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "black-lightning": {
+      "name": "Black Lightning",
+      "fullName": "Jefferson Pierce",
+      "publisher": "DC Comics",
+      "firstAppearance": "Black Lightning #1 (April 1977)",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "90 kg",
+      "occupation": "Crime Fighter, High School teacher, Former gold-medal-winning Olympic Decathlete, formerly Secretary of Education under Presidents Pete Ross",
+      "groupAffiliation": "Justice League of America (current), formerly Presidential Cabinet, The Outsiders (sporadically), Batman's Brother Eye attack group",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "black-manta": {
+      "name": "Black Manta",
+      "fullName": "David",
+      "publisher": "DC Comics",
+      "firstAppearance": "Aquaman #35 (August, 1967)",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "92 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 95,
+      "firstAppearanceDate": "1967, October",
+      "debutYear": 1967,
+      "comicStatus": "Living Characters"
+    },
+    "black-panther": {
+      "name": "Black Panther",
+      "fullName": "T'Challa",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four Vol. 1 #52 (1966)",
+      "placeOfBirth": "Wakanda, Africa",
+      "height": "183 cm",
+      "weight": "90 kg",
+      "occupation": "King and Chieftain of Wakanda, scientist; former school teacher",
+      "groupAffiliation": "Formerly Fantastic Four, Secret Avengers, Avengers, Pendragons, Queen's Vengeance, former Fantastic Force financier",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "black-widow": {
+      "name": "Black Widow",
+      "fullName": "Natasha Romanoff",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Tales of Suspense #52",
+      "placeOfBirth": null,
+      "height": "170 cm",
+      "weight": "59 kg",
+      "occupation": "Adventurer, Intelligence agent, former ballerina",
+      "groupAffiliation": "Secret Avengers; formerly Thunderbolts (as Yelena Belova), Nick Fury, Mighty Avengers, S.H.I.E.L.D., Avengers, Champions of Los Angeles, Lady Liberators, KGB, \"Marvel Knights\", par",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "blade": {
+      "name": "Blade",
+      "fullName": "Eric Brooks",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Tomb of Dracula Vol. 1 #10 (1973)",
+      "placeOfBirth": "Soho, London,England",
+      "height": "188 cm",
+      "weight": "97 kg",
+      "occupation": "Vampire hunter, former private investigator.",
+      "groupAffiliation": "Formerly Noah van Helsing's vampire hunters, Nightstalkers, Midnight Sons, the Nine, Quincy Harker's vampire hunters, Ogun Strong's vampire hunters, Bloodshadows gang",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "blink": {
+      "name": "Blink",
+      "fullName": "Clarice Ferguson",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Uncanny X-Men #317 (October, 1994)",
+      "placeOfBirth": "Bahamas",
+      "height": "165 cm",
+      "weight": "56 kg",
+      "occupation": "Adventurer, freedom fighter",
+      "groupAffiliation": "New Mutants; formerly X-Men, Selene's Inner Circle",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "blob": {
+      "name": "Blob",
+      "fullName": "Frederick J. Dukes",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #3 (1964)",
+      "placeOfBirth": "Lubbock, Texas",
+      "height": "178 cm",
+      "weight": "230 kg",
+      "occupation": "Former criminal, terrorist, government agent, carnival performer",
+      "groupAffiliation": "X-Cell, formerly X-Corps, Magneto's army, Brotherhood Of Evil Mutants, Freedom Force, Factor Three, former partner of Unus",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "boba-fett": {
+      "name": "Boba Fett",
+      "fullName": null,
+      "publisher": "George Lucas",
+      "firstAppearance": null,
+      "placeOfBirth": "Kamino",
+      "height": "183 cm",
+      "weight": "0 kg",
+      "occupation": "Bounty Hunter",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api",
+        "akabab/starwars-api"
+      ],
+      "homeworld": "kamino",
+      "species": "human",
+      "affiliations": [
+        "Confederacy of Independent Systems",
+        "Boba Fett's syndicate",
+        "Jabba Desilijic Tiure's criminal empire",
+        "Galactic Empire"
+      ]
+    },
+    "brainiac": {
+      "name": "Brainiac",
+      "fullName": "Vril Dox",
+      "publisher": "DC Comics",
+      "firstAppearance": "Action Comics #242 (July 1958)",
+      "placeOfBirth": null,
+      "height": "198 cm",
+      "weight": "135 kg",
+      "occupation": null,
+      "groupAffiliation": "Lex Luthor",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "brainiac-5": {
+      "name": "Brainiac 5",
+      "fullName": "Querl Dox",
+      "publisher": "DC Comics",
+      "firstAppearance": "Brainiac 5's primary invention is his personal force-shield generator. Brainiac 5 re-discovered the technical process behind original Brainiac's force-shield belt, which is capable of generating a virtually impervious field of protection. The belt must be",
+      "placeOfBirth": null,
+      "height": "170 cm",
+      "weight": "61 kg",
+      "occupation": null,
+      "groupAffiliation": "Legion of Super-Heroes",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "bullseye": {
+      "name": "Bullseye",
+      "fullName": "Lester",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Daredevil #131 (March, 1976)",
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "90 kg",
+      "occupation": "Assassin, professional criminal, former mercenary",
+      "groupAffiliation": "Formerly Dark Avengers, Thunderbolts, employee of Kingpin, Purple Man, Eric Slaughter, Mysterio; formerly US Army",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "bumblebee": {
+      "name": "Bumblebee",
+      "fullName": "Karen Beecher",
+      "publisher": "DC Comics",
+      "firstAppearance": "Teen Titans #45",
+      "placeOfBirth": null,
+      "height": "170 cm",
+      "weight": "59 kg",
+      "occupation": null,
+      "groupAffiliation": "Doom Patrol, S.T.A.R. Labs, Formerly Teen Titans",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "cable": {
+      "name": "Cable",
+      "fullName": "Nathan Summers",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "New Mutants #86 (as Cable)",
+      "placeOfBirth": "Unrevealed location in the 20th Century United States",
+      "height": "203 cm",
+      "weight": "158 kg",
+      "occupation": "(current) Adventurer, (former) freedom fighter, United States government agent, mercenary, combat instructor for X-Force",
+      "groupAffiliation": "X-Force, (former) X-Men, Clan Askani, Clan Chosen, Six Pack (formerly Wild Pack II)",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "cannonball": {
+      "name": "Cannonball",
+      "fullName": "Samuel Zachery Guthrie",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Marvel Graphic Novel #4 (1982)",
+      "placeOfBirth": "Cumberland County, Kentucky",
+      "height": "183 cm",
+      "weight": "81 kg",
+      "occupation": "Adventurer, peacekeeper, former student, mercenary, miner",
+      "groupAffiliation": "X-Men, formerly X.S.E., Mutant Liberation Front, X-Treme X-Men, X-Corporation, X-Force, New Mutants, Hellions, Hellfire Club",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "captain-america": {
+      "name": "Captain America",
+      "fullName": "Steve Rogers",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Captain America Comics #1 (March 1941)",
+      "placeOfBirth": "Manhattan, New York City, New York",
+      "height": "188 cm",
+      "weight": "108 kg",
+      "occupation": "Adventurer, federal official, intelligence operative; former soldier, Hydra agent, liaison between S.H.I.E.L.D. and the Avengers, police off",
+      "groupAffiliation": "Secret Avengers (Black OPS Unit Formerly,The Avengers, Secret Avengers (Civil War), New Avengers, formerly The Invaders, Secret Defenders The Redeemers; formerly partner of Bucky, ",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 3360,
+      "firstAppearanceDate": "Mar-41",
+      "debutYear": 1941,
+      "comicStatus": "Living Characters"
+    },
+    "captain-atom": {
+      "name": "Captain Atom",
+      "fullName": "Nathaniel Adam",
+      "publisher": "DC Comics",
+      "firstAppearance": "Captain Atom #1",
+      "placeOfBirth": null,
+      "height": "193 cm",
+      "weight": "90 kg",
+      "occupation": "Former Soldier",
+      "groupAffiliation": "Justice League, Extreme Justice, Super Buddies, Living Assault Weapons, Monarch's Army, United States Air Force",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "captain-britain": {
+      "name": "Captain Britain",
+      "fullName": "Brian Braddock",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Captain Britain #1 (October, 1976)",
+      "placeOfBirth": "Braddock Manor, England",
+      "height": "198 cm",
+      "weight": "116 kg",
+      "occupation": "Adventurer, formerly King of Otherworld, scientist",
+      "groupAffiliation": "Braddock Academy, Captain Britain Corps, MI-13; formerly Excalibur, Hellfire Club (London Branch), Secret Avengers, Court of Otherworld, Knights of Pendragon's ally, Future Iron Ma",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "captain-cold": {
+      "name": "Captain Cold",
+      "fullName": "Leonard Snart",
+      "publisher": "DC Comics",
+      "firstAppearance": "Flash Vol 4 #6 (April, 2012)",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Professional Criminal",
+      "groupAffiliation": "Justice League, Rogues; formerly Secret Society of Super-Villains, Injustice League",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "captain-marvel": {
+      "name": "Captain Marvel",
+      "fullName": "Carol Danvers",
+      "publisher": "Binary",
+      "firstAppearance": "Ms. Marvel #1",
+      "placeOfBirth": "Boston, Massachusetts",
+      "height": "180 cm",
+      "weight": "74 kg",
+      "occupation": "Former National Aeronautics and Space Administration security Chief, former magazine editor, former freelance writer, former military intell",
+      "groupAffiliation": "currently Avengers, former companion to the X-Men (as Carol Danvers), former member of the Starjammers (as Binary), Former Avenger (as Ms. Marvel)",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "carnage": {
+      "name": "Carnage",
+      "fullName": "Cletus Kasady",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #344 (February, 1991)",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "86 kg",
+      "occupation": null,
+      "groupAffiliation": "Maximum Carnage: (Carrion, Shriek, Demogoblin, Doppelganger)",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "catwoman": {
+      "name": "Catwoman",
+      "fullName": "Selina Kyle",
+      "publisher": "DC Comics",
+      "firstAppearance": "Detective Comics #569",
+      "placeOfBirth": "Gotham City",
+      "height": "175 cm",
+      "weight": "61 kg",
+      "occupation": "Thief",
+      "groupAffiliation": "Batman Family, Outsiders; formerly Birds of Prey, Injustice League, Secret Society of Super-Villains",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "chameleon": {
+      "name": "Chameleon",
+      "fullName": "Dmitri Anatoly Smerdyakov Kravinoff",
+      "publisher": "DC Comics",
+      "firstAppearance": "Amazing Spider-Man #1",
+      "placeOfBirth": "Russia",
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": "The Exterminators; formerly Sinister Six, Sinister Twelve",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "cheetah": {
+      "name": "Cheetah",
+      "fullName": "Priscilla Rich",
+      "publisher": "DC Comics",
+      "firstAppearance": "Wonder Woman Vol1 #6 (Fall 1943)",
+      "placeOfBirth": null,
+      "height": "163 cm",
+      "weight": "50 kg",
+      "occupation": null,
+      "groupAffiliation": "Villainy Inc",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "cloak": {
+      "name": "Cloak",
+      "fullName": "Tyrone Johnson",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Spectacular Spiderman #64",
+      "placeOfBirth": "South Boston, Massachusetts",
+      "height": "226 cm",
+      "weight": "70 kg",
+      "occupation": "Vigilante",
+      "groupAffiliation": "Cloak and Dagger, New Warriors, Marvel Knights",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "clock-king": {
+      "name": "Clock King",
+      "fullName": "William Tockman",
+      "publisher": "DC Comics",
+      "firstAppearance": "World's Finest #111 (August, 1960)",
+      "placeOfBirth": null,
+      "height": "178 cm",
+      "weight": "78 kg",
+      "occupation": null,
+      "groupAffiliation": "Clockwatchers, Justice League Antarctica, Suicide Squad, Time Foes",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "colossus": {
+      "name": "Colossus",
+      "fullName": "Piotr Nikolaievitch Rasputin",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Giant-Size X-Men #1 (May, 1975)",
+      "placeOfBirth": "Ust-Ordynski Collective, near Lake Baikal, Siberia, Russia",
+      "height": "226 cm",
+      "weight": "225 kg",
+      "occupation": "(current) Adventurer, student, (former) Artist",
+      "groupAffiliation": "X-Men; formerly Excalibur, Acolytes, Defender",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "cottonmouth": {
+      "name": "Cottonmouth",
+      "fullName": "Burchell Clemens",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Captain America #310 (October, 1985)",
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "99 kg",
+      "occupation": "Professional criminal",
+      "groupAffiliation": "Serpent Society",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "cyborg": {
+      "name": "Cyborg",
+      "fullName": "Victor Stone",
+      "publisher": "DC Comics",
+      "firstAppearance": "DC Comics Presents #26 (October, 1980)",
+      "placeOfBirth": "New York City, New York",
+      "height": "198 cm",
+      "weight": "173 kg",
+      "occupation": "Adventurer, Teen Titan",
+      "groupAffiliation": "Justice League; formerly Teen Titans, Titans, Titans East, New Teen Titans",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "cyborg-superman": {
+      "name": "Cyborg Superman",
+      "fullName": "Henry Henshaw",
+      "publisher": "DC Comics",
+      "firstAppearance": "Adventures of Superman #466 (May, 1990)",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": "Alpha Lantern Corps, Manhunters, Warworld, formerly Apokolips and Sinestro Corps",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "cyclops": {
+      "name": "Cyclops",
+      "fullName": "Scott Summers",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #1 (September, 1963)",
+      "placeOfBirth": "Anchorage, Alaska",
+      "height": "191 cm",
+      "weight": "88 kg",
+      "occupation": "Leader of mutant race, adventurer, headmaster, former student, radio announcer",
+      "groupAffiliation": "X-Men (leader, founding member); formerly X-Force (founder); Corsairs (squad leader); The Twelve; X-Factor/X-Terminators (founding member); 198",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "dagger": {
+      "name": "Dagger",
+      "fullName": "Tandy Bowen",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Spectacular Spiderman #64",
+      "placeOfBirth": "Shaker Heights, Ohio",
+      "height": "0 kg",
+      "weight": "52 kg",
+      "occupation": "Vigilante",
+      "groupAffiliation": "Cloak and Dagger, Defenders, League of Losers, Marvel Knights, New Warriors, Secret Avengers",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "daredevil": {
+      "name": "Daredevil",
+      "fullName": "Matt Murdock",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Daredevil #1 (April, 1964)",
+      "placeOfBirth": "New York City, New York",
+      "height": "183 cm",
+      "weight": "90 kg",
+      "occupation": "Adventurer, vigilante, Attorney at Law",
+      "groupAffiliation": "none; Formerly: partner of Black Widow (Natasha Romanoff), Defenders, S.H.I.E.L.D., Marvel Knights, Secret Avengers (Civil War), Hand leader.",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "darkhawk": {
+      "name": "Darkhawk",
+      "fullName": "Christopher Powell",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Darkhawk #1 (March, 1991)",
+      "placeOfBirth": "Queens, New York",
+      "height": "185 cm",
+      "weight": "81 kg",
+      "occupation": "Retired Superhero",
+      "groupAffiliation": "formerly Loners, New Warriors, Avengers West Coast (reservist), Secret Defenders (founder)",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "darkseid": {
+      "name": "Darkseid",
+      "fullName": "Uxas",
+      "publisher": "DC Comics",
+      "firstAppearance": "Superman's Pal Jimmy Olsen #134 (November 1970)",
+      "placeOfBirth": null,
+      "height": "267 cm",
+      "weight": "817 kg",
+      "occupation": "Dictator of Apokolips",
+      "groupAffiliation": "New Gods of Apokolips(ruler), Secret Society of Supervillains",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "darth-maul": {
+      "name": "Darth Maul",
+      "fullName": null,
+      "publisher": "George Lucas",
+      "firstAppearance": "Star Wars Episode I: The Phantom Menace (1999)",
+      "placeOfBirth": "Dathomir",
+      "height": "170 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api",
+        "akabab/starwars-api"
+      ],
+      "homeworld": "dathomir",
+      "species": "dathomirian zabrak",
+      "affiliations": [
+        "Nightbrothers",
+        "Sith",
+        "Cad Bane's group",
+        "Death Watch",
+        "Shadow Collective"
+      ]
+    },
+    "darth-vader": {
+      "name": "Darth Vader",
+      "fullName": "Anakin Skywalker",
+      "publisher": "George Lucas",
+      "firstAppearance": "Star Wars: Episode IV - A New Hope (1977)",
+      "placeOfBirth": "Tatooine",
+      "height": "198 cm",
+      "weight": "135 kg",
+      "occupation": "Sith Lord, Supreme Commander of the Imperial Fleet",
+      "groupAffiliation": "Sith, Galactic Empire",
+      "sources": [
+        "akabab/superhero-api",
+        "akabab/starwars-api"
+      ],
+      "homeworld": "tatooine",
+      "species": "human",
+      "affiliations": [
+        "501st Legion",
+        "Sith",
+        "Galactic Empire",
+        "Imperial High Command"
+      ]
+    },
+    "data": {
+      "name": "Data",
+      "fullName": "Data",
+      "publisher": "Star Trek",
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Lieutenant commander",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "dazzler": {
+      "name": "Dazzler",
+      "fullName": "Alison Blaire",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #130 (1980)",
+      "placeOfBirth": "Gardendale, Long Island, New York",
+      "height": "173 cm",
+      "weight": "52 kg",
+      "occupation": "Adventurer, singer, former actress, model, revolutionary",
+      "groupAffiliation": "Formerly Excalibur, X-Babies (guardian), Mojoverse Rebellion, X-Men, Cat's Laughing, Gladiators",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "deadman": {
+      "name": "Deadman",
+      "fullName": "Boston Brand",
+      "publisher": "DC Comics",
+      "firstAppearance": "Strange Adventures #205 (October, 1967)",
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "90 kg",
+      "occupation": "Wandering Spirit, Former Circus Aerialist",
+      "groupAffiliation": "White Lantern Corps, formerly Sentinels of Magic, Seven Soldiers of Victory, Justice League of Apostles",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "deadpool": {
+      "name": "Deadpool",
+      "fullName": "Wade Wilson",
+      "publisher": "Evil Deadpool",
+      "firstAppearance": "New Mutants #98 (February, 1991)",
+      "placeOfBirth": "Canada",
+      "height": "188 cm",
+      "weight": "95 kg",
+      "occupation": "Mercenary; former enforcer, government operative, sumo wrestler, soldier, assassin, anti-hero, others",
+      "groupAffiliation": "Thunderbolts (Strike Team), shares body with Agent Preston; formerly X-Force, Deadpool Corps, Agency X, S.H.I.E.L.D.; Code Red, Six Pack, One World Church, DP Inc., Weapon X, Weapo",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 500,
+      "firstAppearanceDate": "Feb-91",
+      "debutYear": 1991,
+      "comicStatus": "Living Characters"
+    },
+    "deadshot": {
+      "name": "Deadshot",
+      "fullName": "Floyd Lawton",
+      "publisher": "DC Comics",
+      "firstAppearance": "Batman #59 (June, 1950)",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "91 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "deathstroke": {
+      "name": "Deathstroke",
+      "fullName": "Slade Joseph Wilson",
+      "publisher": "DC Comics",
+      "firstAppearance": "New Teen Titans #2 (December, 1980)",
+      "placeOfBirth": null,
+      "height": "193 cm",
+      "weight": "101 kg",
+      "occupation": "Mercenary; Former Soldier, Big-Game Hunter",
+      "groupAffiliation": "The Society, Titans; Formerly Tartarus, The Injustice League",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "diamondback": {
+      "name": "Diamondback",
+      "fullName": "Willis Stryker",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Luke Cage, Hero for Hire#1 (1972)",
+      "placeOfBirth": null,
+      "height": "193 cm",
+      "weight": "90 kg",
+      "occupation": "Criminal",
+      "groupAffiliation": "Syndicate, formerly Bloods",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "doc-samson": {
+      "name": "Doc Samson",
+      "fullName": "Leonard Samson",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Incredible Hulk #141 (July, 1971)",
+      "placeOfBirth": "Tulsa, Oklahoma",
+      "height": "198 cm",
+      "weight": "171 kg",
+      "occupation": "Psychiatrist, teacher, adventurer, former special consultant to Gamma Base",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "doctor-doom": {
+      "name": "Doctor Doom",
+      "fullName": "Victor von Doom",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four #5 (July 1962)",
+      "placeOfBirth": "Haasenstadt, Latveria",
+      "height": "201 cm",
+      "weight": "187 kg",
+      "occupation": "Monarch",
+      "groupAffiliation": "Future Foundation; Formerly Cabal, Knights of the Atomic Table, Acts of Vengeance Prime Movers, partner of Namor, employer of the Terrible Trio, Fantastic Four (leader)",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "doctor-fate": {
+      "name": "Doctor Fate",
+      "fullName": "Kent Nelson",
+      "publisher": "DC Comics",
+      "firstAppearance": "More Fun Comics #55 (May, 1940)",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "89 kg",
+      "occupation": null,
+      "groupAffiliation": "Formerly All-Star Squadron, Justice Society of America, Justice League International, Black Lantern Corps",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "doctor-octopus": {
+      "name": "Doctor Octopus",
+      "fullName": "Otto Octavius",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #3 (July 1963)",
+      "placeOfBirth": "Schenectady, New York",
+      "height": "175 cm",
+      "weight": "110 kg",
+      "occupation": "Former atomic-research consultant, criminal mastermind",
+      "groupAffiliation": "Thunderbolts Army; Former leader of the Sinister Six and the Masters of Evil V; Former partner of Green Goblin",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "doctor-strange": {
+      "name": "Doctor Strange",
+      "fullName": "Stephen Strange",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Strange Tales #110 (July, 1963)",
+      "placeOfBirth": "Philadelphia, Pennsylvania",
+      "height": "188 cm",
+      "weight": "81 kg",
+      "occupation": "Sorcerer Supreme, retired neurosurgeon",
+      "groupAffiliation": "Defenders, underground Avengers; formerly the Order, Midnight Sons; former disciple of the Ancient One",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "domino": {
+      "name": "Domino",
+      "fullName": "Neena Thurman",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Force #8 (March, 1992)",
+      "placeOfBirth": "Project: Armageddon base, Everglades, Florida",
+      "height": "173 cm",
+      "weight": "54 kg",
+      "occupation": null,
+      "groupAffiliation": "X-Men; formerly X-Force; 198; X-Corporation; The Underground; X-Force; Six Pack",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "donatello": {
+      "name": "Donatello",
+      "fullName": null,
+      "publisher": "IDW Publishing",
+      "firstAppearance": "Teenage Mutant Ninja Turtles #1",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "doomsday": {
+      "name": "Doomsday",
+      "fullName": "Doomsday",
+      "publisher": "DC Comics",
+      "firstAppearance": "Superman: The Man of Steel #17 (Nov 1992)",
+      "placeOfBirth": "Krypton",
+      "height": "244 cm",
+      "weight": "412 kg",
+      "occupation": "Destroyer",
+      "groupAffiliation": "Secret Society of Super Villains, Suicide Squad, Apokolips",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "dormammu": {
+      "name": "Dormammu",
+      "fullName": "Dormammu",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Strange Tales #126 (1964)",
+      "placeOfBirth": "Faltine Dimension",
+      "height": "185 cm",
+      "weight": "0 kg",
+      "occupation": "Despot, conqueror",
+      "groupAffiliation": "Lords of the Splinter Realms, Lords of the Netherworlds; allied with Umar, Loki, Doctor Doom, Underchild, others",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 132,
+      "firstAppearanceDate": "Nov-64",
+      "debutYear": 1964,
+      "comicStatus": "Living Characters"
+    },
+    "ego": {
+      "name": "Ego",
+      "fullName": "Ego",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "THOR #132",
+      "placeOfBirth": "The Black Galaxy",
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Inapplicable",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 53,
+      "firstAppearanceDate": "Sep-66",
+      "debutYear": 1966,
+      "comicStatus": "Living Characters"
+    },
+    "electro": {
+      "name": "Electro",
+      "fullName": "Maxwell Dillon",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #9 (1964)",
+      "placeOfBirth": null,
+      "height": "180 cm",
+      "weight": "74 kg",
+      "occupation": "Professional criminal",
+      "groupAffiliation": "Sinister Six formerly Emissaries of Evil, Frightful Four and Sinister Twelve",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "elektra": {
+      "name": "Elektra",
+      "fullName": "Elektra Natchios",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Daredevil #168",
+      "placeOfBirth": null,
+      "height": "175 cm",
+      "weight": "59 kg",
+      "occupation": "Assassin, adventurer, mercenary, former student, dancer",
+      "groupAffiliation": "S.H.I.E.L.D.; formerly Thunderbolts, Hand, Chaste, Heroes For Hire, Code Red, partner of Daredevil and Deadpool",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "elongated-man": {
+      "name": "Elongated Man",
+      "fullName": "Ralph Dibny",
+      "publisher": "DC Comics",
+      "firstAppearance": "Flash #112 (1960)",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "80 kg",
+      "occupation": "Detective",
+      "groupAffiliation": "Justice League of America, Justice League Europe, Super Buddies, Outsiders, Croatoans, Black Lantern Corps",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "emma-frost": {
+      "name": "Emma Frost",
+      "fullName": "Emma Frost",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "UNCANNY X-MEN #132",
+      "placeOfBirth": "Boston, Massachusetts",
+      "height": "178 cm",
+      "weight": "65 kg",
+      "occupation": null,
+      "groupAffiliation": "Active member of the X-Men, Instructor for Generation X, The Inner Circle of the Hellfire Club",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 880,
+      "firstAppearanceDate": "Jan-80",
+      "debutYear": 1980,
+      "comicStatus": "Living Characters"
+    },
+    "enchantress": {
+      "name": "Enchantress",
+      "fullName": "June Moone",
+      "publisher": "DC Comics",
+      "firstAppearance": "Strange Adventures #187",
+      "placeOfBirth": null,
+      "height": "168 cm",
+      "weight": "57 kg",
+      "occupation": "Artist; Magician",
+      "groupAffiliation": "Forgotten Villains, Sentinels of Magic, Shadowpact, Suicide Squad",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "ethan-hunt": {
+      "name": "Ethan Hunt",
+      "fullName": "Ethan Hunt",
+      "publisher": null,
+      "firstAppearance": null,
+      "placeOfBirth": "Madison, Wisconsin, United States of America",
+      "height": "168 cm",
+      "weight": "0 kg",
+      "occupation": "IMF Agent, Training Officer (former), Field Agent, Field Team Leader",
+      "groupAffiliation": "Formerly: United States Army",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "etrigan": {
+      "name": "Etrigan",
+      "fullName": "Jason Blood",
+      "publisher": "DC Comics",
+      "firstAppearance": "Demon #1 (September, 1972)",
+      "placeOfBirth": "Hell",
+      "height": "193 cm",
+      "weight": "203 kg",
+      "occupation": null,
+      "groupAffiliation": "Formerly Justice League of America, Spirit Squad",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 311,
+      "firstAppearanceDate": "1972, September",
+      "debutYear": 1972,
+      "comicStatus": "Living Characters"
+    },
+    "falcon": {
+      "name": "Falcon",
+      "fullName": "Sam Wilson",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Captain America #117 (September, 1969)",
+      "placeOfBirth": "New York, New York",
+      "height": "188 cm",
+      "weight": "108 kg",
+      "occupation": "Crimefighter, (former) freelance artist",
+      "groupAffiliation": "Mighty Avengers, Avengers, S.H.I.E.L.D.; partner of Redwing; formerly Heroes For Hire, partner of Captain America, Secret Avengers, S.H.I.E.L.D. Super-Agents (leader), Defenders, a",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "fin-fang-foom": {
+      "name": "Fin Fang Foom",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "975 cm",
+      "weight": "18 tons",
+      "occupation": null,
+      "groupAffiliation": "Affiliation \"Fin Fang Four,\" former ally of the Mandarin, pawn of Doctor Vault, member of starship crew",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 69,
+      "firstAppearanceDate": "Oct-61",
+      "debutYear": 1961,
+      "comicStatus": "Living Characters"
+    },
+    "firelord": {
+      "name": "Firelord",
+      "fullName": "Pyreus Kril",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "THOR Vol. 1 #225",
+      "placeOfBirth": "Xander, planet in Tranta System, Andromeda Galaxy",
+      "height": "193 cm",
+      "weight": "99 kg",
+      "occupation": "Former starship captain, former herald of Galactus",
+      "groupAffiliation": "Formerly Nova Corps, Guardians of the Galaxy (in an alternate future)",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "firestorm": {
+      "name": "Firestorm",
+      "fullName": "Ronald Raymond",
+      "publisher": "DC Comics",
+      "firstAppearance": "Firestorm #1 (March, 1978)",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "91 kg",
+      "occupation": "Adventurer; former employee of Bun 'n Run",
+      "groupAffiliation": "Firestorm Matrix, Justice League,formerly Black Lantern Corps, Power Company, White Lantern Corps",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "forge": {
+      "name": "Forge",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Uncanny X-Men #184",
+      "placeOfBirth": "Unrevealed, presumably in the American West",
+      "height": "183 cm",
+      "weight": "81 kg",
+      "occupation": "Inventor working for the U.S. government, former soldier",
+      "groupAffiliation": "X-Factor",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 276,
+      "firstAppearanceDate": "Aug-84",
+      "debutYear": 1984,
+      "comicStatus": "Living Characters"
+    },
+    "franklin-richards": {
+      "name": "Franklin Richards",
+      "fullName": "Franklin  Richards",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four Annual #6",
+      "placeOfBirth": "New York, New York",
+      "height": "142 cm",
+      "weight": "45 kg",
+      "occupation": "Student",
+      "groupAffiliation": "Future Foundation; formerly Power Pack, Generation X, Daydreamers",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 473,
+      "firstAppearanceDate": "Nov-68",
+      "debutYear": 1968,
+      "comicStatus": "Living Characters"
+    },
+    "frenzy": {
+      "name": "Frenzy",
+      "fullName": "Joanna Cargill",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Factor Vol 1 #4",
+      "placeOfBirth": null,
+      "height": "211 cm",
+      "weight": "104 kg",
+      "occupation": "Mercenary",
+      "groupAffiliation": "Acolytes, formerly Alliance of Evil; temporarily X-Men while controlled by Jean Grey, Femizons",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "galactus": {
+      "name": "Galactus",
+      "fullName": "Galan",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four #48 (March 1966)",
+      "placeOfBirth": "(Galan) Taa; (Galactus) the Cosmic Egg",
+      "height": "876 cm",
+      "weight": "16 tons",
+      "occupation": "Planet Devourer, Third Force of the Universe - balance between Eternity and Death, Nullifying Abraxas' Influence on the Multiverse, Third Fa",
+      "groupAffiliation": "Heralds of Galactus; formerly God Squad",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 390,
+      "firstAppearanceDate": "Mar-66",
+      "debutYear": 1966,
+      "comicStatus": "Living Characters"
+    },
+    "gambit": {
+      "name": "Gambit",
+      "fullName": "Remy Etienne LeBeau",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "(as Gambit) Uncanny X-Men #266 (1990), (as Death) X-Men #184 (2006)",
+      "placeOfBirth": "New Orleans, Louisiana",
+      "height": "185 cm",
+      "weight": "81 kg",
+      "occupation": "Jean Grey School for Higher Learning, Salem Center, Westchester County, New York; formerly Utopia, San Francisco Bay, California; Xavier Ins",
+      "groupAffiliation": "X-Men (Team Wolverine); formerly Marauders, Horsemen of Apocalypse, Chevaliers, X-Treme X-Men, Thieves & Unified Guild's of New Orleans, Crimson Pirates",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "gamora": {
+      "name": "Gamora",
+      "fullName": "Gamora Zen Whoberi Ben Titan",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Strange Tales #180 (June, 1975)",
+      "placeOfBirth": "Planet Zen Whoberi, Silican System, Milky Way",
+      "height": "183 cm",
+      "weight": "77 kg",
+      "occupation": "Assassin, mercenary, adventurer",
+      "groupAffiliation": "Guardians of the Galaxy ; formerly Phalanx's Selects, Graces (Leader), Infinity Watch ; United Front ; former minion of Thanos; ally of Adam Warlock and Pip the Troll",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 218,
+      "firstAppearanceDate": "Jun-75",
+      "debutYear": 1975,
+      "comicStatus": "Living Characters"
+    },
+    "general-zod": {
+      "name": "General Zod",
+      "fullName": "Dru-Zod",
+      "publisher": "DC Comics",
+      "firstAppearance": "Action Comics #845",
+      "placeOfBirth": "Krypton",
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": "Phantom Zone criminals; former member of the Kryptonian Defense Council",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "ghost-rider": {
+      "name": "Ghost Rider",
+      "fullName": "Johnny Blaze",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Marvel Spotlight #5 (August, 1972)",
+      "placeOfBirth": "Waukegan, Illinois",
+      "height": "188 cm",
+      "weight": "99 kg",
+      "occupation": "Former stunt motorcyclist",
+      "groupAffiliation": "Quentin Carnival Formerly Midnight Sons, Legion of Monsters, The Champions",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "giganta": {
+      "name": "Giganta",
+      "fullName": "Doris Zuel",
+      "publisher": "DC Comics",
+      "firstAppearance": "Wonder Woman (Volume 1) #9 (1944)",
+      "placeOfBirth": null,
+      "height": "62.5 meters",
+      "weight": "630 kg",
+      "occupation": "Criminal, former Scientist, Professor at Ivy University",
+      "groupAffiliation": "The Injustice League, formerly The Society, Villainy, Inc., The Legion of Doom",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "gladiator": {
+      "name": "Gladiator",
+      "fullName": "Kallark",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men Vol 1 #107 October, 1977",
+      "placeOfBirth": null,
+      "height": "198 cm",
+      "weight": "268 kg",
+      "occupation": "Majestor of the Shi'ar Empire; Former Praetor of the Imperial Guard; possibly former Herald of Galactus",
+      "groupAffiliation": "Galactic Council, Annihilators; formerly Imperial Guard; possibly Heralds of Galactus",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "godzilla": {
+      "name": "Godzilla",
+      "fullName": "Gojira",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Godzilla (1954)",
+      "placeOfBirth": null,
+      "height": "108.0 meters",
+      "weight": "90,000 tons",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 33,
+      "firstAppearanceDate": "Aug-77",
+      "debutYear": 1977,
+      "comicStatus": "Deceased Characters"
+    },
+    "goku": {
+      "name": "Goku",
+      "fullName": "Kakarot",
+      "publisher": "Shueisha",
+      "firstAppearance": "Dragon Ball #1",
+      "placeOfBirth": null,
+      "height": "175 cm",
+      "weight": "62 kg",
+      "occupation": null,
+      "groupAffiliation": "Saiyajin, Son family, Z-Fighters",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "gorilla-grodd": {
+      "name": "Gorilla Grodd",
+      "fullName": "Grodd",
+      "publisher": "DC Comics",
+      "firstAppearance": "Flash #106 (May, 1959)",
+      "placeOfBirth": null,
+      "height": "198 cm",
+      "weight": "270 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 179,
+      "firstAppearanceDate": "1959, May",
+      "debutYear": 1959,
+      "comicStatus": "Living Characters"
+    },
+    "green-arrow": {
+      "name": "Green Arrow",
+      "fullName": "Oliver Queen",
+      "publisher": "DC Comics",
+      "firstAppearance": "More Fun Comics #73 (November 1941)",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "88 kg",
+      "occupation": "Professional Crime-fighter; Multi-Billionaire",
+      "groupAffiliation": "Justice League Reserve, Connor Hawke, Mia Dearden,  Arsenal, Green Arrows of the World, Black Canary, Green Lantern Hal Jordan, Shado, Eddie Fyers, Justice League Elite, Seven Sold",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "green-goblin": {
+      "name": "Green Goblin",
+      "fullName": "Norman Osborn",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #14 (July, 1964)",
+      "placeOfBirth": "Hartford, Connecticut",
+      "height": "180 cm",
+      "weight": "83 kg",
+      "occupation": "Professional criminal, owner and president of Osborn Industries",
+      "groupAffiliation": "H.A.M.M.E.R., leader of the Dark Avengers; formerly Thunderbolts, The Cabal; Former leader of the Sinister Twelve, partner of Mendell Stromm, Crime Master, employer of the Enforcer",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "groot": {
+      "name": "Groot",
+      "fullName": "Groot",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Tales to Astonish #13 (November, 1960)",
+      "placeOfBirth": null,
+      "height": "701 cm",
+      "weight": "4 tons",
+      "occupation": null,
+      "groupAffiliation": "Guardians of the Galaxy, Unnamed Kree covert ops team, formerly Galactic Council, Howling Commandos",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 92,
+      "firstAppearanceDate": "Nov-60",
+      "debutYear": 1960,
+      "comicStatus": "Living Characters"
+    },
+    "han-solo": {
+      "name": "Han Solo",
+      "fullName": "Han Solo",
+      "publisher": "George Lucas",
+      "firstAppearance": "Star Wars: Episode IV - A New Hope (1977)",
+      "placeOfBirth": "Corellia",
+      "height": "183 cm",
+      "weight": "79 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api",
+        "akabab/starwars-api"
+      ],
+      "homeworld": "corellia",
+      "species": "human",
+      "affiliations": [
+        "Galactic Empire",
+        "Jabba Desilijic Tiure's criminal empire",
+        "Alliance to Restore the Republic",
+        "Leia Organa's team",
+        "Endor strike team"
+      ]
+    },
+    "harley-quinn": {
+      "name": "Harley Quinn",
+      "fullName": "Harley Quinn",
+      "publisher": "DC Comics",
+      "firstAppearance": "Batman: Harley Quinn (October, 1999)",
+      "placeOfBirth": null,
+      "height": "170 cm",
+      "weight": "63 kg",
+      "occupation": "Psychiatrist",
+      "groupAffiliation": "Formerly The Quintets, The Joker, Poison Ivy, Secret Six",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "harry-potter": {
+      "name": "Harry Potter",
+      "fullName": "Harry James Potter",
+      "publisher": "J. K. Rowling",
+      "firstAppearance": "Harry Potter and the Philosopher's Stone",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Head of the Department of Magical Law Enforcement[",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "havok": {
+      "name": "Havok",
+      "fullName": "Alexander Summers",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-MEN #58",
+      "placeOfBirth": "Honolulu, Hawaii",
+      "height": "183 cm",
+      "weight": "79 kg",
+      "occupation": "Currently Adventurer, formerly Graduate student in geophysics",
+      "groupAffiliation": "Uncanny Avengers; formerly X-Men, Starjammers, X-Factor Investigations, Six , Brotherhood, X-Factor, Dark Descendants, Genoshan Magistrates, Defenders for a Day",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "hawkeye": {
+      "name": "Hawkeye",
+      "fullName": "Clint Barton",
+      "publisher": "Goliath",
+      "firstAppearance": "Tales of Suspense #57 (September, 1964)",
+      "placeOfBirth": "Waverly, Iowa",
+      "height": "191 cm",
+      "weight": "104 kg",
+      "occupation": "Adventurer",
+      "groupAffiliation": "Avengers, Thunderbolts, Avengers West Coast, Great Lakes Avengers, Shadows, Chain Gang, former partner of the Black Widow",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "hawkgirl": {
+      "name": "Hawkgirl",
+      "fullName": "Kendra Saunders",
+      "publisher": "DC Comics",
+      "firstAppearance": "JSA Secret Files #1 (August 1999)",
+      "placeOfBirth": null,
+      "height": "175 cm",
+      "weight": "61 kg",
+      "occupation": "Adventurer, Film School Student, Temp Curator of the Stonechat Museum",
+      "groupAffiliation": "Justice League of America, formerly a member of the JSA, Birds of Prey",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "heat-wave": {
+      "name": "Heat Wave",
+      "fullName": "Mick Rory",
+      "publisher": "DC Comics",
+      "firstAppearance": "Flash #140 (November, 1963)",
+      "placeOfBirth": null,
+      "height": "180 cm",
+      "weight": "81 kg",
+      "occupation": "Professional Criminal",
+      "groupAffiliation": "Rogues; formerly Secret Society of Super-Villains, Legion of Doom",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "hela": {
+      "name": "Hela",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Journey into Mystery #102",
+      "placeOfBirth": null,
+      "height": "213 cm",
+      "weight": "225 kg",
+      "occupation": "Asgardian Goddess of Death, former Ruler of Hel and Niffleheim",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 170,
+      "firstAppearanceDate": "Mar-64",
+      "debutYear": 1964,
+      "comicStatus": "Deceased Characters"
+    },
+    "hellboy": {
+      "name": "Hellboy",
+      "fullName": "Anung Un Rama",
+      "publisher": "Dark Horse Comics",
+      "firstAppearance": "Dime Press #4 (May 1, 1993)",
+      "placeOfBirth": null,
+      "height": "259 cm",
+      "weight": "158 kg",
+      "occupation": null,
+      "groupAffiliation": "Abe Sapien, Liz Sherman, Roger the Homunculus, Savage Dragon, the Goon, Batman, Starman, Ghost, Painkiller Jane, Lobster Johnson, Torch of Liberty",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "hercules": {
+      "name": "Hercules",
+      "fullName": "Heracles",
+      "publisher": "Marvel Comics",
+      "firstAppearance": null,
+      "placeOfBirth": "Thebes, Greece",
+      "height": "196 cm",
+      "weight": "146 kg",
+      "occupation": "Adventurer, Olympian God of Strength and Labor, later Olympian God of Heroes",
+      "groupAffiliation": "Formerly God Squad, Council of Godheads, Olympia Corp., Mighty Avengers, Renegades, Secret Avengers, Avengers, Champions of Los Angeles, Defenders, Heroes for Hire, Damage Control,",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 725,
+      "firstAppearanceDate": "Oct-65",
+      "debutYear": 1965,
+      "comicStatus": "Living Characters"
+    },
+    "hit-girl": {
+      "name": "Hit-Girl",
+      "fullName": "Mindy McCready",
+      "publisher": "Icon Comics",
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "hope-summers": {
+      "name": "Hope Summers",
+      "fullName": "Hope Summers",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men Vol 2 #205 (2008)",
+      "placeOfBirth": null,
+      "height": "168 cm",
+      "weight": "48 kg",
+      "occupation": null,
+      "groupAffiliation": "X-Men, formerly Cable",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 200,
+      "firstAppearanceDate": "Jan-08",
+      "debutYear": 2008,
+      "comicStatus": "Living Characters"
+    },
+    "hulk": {
+      "name": "Hulk",
+      "fullName": "Bruce Banner",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Incredible Hulk #1 (May, 1962)",
+      "placeOfBirth": "Dayton, Ohio",
+      "height": "244 cm",
+      "weight": "630 kg",
+      "occupation": "Nuclear physicist, Agent of S.H.I.E.L.D.",
+      "groupAffiliation": "Defenders, former leader of the new Hulkbusters, member of the Avengers, Pantheon, Titans Three, the Order, Hulkbusters of Counter-Earth-Franklin, alternate Fantastic Four",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 2017,
+      "firstAppearanceDate": "May-62",
+      "debutYear": 1962,
+      "comicStatus": "Living Characters"
+    },
+    "human-torch": {
+      "name": "Human Torch",
+      "fullName": "Johnny Storm",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four #1 (1961)",
+      "placeOfBirth": "Glenville, Long Island, New York",
+      "height": "178 cm",
+      "weight": "77 kg",
+      "occupation": "Adventurer",
+      "groupAffiliation": "Fantastic Four",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "huntress": {
+      "name": "Huntress",
+      "fullName": "Helena Rosa Bertinelli",
+      "publisher": "Batgirl III",
+      "firstAppearance": "Huntress #1 (April 1989)",
+      "placeOfBirth": null,
+      "height": "180 cm",
+      "weight": "59 kg",
+      "occupation": "Vigilante; High school English teacher",
+      "groupAffiliation": "Batman Family, Birds of Prey, formerly Checkmate, Justice League of America, Outsiders",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "hydro-man": {
+      "name": "Hydro-Man",
+      "fullName": "Morris Bench",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #212 (January, 1981)",
+      "placeOfBirth": "Bronx, New York",
+      "height": "188 cm",
+      "weight": "119 kg",
+      "occupation": "Professional Criminal; former crewman of cargo ship",
+      "groupAffiliation": "Member of the Masters of Evil; formerly Sinister Syndicate; Frightful Four, Sinister Six, Sinister Twelve",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "hyperion": {
+      "name": "Hyperion",
+      "fullName": "Mark Milton",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Avengers #85",
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "207 kg",
+      "occupation": "Adventurer; (Formerly) Cartoonist, government agent",
+      "groupAffiliation": "Squadron Supreme, (Formerly) Star Masters, ally of Exiles",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "iceman": {
+      "name": "Iceman",
+      "fullName": "Bobby Drake",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #1",
+      "placeOfBirth": "Fort Washington, Long Island, New York",
+      "height": "173 cm",
+      "weight": "65 kg",
+      "occupation": "Adventurer, formerly teacher, accountant, student",
+      "groupAffiliation": "X-Men (Jean Grey School member, founding member); formerly Murder Circus (brainwashed), Excelsiors (squad leader), The Twelve, X-Factor/X-Terminators (founding member), Chosen (Dua",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "impulse": {
+      "name": "Impulse",
+      "fullName": "Bartholomew Allen II",
+      "publisher": "Flash IV",
+      "firstAppearance": "Flash Vol 2 #92 (July, 1994)",
+      "placeOfBirth": null,
+      "height": "170 cm",
+      "weight": "65 kg",
+      "occupation": "Adventurer, Student",
+      "groupAffiliation": "Flash Family, Teen Titans, formerly Legion of Super-Heroes, Young Justice",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "indiana-jones": {
+      "name": "Indiana Jones",
+      "fullName": "Indiana Jones",
+      "publisher": "George Lucas",
+      "firstAppearance": "Raiders of the Lost Ark (1981)",
+      "placeOfBirth": "Princeton, New Jersey",
+      "height": "183 cm",
+      "weight": "79 kg",
+      "occupation": "Archaeologist",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "invisible-woman": {
+      "name": "Invisible Woman",
+      "fullName": "Susan Storm Richards",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "FANTASTIC FOUR #1",
+      "placeOfBirth": "Glenville, Long Island, New York",
+      "height": "168 cm",
+      "weight": "54 kg",
+      "occupation": "Member of the Fantastic Four, financial manager for Fantastic Four Inc, occasional model and actress",
+      "groupAffiliation": "Fantastic Four, formerly; Secret Avengers, Avengers, Brides of Set, Pawns of Death",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "iron-fist": {
+      "name": "Iron Fist",
+      "fullName": "Danny Rand",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Marvel Premiere #15 (May 1974)",
+      "placeOfBirth": null,
+      "height": "180 cm",
+      "weight": "79 kg",
+      "occupation": "Adventurer; formerly co-owner of Rand-Meachum, Inc., bodyguard, private investigator, research assistant, warrior",
+      "groupAffiliation": "New Avengers, Heroes for Hire, Inc., Secret Defenders, Defenders, Misty Knight, Luke Cage",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "iron-man": {
+      "name": "Iron Man",
+      "fullName": "Tony Stark",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Tales of Suspence #39 (March, 1963)",
+      "placeOfBirth": "Long Island, New York",
+      "height": "198 cm",
+      "weight": "191 kg",
+      "occupation": "Inventor, Industrialist; former United States Secretary of Defense",
+      "groupAffiliation": "Avengers, Illuminati, Stark Resilient; formerly S.H.I.E.L.D., leader of Stark Enterprises, the Pro-Registration Superhero Unit, New Avengers, Mighty Avengers, Hellfire Club, Force ",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 2961,
+      "firstAppearanceDate": "Mar-63",
+      "debutYear": 1963,
+      "comicStatus": "Living Characters"
+    },
+    "jack-of-hearts": {
+      "name": "Jack of Hearts",
+      "fullName": "Jonathan Hart",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Deadly Hands of Kung Fu #22 (March, 1976)",
+      "placeOfBirth": "New Haven, Connecticut",
+      "height": "155 cm",
+      "weight": "79 kg",
+      "occupation": "Adventurer",
+      "groupAffiliation": "Avengers, Defenders for a Day",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "james-bond": {
+      "name": "James Bond",
+      "fullName": "James Bond",
+      "publisher": "Titan Books",
+      "firstAppearance": "Casino Royale, 1953 novel",
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "0 kg",
+      "occupation": "00 Agent",
+      "groupAffiliation": "Secret Intelligence Service, MI6, C.I.A., Royal Navy",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "james-t-kirk": {
+      "name": "James T. Kirk",
+      "fullName": "James T. Kirk",
+      "publisher": "Star Trek",
+      "firstAppearance": "Star Trek S01E01: The Man Trap",
+      "placeOfBirth": "Riverside, Iowa, Earth",
+      "height": "178 cm",
+      "weight": "77 kg",
+      "occupation": "Captain",
+      "groupAffiliation": "Federation, Starfleet",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "jason-bourne": {
+      "name": "Jason Bourne",
+      "fullName": "Jason Bourne",
+      "publisher": null,
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "jean-grey": {
+      "name": "Jean Grey",
+      "fullName": "Jean Grey",
+      "publisher": "Phoenix",
+      "firstAppearance": "X-Men #1 (September, 1963)",
+      "placeOfBirth": null,
+      "height": "168 cm",
+      "weight": "52 kg",
+      "occupation": "Adventurer",
+      "groupAffiliation": "Formerly X-Men (founding member); Clan Rebellion, Muir Island X-Men; X-Factor/X-Terminators (founding member); Brides of Set",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 1107,
+      "firstAppearanceDate": "Sep-63",
+      "debutYear": 1963,
+      "comicStatus": "Deceased Characters"
+    },
+    "jean-luc-picard": {
+      "name": "Jean-Luc Picard",
+      "fullName": "Jean-Luc Picard",
+      "publisher": "Star Trek",
+      "firstAppearance": "Star Trek: The Next Generation (1987)",
+      "placeOfBirth": "La Barre, France, Earth",
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Commanding officer USS Enterprise (NCC-1701-E)",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "jessica-jones": {
+      "name": "Jessica Jones",
+      "fullName": "Jessica Campbell Jones Cage",
+      "publisher": "Power Woman",
+      "firstAppearance": "Amazing Spider-Man #4 (September, 1963)",
+      "placeOfBirth": "Forrest Hills, New York City",
+      "height": "170 cm",
+      "weight": "56 kg",
+      "occupation": "Special Consultant to \"The Pulse\", a Daily Bugle supplement; formerly private investigator, adventurer, short-time vigilante",
+      "groupAffiliation": "Formerly New Avengers, Daily Bugle, Alias Investigations",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 195,
+      "firstAppearanceDate": "Sep-63",
+      "debutYear": 1963,
+      "comicStatus": "Living Characters"
+    },
+    "john-constantine": {
+      "name": "John Constantine",
+      "fullName": "John Constantine",
+      "publisher": "DC Comics",
+      "firstAppearance": "Swamp Thing Vol 2 #37 (June, 1985)",
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": "Justice League Dark, Justice League",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 371,
+      "firstAppearanceDate": "1984, June",
+      "debutYear": 1984,
+      "comicStatus": "Living Characters"
+    },
+    "joker": {
+      "name": "Joker",
+      "fullName": "Jack Napier",
+      "publisher": "DC Comics",
+      "firstAppearance": "Batman #1 (Spring 1940)",
+      "placeOfBirth": null,
+      "height": "196 cm",
+      "weight": "86 kg",
+      "occupation": null,
+      "groupAffiliation": "Black Glove, Injustice Gang, Injustice League, Joker League of Anarchy",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 517,
+      "firstAppearanceDate": "1940, June",
+      "debutYear": 1940,
+      "comicStatus": "Living Characters"
+    },
+    "jubilee": {
+      "name": "Jubilee",
+      "fullName": "Jubilation Lee",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Uncanny X-Men #244 (May, 1989)",
+      "placeOfBirth": "Beverly Hills, California",
+      "height": "165 cm",
+      "weight": "52 kg",
+      "occupation": "Student, Adventurer",
+      "groupAffiliation": "Currently Generation X, formerly X-Men",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "judge-dredd": {
+      "name": "Judge Dredd",
+      "fullName": "Joseph Dredd",
+      "publisher": "Rebellion",
+      "firstAppearance": "2000 AD no. 2 (5 March 1977)",
+      "placeOfBirth": "Mega City One",
+      "height": "188 cm",
+      "weight": "0 kg",
+      "occupation": "Mega-City Judge",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "juggernaut": {
+      "name": "Juggernaut",
+      "fullName": "Cain Marko",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #12 (July, 1965)",
+      "placeOfBirth": "Berkeley, California",
+      "height": "287 cm",
+      "weight": "855 kg",
+      "occupation": "Adventurer formerly Professional criminal, mercenary, soldier",
+      "groupAffiliation": "Formerly Worthy, Thunderbolts, X-Men, Excalibur, Black Tom Cassidy (partner), Exemplars, Brotherhood of Evil Mutants, New World Order, Exiles, U.S. Army",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "katniss-everdeen": {
+      "name": "Katniss Everdeen",
+      "fullName": "Katniss Everdeen",
+      "publisher": null,
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "kick-ass": {
+      "name": "Kick-Ass",
+      "fullName": "Dave Lizewski",
+      "publisher": "Icon Comics",
+      "firstAppearance": "Kick Ass #1",
+      "placeOfBirth": "New York City",
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Student",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "killer-croc": {
+      "name": "Killer Croc",
+      "fullName": "Waylon Jones",
+      "publisher": "DC Comics",
+      "firstAppearance": "Batman #357 (March, 1983)",
+      "placeOfBirth": null,
+      "height": "244 cm",
+      "weight": "356 kg",
+      "occupation": null,
+      "groupAffiliation": "Secret Society of Super-Villains",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "kilowog": {
+      "name": "Kilowog",
+      "fullName": null,
+      "publisher": "DC Comics",
+      "firstAppearance": "Green Lantern Corps #201 (June, 1986)",
+      "placeOfBirth": "Bolovax Vik",
+      "height": "234 cm",
+      "weight": "324 kg",
+      "occupation": null,
+      "groupAffiliation": "Green Lantern Corps; formerly New Guardians, Justice League International",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 299,
+      "firstAppearanceDate": "1986, June",
+      "debutYear": 1986,
+      "comicStatus": "Living Characters"
+    },
+    "king-kong": {
+      "name": "King Kong",
+      "fullName": "King Kong",
+      "publisher": null,
+      "firstAppearance": "King Kong (1933)",
+      "placeOfBirth": "Skull Island",
+      "height": "30.5 meters",
+      "weight": "9,000 tons",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "king-shark": {
+      "name": "King Shark",
+      "fullName": "Nanaue",
+      "publisher": "DC Comics",
+      "firstAppearance": "Superboy Vol 4 #0",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Professional Criminal",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "kingpin": {
+      "name": "Kingpin",
+      "fullName": "Wilson Grant Fisk",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #50 (July, 1967)",
+      "placeOfBirth": "New York City area",
+      "height": "201 cm",
+      "weight": "203 kg",
+      "occupation": "Criminal organizer and mastermind, president and owner of legitimate businesses",
+      "groupAffiliation": "Leader of The Hand, leader of a coalition of East Coast non-Maggia criminal organizations; former director of Las Vegas HYDRA faction.",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "klaw": {
+      "name": "Klaw",
+      "fullName": "Ulysses Klaw",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four #53 (August, 1966)",
+      "placeOfBirth": "Vlaardingen, Netherlands",
+      "height": "188 cm",
+      "weight": "97 kg",
+      "occupation": "Criminal, former Scientist",
+      "groupAffiliation": "Former member of the Masters of Evil, Fearsome Foursome, and Frightful Four; Former ally of Solarr, Molecule Man, and Doctor Doom",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "kraven-the-hunter": {
+      "name": "Kraven the Hunter",
+      "fullName": "Sergei Kravinoff",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "The Amazing Spider-Man #15 (1964)",
+      "placeOfBirth": "Volgograd (formerly Stalingrad), Russia",
+      "height": "183 cm",
+      "weight": "106 kg",
+      "occupation": "Professional game hunter, mercenary",
+      "groupAffiliation": "(formerly) The Sinister Six",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "krypto": {
+      "name": "Krypto",
+      "fullName": "Krypto the Superdog",
+      "publisher": "DC Comics",
+      "firstAppearance": "Adventure Comics #210 (March, 1955)",
+      "placeOfBirth": null,
+      "height": "64 cm",
+      "weight": "18 kg",
+      "occupation": null,
+      "groupAffiliation": "Superman",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 109,
+      "firstAppearanceDate": "1955, March",
+      "debutYear": 1955,
+      "comicStatus": "Living Characters"
+    },
+    "kylo-ren": {
+      "name": "Kylo Ren",
+      "fullName": "Ben Solo",
+      "publisher": "George Lucas",
+      "firstAppearance": "Star Wars: Episode VII - The Force Awakens (2015)",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "lady-deathstrike": {
+      "name": "Lady Deathstrike",
+      "fullName": "Yuriko Oyama",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Alpha Flight Vol. 1 #33 (1985)",
+      "placeOfBirth": "Osaka, Japan",
+      "height": "175 cm",
+      "weight": "58 kg",
+      "occupation": null,
+      "groupAffiliation": "Ally of Reverend William Stryker, former employee of Sabretooth, formerly Reavers",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "leader": {
+      "name": "Leader",
+      "fullName": "Samuel Sterns",
+      "publisher": "Marvel Comics",
+      "firstAppearance": null,
+      "placeOfBirth": "Boise, Idaho",
+      "height": "178 cm",
+      "weight": "63 kg",
+      "occupation": null,
+      "groupAffiliation": "Leader of Freehold",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "legion": {
+      "name": "Legion",
+      "fullName": "David Haller",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "New Mutants #25 (March, 1985)",
+      "placeOfBirth": "Israel",
+      "height": "175 cm",
+      "weight": "59 kg",
+      "occupation": "Adventurer, Student",
+      "groupAffiliation": "Formerly X-Men, Muir Island X-Men",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "leonardo": {
+      "name": "Leonardo",
+      "fullName": "Leonardo",
+      "publisher": "IDW Publishing",
+      "firstAppearance": "Teenage Mutant Ninja Turtles #1",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Ninja",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "lex-luthor": {
+      "name": "Lex Luthor",
+      "fullName": "Lex Luthor",
+      "publisher": "DC Comics",
+      "firstAppearance": "Action Comics #23",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "95 kg",
+      "occupation": "Owner of LexCorp",
+      "groupAffiliation": "Injustice Gang, Injustice League, Society of Supervillains",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "lightning-lad": {
+      "name": "Lightning Lad",
+      "fullName": "Garth Ranzz",
+      "publisher": "DC Comics",
+      "firstAppearance": "Teen Titans/Legion Special #1",
+      "placeOfBirth": null,
+      "height": "155 cm",
+      "weight": "65 kg",
+      "occupation": "Legionnaire",
+      "groupAffiliation": "Legion of Super-Heroes",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "living-tribunal": {
+      "name": "Living Tribunal",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Strange Tales #157",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "lizard": {
+      "name": "Lizard",
+      "fullName": "Curtis Connors",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #6",
+      "placeOfBirth": "Coral Gables, Florida",
+      "height": "203 cm",
+      "weight": "230 kg",
+      "occupation": "Research biologist",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "lobo": {
+      "name": "Lobo",
+      "fullName": "Lobo",
+      "publisher": "DC Comics",
+      "firstAppearance": "Omega Men # 3",
+      "placeOfBirth": null,
+      "height": "229 cm",
+      "weight": "288 kg",
+      "occupation": "Assassin, Bounty Hunter, Priest",
+      "groupAffiliation": "Formerly LEGION, Young Justice; First Celestial Church of the Triple Fish-God",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 353,
+      "firstAppearanceDate": "1983, June",
+      "debutYear": 1983,
+      "comicStatus": "Living Characters"
+    },
+    "loki": {
+      "name": "Loki",
+      "fullName": "Loki Laufeyson",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Journey into Mystery Vol. 1 #85",
+      "placeOfBirth": "Jotunheim, Asgard",
+      "height": "193 cm",
+      "weight": "236 kg",
+      "occupation": "God of evil; former god of mischief and madness",
+      "groupAffiliation": "Asgardians, Karnilla, Enchantress, Skurge the Executioner, Cobra, Mister Hyde, Absorbing Man, Igron, Tyr, Lorelei, Hela, Ulik, Frost Giants, Storm Giants (former), Dormammu, \"Acts ",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "longshot": {
+      "name": "Longshot",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Longshot #1 (September, 1985)",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "36 kg",
+      "occupation": "freedom fighter, stuntman rebel, adventurer",
+      "groupAffiliation": "X-Factor Investigations; rebel forces on his homeworld; formerly Exiles; X-Men",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "luke-cage": {
+      "name": "Luke Cage",
+      "fullName": "Luke Cage",
+      "publisher": "Power Man",
+      "firstAppearance": "Hero for Hire #1 (1972)",
+      "placeOfBirth": "Harlem, New York City",
+      "height": "198 cm",
+      "weight": "191 kg",
+      "occupation": "Adventurer, bar owner, bodyguard, mercenary; formerly theater owner, private investigator, various odd jobs",
+      "groupAffiliation": "Underground Avengers (formerly Daredevil's Unnamed Super-Hero Team), Secret Defenders, Heroes for Hire, Nightwing Restorations, Fantastic Four, Defenders, Bloods",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 856,
+      "firstAppearanceDate": "Jun-72",
+      "debutYear": 1972,
+      "comicStatus": "Living Characters"
+    },
+    "luke-skywalker": {
+      "name": "Luke Skywalker",
+      "fullName": "Luke Skywalker",
+      "publisher": "George Lucas",
+      "firstAppearance": "Star Wars: Episode IV - A New Hope (1977)",
+      "placeOfBirth": "Tatooine",
+      "height": "168 cm",
+      "weight": "77 kg",
+      "occupation": null,
+      "groupAffiliation": "Alliance to Restore the Republic, Jedi Order, Alliance of Free Planets, Bright Tree Village, New Republic, New Jedi Order",
+      "sources": [
+        "akabab/superhero-api",
+        "akabab/starwars-api"
+      ],
+      "homeworld": "tatooine",
+      "species": "human",
+      "affiliations": [
+        "Alliance to Restore the Republic",
+        "Red Squadron",
+        "Rogue Squadron",
+        "Massassi Group",
+        "Leia Organa's team"
+      ]
+    },
+    "magneto": {
+      "name": "Magneto",
+      "fullName": "Erik Magnus Lensherr",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-MEN Vol. 1 #1",
+      "placeOfBirth": "Unrevealed, probably somewhere in Northern Europe",
+      "height": "188 cm",
+      "weight": "86 kg",
+      "occupation": "Currently Revolutionary and Conqueror, formerly Volunteer Orderly, Secret Agent",
+      "groupAffiliation": "Currently None, formerly Brotherhood of Evil Mutants I and II, X-Men, teacher of the New Mutants, Lords Cardinal of the Hellfire Club, leader of the Acolytes",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "man-bat": {
+      "name": "Man-Bat",
+      "fullName": "Robert Kirkland Langstrom",
+      "publisher": "DC Comics",
+      "firstAppearance": "Detective Comics #400 (June, 1970)",
+      "placeOfBirth": "Chicago, Illinois",
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Zoologist",
+      "groupAffiliation": "Formerly Spirit Squad, The Network",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "man-thing": {
+      "name": "Man-Thing",
+      "fullName": "Dr. Theodore Sallis",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Savage Tales #1 (May, 1971)",
+      "placeOfBirth": null,
+      "height": "213 cm",
+      "weight": "225 kg",
+      "occupation": null,
+      "groupAffiliation": "Thunderbolts, Legion of Monsters, Daydreamers",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "mandarin": {
+      "name": "Mandarin",
+      "fullName": "Khan",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Tales of Suspense #50 (February, 1964)",
+      "placeOfBirth": "China",
+      "height": "188 cm",
+      "weight": "97 kg",
+      "occupation": "Would-be conqueror; former janitor, businessman and crimelord, government administrator",
+      "groupAffiliation": "current CEO of Prometheus Corporation; has employed the Avatars, Living Laser, Power Man, Swordsman, Enchantress, Executioner, Sandman, and Ladykiller.",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 190,
+      "firstAppearanceDate": "Feb-64",
+      "debutYear": 1964,
+      "comicStatus": "Deceased Characters"
+    },
+    "mantis": {
+      "name": "Mantis",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Avengers #112",
+      "placeOfBirth": "Vietnam",
+      "height": "168 cm",
+      "weight": "52 kg",
+      "occupation": "Celestial Madonna, former adventuress, former bar-maid/prostitute/exotic dancer",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 156,
+      "firstAppearanceDate": "Jun-73",
+      "debutYear": 1973,
+      "comicStatus": "Living Characters"
+    },
+    "martian-manhunter": {
+      "name": "Martian Manhunter",
+      "fullName": "J'onn J'onzz",
+      "publisher": "DC Comics",
+      "firstAppearance": "Detective Comics #225 (1955)",
+      "placeOfBirth": null,
+      "height": "201 cm",
+      "weight": "135 kg",
+      "occupation": null,
+      "groupAffiliation": "Darkstars, Justice League of Aliens, Justice League Of America, Justice League Task Force, Justice League Unlimited, Martians, Outsiders",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "master-chief": {
+      "name": "Master Chief",
+      "fullName": "John-117",
+      "publisher": "Microsoft",
+      "firstAppearance": null,
+      "placeOfBirth": "Elysium City, Eridanus II",
+      "height": "213 cm",
+      "weight": "0 kg",
+      "occupation": "Master Chief Petty Officer of the Navy",
+      "groupAffiliation": "United Nations Space Command, Navy",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "maxima": {
+      "name": "Maxima",
+      "fullName": null,
+      "publisher": "DC Comics",
+      "firstAppearance": null,
+      "placeOfBirth": "Almerac",
+      "height": "180 cm",
+      "weight": "72 kg",
+      "occupation": "Adventurer, Queen of the Almerac Empire",
+      "groupAffiliation": "Justice League Task Force, Extreme Justice",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 124,
+      "firstAppearanceDate": "1989, September",
+      "debutYear": 1989,
+      "comicStatus": "Deceased Characters"
+    },
+    "medusa": {
+      "name": "Medusa",
+      "fullName": "Medusalith Amaquelin Boltagon",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four Vol. 1 #36 (1965)",
+      "placeOfBirth": "Island of Attilan, Atlantic Ocean",
+      "height": "180 cm",
+      "weight": "59 kg",
+      "occupation": "Queen, Royal interpreter",
+      "groupAffiliation": "Inhumans, Fantastic Four",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "mephisto": {
+      "name": "Mephisto",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": null,
+      "placeOfBirth": "Hell",
+      "height": "198 cm",
+      "weight": "140 kg",
+      "occupation": "Lord of a realm of Hell",
+      "groupAffiliation": "Hell-lords, Lords of the Splinter Realms; formerly manipulator of the Six-Fingered Hand",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 316,
+      "firstAppearanceDate": "Dec-68",
+      "debutYear": 1968,
+      "comicStatus": "Living Characters"
+    },
+    "mera": {
+      "name": "Mera",
+      "fullName": "Mera",
+      "publisher": "DC Comics",
+      "firstAppearance": "Aquaman #11 (October, 1963)",
+      "placeOfBirth": null,
+      "height": "175 cm",
+      "weight": "72 kg",
+      "occupation": "Former queen of Atlantis; Former queen of Dimension Aqua",
+      "groupAffiliation": "Aquaman Family; formerly Red Lantern Corps",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 226,
+      "firstAppearanceDate": "1963, October",
+      "debutYear": 1963,
+      "comicStatus": "Living Characters"
+    },
+    "metallo": {
+      "name": "Metallo",
+      "fullName": "John Corben",
+      "publisher": "DC Comics",
+      "firstAppearance": "Superman Vol 2 #1 (January, 1987)",
+      "placeOfBirth": null,
+      "height": "196 cm",
+      "weight": "90 kg",
+      "occupation": "Professional criminal",
+      "groupAffiliation": "Superman Revenge Squad",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "michelangelo": {
+      "name": "Michelangelo",
+      "fullName": null,
+      "publisher": "IDW Publishing",
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "mister-fantastic": {
+      "name": "Mister Fantastic",
+      "fullName": "Reed Richards",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "FANTASTIC FOUR #1",
+      "placeOfBirth": "Central City, California",
+      "height": "185 cm",
+      "weight": "81 kg",
+      "occupation": "Scientist, adventurer",
+      "groupAffiliation": "Fantastic Four",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "mister-sinister": {
+      "name": "Mister Sinister",
+      "fullName": "Nathaniel Essex",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Uncanny X-Men #221 (September, 1987)",
+      "placeOfBirth": "London, England",
+      "height": "196 cm",
+      "weight": "128 kg",
+      "occupation": "Geneticist, Criminal, biologist and mutant-supremacist",
+      "groupAffiliation": "Marauders (founder), Nasty Boys (founder); formerly Weapon X, Third Reich",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "mockingbird": {
+      "name": "Mockingbird",
+      "fullName": "Barbara Morse",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Astonishing Tales #6 (June, 1971)",
+      "placeOfBirth": "San Diego, California",
+      "height": "175 cm",
+      "weight": "61 kg",
+      "occupation": "Adventurer; former counter-terrorist agent, private investigator, government operative, S.H.I.E.L.D. agent, biologist",
+      "groupAffiliation": "World Counterterrorism Agency; formerly Secret Avengers, New Avengers, West Coast Avengers, Avengers, Great Lakes Avengers, S.H.I.E.L.D.; partner of Hawkeye; associate of Dr. Wilma",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "modok": {
+      "name": "MODOK",
+      "fullName": "George Tarleton",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Tales of Suspense #93",
+      "placeOfBirth": null,
+      "height": "366 cm",
+      "weight": "338 kg",
+      "occupation": "Would-be conqueror, AIM leader, terrorist; former AIM agent, technician",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "molten-man": {
+      "name": "Molten Man",
+      "fullName": "Mark Raxton",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #28 (1965)",
+      "placeOfBirth": null,
+      "height": "196 cm",
+      "weight": "248 kg",
+      "occupation": "Security guard for Osborn industries, former criminal, lab assistant",
+      "groupAffiliation": "Exterminators",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "moon-knight": {
+      "name": "Moon Knight",
+      "fullName": "Marc Spector",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Werewolf by Night #32 (August, 1975)",
+      "placeOfBirth": "Chicago, Illinois",
+      "height": "188 cm",
+      "weight": "101 kg",
+      "occupation": "Adventurer, entrepreneur; former prize fighter, spy, soldier, mercenary, cab driver",
+      "groupAffiliation": "Secret Avengers; formerly: US Marine Corps, Central Intelligence Agency (CIA), partner of Jean-Paul du Champ, partner of Raoul Bushman, partner of Midnight, West Coast Avengers, Ma",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "moonstone": {
+      "name": "Moonstone",
+      "fullName": "Karla Sofen",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Captain America Vol. 1 #192 (December, 1975)",
+      "placeOfBirth": "Van Nuys, California",
+      "height": "180 cm",
+      "weight": "59 kg",
+      "occupation": "former Adventurer, Psychiatrist",
+      "groupAffiliation": "Dark Avengers, Formerly; Thunderbolts, Femizons, Masters of Evil, Doctor Faustus, the Corporation, former partner of Blackout (Marcus Daniels)",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "mr-incredible": {
+      "name": "Mr Incredible",
+      "fullName": "Robert Parr",
+      "publisher": "Dark Horse Comics",
+      "firstAppearance": "The Incredibles (Movies, 2004)",
+      "placeOfBirth": null,
+      "height": "201 cm",
+      "weight": "158 kg",
+      "occupation": null,
+      "groupAffiliation": "Incredible Family",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "multiple-man": {
+      "name": "Multiple Man",
+      "fullName": "James Arthur",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "GIANT-SIZE FANTASTIC FOUR #4",
+      "placeOfBirth": "Los Alamos, New Mexico",
+      "height": "180 cm",
+      "weight": "70 kg",
+      "occupation": "Private investigator (formerly) Farmer, Adventurer",
+      "groupAffiliation": "X-Factor Investigations (formerly) X-Factor, Fallen Angels, X-Corps, X-Corporation",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "mysterio": {
+      "name": "Mysterio",
+      "fullName": "Quentin Beck",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #13 (1964)",
+      "placeOfBirth": "New York, New York",
+      "height": "180 cm",
+      "weight": "79 kg",
+      "occupation": "Criminal; former Hollywood special effects designer and stunt man",
+      "groupAffiliation": "None; Former Sinister Six",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "mystique": {
+      "name": "Mystique",
+      "fullName": "Raven Darkholme",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "(as Raven Darkholme) MS. MARVEL #16, (as Mystique) MS. MARVEL #18",
+      "placeOfBirth": null,
+      "height": "178 cm",
+      "weight": "54 kg",
+      "occupation": "Special operative for Germany and the United States governments, (former) German Freedom Fighter, special operative in the Weapon X Project ",
+      "groupAffiliation": "Founder and leader of the third Brotherhood of Evil Mutants, now known as Freedom Force; X-Factor, X-Men",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "namor": {
+      "name": "Namor",
+      "fullName": "Namor McKenzie",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Motion Picture Funnies Weekly #1 (April, 1939)",
+      "placeOfBirth": "Atlantis",
+      "height": "188 cm",
+      "weight": "125 kg",
+      "occupation": "King of Atlantis, Adventurer; former warrior, commando, CEO",
+      "groupAffiliation": "Cabal (founder), Invaders, Atlantis; formerly Illuminati, X-Men, Extinction Team, Phoenix Five, Defenders, Osborn's X-Men, Osborn's Cabal, Avengers, All-Winners Squad, Titans Three",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "namorita": {
+      "name": "Namorita",
+      "fullName": "Namorita Prentiss",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "SUB-MARINER Vol. 2 #50 (1972)",
+      "placeOfBirth": "Atlantis Outskirts",
+      "height": "168 cm",
+      "weight": "101 kg",
+      "occupation": "Superhero, formerly Leader of Atlantis",
+      "groupAffiliation": "Formerly Council of Three, New Warriors, Fantastic Four, Soldiers of Misfortune, Water Children",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "naruto-uzumaki": {
+      "name": "Naruto Uzumaki",
+      "fullName": null,
+      "publisher": "Shueisha",
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "168 cm",
+      "weight": "54 kg",
+      "occupation": null,
+      "groupAffiliation": "Team 7",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "nebula": {
+      "name": "Nebula",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Avengers #257 (July, 1985)",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "83 kg",
+      "occupation": null,
+      "groupAffiliation": "Graces, United Front, former leader of a mercenary band",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 56,
+      "firstAppearanceDate": "Jul-85",
+      "debutYear": 1985,
+      "comicStatus": "Living Characters"
+    },
+    "nick-fury": {
+      "name": "Nick Fury",
+      "fullName": "Nicholas Joseph Fury",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Sgt. Fury and His Howling Commandos #1 (1963)",
+      "placeOfBirth": "New York City",
+      "height": "185 cm",
+      "weight": "99 kg",
+      "occupation": "S.H.I.E.L.D. director; former S.H.I.E.L.D. agent, intelligence agent, soldier and commando leader, parachuting instructor, stunt flyer",
+      "groupAffiliation": "Secret Avengers, SHIELD (both incarnations); formerly Team Valkyrie, C.I.A., liaison to MI-5, O.S.S., Howling Commandos, U.S. Army",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "nightcrawler": {
+      "name": "Nightcrawler",
+      "fullName": "Kurt Wagner",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "GIANT-SIZE X-MEN #1",
+      "placeOfBirth": "Somewhere in the Bavarian Alps",
+      "height": "175 cm",
+      "weight": "88 kg",
+      "occupation": "Adventurer, Teacher",
+      "groupAffiliation": "X-Men, formerly Excalibur",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "nightwing": {
+      "name": "Nightwing",
+      "fullName": "Dick Grayson",
+      "publisher": "Batman II",
+      "firstAppearance": "as Dick Grayson and Robin) Detective Comics #38, (as Nightwing) Tales of the Teen Titans #44, (as Batman) Batman #512",
+      "placeOfBirth": "Gotham City",
+      "height": "178 cm",
+      "weight": "79 kg",
+      "occupation": "Vigilante and detective, former police officer, former Circus Acrobat",
+      "groupAffiliation": "Batman Family and the JLA; formerly the Teen Titans, the New Titans, the Titans and the Outsiders",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "northstar": {
+      "name": "Northstar",
+      "fullName": "Jean-Paul Beaubier",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #120 (1979)",
+      "placeOfBirth": "Montreal, Qu?bec, Canada",
+      "height": "180 cm",
+      "weight": "83 kg",
+      "occupation": "Former terrorist, adventurer, teacher, businessman, novelist, professional skier, trapeze artist, thief",
+      "groupAffiliation": "None, formerly Hydra, Xavier Institute Faculty/Alpha Squadron (teacher/advisor), X-Men, Alpha Flight, Front de Lib?ration du Qu?bec/Cell Combattre",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "nova": {
+      "name": "Nova",
+      "fullName": "Frankie Raye",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four #164 (November, 1975)",
+      "placeOfBirth": null,
+      "height": "163 cm",
+      "weight": "59 kg",
+      "occupation": null,
+      "groupAffiliation": "Defenders (Valkyrior), formerly Heralds of Galactus, Fantastic Four",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "odin": {
+      "name": "Odin",
+      "fullName": "Odin Borson",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Journey into Mystery #85",
+      "placeOfBirth": "Asgard",
+      "height": "206 cm",
+      "weight": "293 kg",
+      "occupation": "Deity, Monarch of Asgard, Asgardian God of the Sky, Wind, Wisdom, Crafts, Time, and the Dead, Warrior",
+      "groupAffiliation": "Asgardians, Council of Godheads",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "one-above-all": {
+      "name": "One-Above-All",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Doctor Strange Vol 2 #13",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "onslaught": {
+      "name": "Onslaught",
+      "fullName": "Onslaught",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Man Vol 1 #15 (May, 1996)",
+      "placeOfBirth": null,
+      "height": "305 cm",
+      "weight": "405 kg",
+      "occupation": "Would-be destroyer",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "ozymandias": {
+      "name": "Ozymandias",
+      "fullName": "Adrian Veidt",
+      "publisher": "DC Comics",
+      "firstAppearance": "Watchmen #1",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": "Formerly The Crimebusters",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 36,
+      "firstAppearanceDate": "May-96",
+      "debutYear": 1996,
+      "comicStatus": "Living Characters"
+    },
+    "penguin": {
+      "name": "Penguin",
+      "fullName": "Oswald Chesterfield Cobblepot",
+      "publisher": "DC Comics",
+      "firstAppearance": "DETECTIVE COMICS #58 (December, 1941)",
+      "placeOfBirth": null,
+      "height": "157 cm",
+      "weight": "79 kg",
+      "occupation": "Trader",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "phantom-girl": {
+      "name": "Phantom Girl",
+      "fullName": "Tinya Wazzo",
+      "publisher": "DC Comics",
+      "firstAppearance": "Teen Titans/Legion Special #1 (2004)",
+      "placeOfBirth": null,
+      "height": "168 cm",
+      "weight": "54 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "plastic-man": {
+      "name": "Plastic Man",
+      "fullName": "Patrick O'Brian",
+      "publisher": "DC Comics",
+      "firstAppearance": "Police Comics #1 (August, 1941)",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "80 kg",
+      "occupation": "Government Agent",
+      "groupAffiliation": "The FBI; formerly the Justice League of America; the All-Star Squadron and the Freedom Fighters",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "poison-ivy": {
+      "name": "Poison Ivy",
+      "fullName": "Pamela Isley",
+      "publisher": "DC Comics",
+      "firstAppearance": "Batman #181 (June 1966)",
+      "placeOfBirth": "Seattle, Washington",
+      "height": "168 cm",
+      "weight": "50 kg",
+      "occupation": "Criminal, Botanist",
+      "groupAffiliation": "Formerly Injustice Gang, Suicide Squad, Harley Quinn, Secret Society of Super Villains, Joker League of Anarchy",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "polaris": {
+      "name": "Polaris",
+      "fullName": "Lorna Dane",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #49 (October, 1968)",
+      "placeOfBirth": "Presumably northern California - not confirmed",
+      "height": "170 cm",
+      "weight": "52 kg",
+      "occupation": "Adventurer, former U.S. government operative, former graduate student in geophysics",
+      "groupAffiliation": "X-Factor (Serval Industries); formerly X-Factor Investigations, Starjammers, X-Men, Horsemen of Apocalypse, Genoshan Cabinet, X-Factor (Government), The Twelve, Acolytes, Muir Isla",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "power-girl": {
+      "name": "Power Girl",
+      "fullName": "Kara Zor-L",
+      "publisher": "DC Comics",
+      "firstAppearance": "All-Star Comics #58 (January/February 1976)",
+      "placeOfBirth": null,
+      "height": "180 cm",
+      "weight": "81 kg",
+      "occupation": null,
+      "groupAffiliation": "Justice Society of America, Justice League Europe, Infinity, Inc., Sovereign Seven",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "professor-x": {
+      "name": "Professor X",
+      "fullName": "Charles Francis Xavier",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #1 (September, 1963)",
+      "placeOfBirth": "New York, New York",
+      "height": "183 cm",
+      "weight": "86 kg",
+      "occupation": "Mutant leader, mutant rights activist, geneticist, teacher, adventurer, heir, formerly headmaster, soldier (US Army)",
+      "groupAffiliation": "Formerly X-Men (founder; formerly teacher & leader), Illuminati, Genoshan Excalibur, Brotherhood of Evil Mutants (leader), Cadre K, Generation X (founder), Starjammers, The Twelve,",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "psylocke": {
+      "name": "Psylocke",
+      "fullName": "Elizabeth Braddock",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Captain Britain #8 (December, 1976) / New Mutants Annual #2 (October, 1986) (US)",
+      "placeOfBirth": "Braddock Manor, England",
+      "height": "180 cm",
+      "weight": "70 kg",
+      "occupation": "Adventurer, formerly a STRIKE operative, fashion model",
+      "groupAffiliation": "X-Men, formerly agent of S.T.R.I.K.E., ally of R.C.X., partner of Captain U.K.",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "punisher": {
+      "name": "Punisher",
+      "fullName": "Frank Castle",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "AMAZING SPIDER-MAN #129",
+      "placeOfBirth": "Queens, New York",
+      "height": "183 cm",
+      "weight": "90 kg",
+      "occupation": "Former United States Marine turned professional vigilante",
+      "groupAffiliation": "None; Formerly Secret Avengers, Daredevil's Unnamed Super-Hero Team, Green Berets, U.S. Marine Corps",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "purple-man": {
+      "name": "Purple Man",
+      "fullName": "Zebediah Killgrave",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Daredevil #4 (October, 1964)",
+      "placeOfBirth": null,
+      "height": "180 cm",
+      "weight": "74 kg",
+      "occupation": "Professional criminal, Megalomaniac, Former spy",
+      "groupAffiliation": "Formerly Purple Children (leader and father), Villains for Hire, Hood's gang, partner of Electro, his own band of criminals",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "pyro": {
+      "name": "Pyro",
+      "fullName": "St. John Allerdyce",
+      "publisher": "Marvel Comics",
+      "firstAppearance": null,
+      "placeOfBirth": "Sydney, Australia",
+      "height": "178 cm",
+      "weight": "68 kg",
+      "occupation": "Former government agent, terrorist, bodyguard, novelist, journalist",
+      "groupAffiliation": "Formerly Freedom Force, Brotherhood of Evil Mutants",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "q": {
+      "name": "Q",
+      "fullName": "Q",
+      "publisher": "Star Trek",
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "ra-s-al-ghul": {
+      "name": "Ra's Al Ghul",
+      "fullName": "Ra's Al Ghul",
+      "publisher": "DC Comics",
+      "firstAppearance": "Batman #232 (June, 1971)",
+      "placeOfBirth": "Egypt",
+      "height": "193 cm",
+      "weight": "97 kg",
+      "occupation": "Eco Terrorist, Businessman, Cult Leader",
+      "groupAffiliation": "League of Assassins",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "raphael": {
+      "name": "Raphael",
+      "fullName": null,
+      "publisher": "IDW Publishing",
+      "firstAppearance": "Teenage Mutant Ninja Turtles #1",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "raven": {
+      "name": "Raven",
+      "fullName": "Rachel Roth",
+      "publisher": "DC Comics",
+      "firstAppearance": "DC Comics Presents #26 (October, 1980)",
+      "placeOfBirth": "Azarath",
+      "height": "165 cm",
+      "weight": "50 kg",
+      "occupation": "Adventurer, high school student",
+      "groupAffiliation": "Teen Titans, formerly Sentinels of Magic",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "red-hood": {
+      "name": "Red Hood",
+      "fullName": "Jason Todd",
+      "publisher": "Robin II",
+      "firstAppearance": "Batman #635",
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "81 kg",
+      "occupation": "Mercenary, Vigilante",
+      "groupAffiliation": "formerly Batman Family, Teen Titans",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "red-hulk": {
+      "name": "Red Hulk",
+      "fullName": "Thaddeus E. Ross",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Incredible Hulk #1 (May, 1962)(as General Ross), Hulk Vol 2 #1 (March, 2008) (as Red Hulk)",
+      "placeOfBirth": null,
+      "height": "213 cm",
+      "weight": "630 kg",
+      "occupation": "Lieutenant general in US Air Force",
+      "groupAffiliation": "Code Red, AIM; Formerly Offenders",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 415,
+      "firstAppearanceDate": "May-62",
+      "debutYear": 1962,
+      "comicStatus": "Living Characters"
+    },
+    "red-robin": {
+      "name": "Red Robin",
+      "fullName": "Tim Drake",
+      "publisher": "Robin III",
+      "firstAppearance": "Batman #436 (August, 1989)",
+      "placeOfBirth": "Gotham City",
+      "height": "165 cm",
+      "weight": "56 kg",
+      "occupation": null,
+      "groupAffiliation": "Teen Titans, Batman Family, Batman Inc., Wayne Enterprises; formerly Young Justice",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "red-skull": {
+      "name": "Red Skull",
+      "fullName": "Johann Shmidt",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Captain America Comics #1 (1941), (modern) Tales of Suspense #66 (1965)",
+      "placeOfBirth": "An unidentified village in Germany",
+      "height": "188 cm",
+      "weight": "108 kg",
+      "occupation": null,
+      "groupAffiliation": "Special operative in the government of Germany's Third Reich, former leader of most currently active Nazi subversives throughout the world, former ally of THEM and A.I.M., former l",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "red-tornado": {
+      "name": "Red Tornado",
+      "fullName": "John Smith",
+      "publisher": "DC Comics",
+      "firstAppearance": "As Red Tornado: Justice League of America #64, As Ulthoon: Mystery in Space #61",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "146 kg",
+      "occupation": null,
+      "groupAffiliation": "Justice League of America, formerly Parliament of Vapors, T.O. Morrow, Justice Society of America, Young Justice, Primal Force, Leymen, Donna Troy",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 374,
+      "firstAppearanceDate": "1968, August",
+      "debutYear": 1968,
+      "comicStatus": "Living Characters"
+    },
+    "rhino": {
+      "name": "Rhino",
+      "fullName": "Aleksei Mikhailovich Sytsevich",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #41",
+      "placeOfBirth": null,
+      "height": "196 cm",
+      "weight": "320 kg",
+      "occupation": "Professional Criminal ,Henchman of the Russian Mafia",
+      "groupAffiliation": "Sinister Syndicate",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "rick-flag": {
+      "name": "Rick Flag",
+      "fullName": "Richard Rogers Flag",
+      "publisher": "DC Comics",
+      "firstAppearance": "Brave and the Bold #25 (September 1959)",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "85 kg",
+      "occupation": "Government Agent, Covert Ops field Commander",
+      "groupAffiliation": "Suicide Squad, Task Force X",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "riddler": {
+      "name": "Riddler",
+      "fullName": "Edward Nigma",
+      "publisher": "DC Comics",
+      "firstAppearance": "Detective Comics #140 (1948)",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "rocket-raccoon": {
+      "name": "Rocket Raccoon",
+      "fullName": "Rocket Raccoon",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Marvel Preview #7 (June, 1976)",
+      "placeOfBirth": null,
+      "height": "122 cm",
+      "weight": "25 kg",
+      "occupation": "Law enforcement officer, security guard, member of the Guardians of the Galaxy",
+      "groupAffiliation": "Guardians of the Galaxy; Formerly Star-Lord's unnamed commando team",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 120,
+      "firstAppearanceDate": "Jun-76",
+      "debutYear": 1976,
+      "comicStatus": "Living Characters"
+    },
+    "rogue": {
+      "name": "Rogue",
+      "fullName": "Anna Marie",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Avengers Annual #10 (1981)",
+      "placeOfBirth": "Caldecott County, Mississippi",
+      "height": "173 cm",
+      "weight": "54 kg",
+      "occupation": "Adventurer, former mechanic, waitress, terrorist",
+      "groupAffiliation": "X-Men, formerly X-Treme Sanctions Executive, X-Treme X-Men, Brotherhood of Evil Mutants",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "sabretooth": {
+      "name": "Sabretooth",
+      "fullName": "Victor Creed",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Iron Fist #14 (August, 1977)",
+      "placeOfBirth": null,
+      "height": "198 cm",
+      "weight": "171 kg",
+      "occupation": "mercenary, professional criminal, assassin, serial killer",
+      "groupAffiliation": "Weapon X, Marauders, Brotherhood of Evil Mutants",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 382,
+      "firstAppearanceDate": "Aug-77",
+      "debutYear": 1977,
+      "comicStatus": "Living Characters"
+    },
+    "sandman": {
+      "name": "Sandman",
+      "fullName": "William Baker",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #4 (September, 1963)",
+      "placeOfBirth": "Queens, New York",
+      "height": "185 cm",
+      "weight": "203 kg",
+      "occupation": "Professional Criminal",
+      "groupAffiliation": "(Formerly) Sinister Twelve, the Sinister Six, the Frightful Four, the Outlaws and the Wild Pack, reserve member of the Avengers",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "sasquatch": {
+      "name": "Sasquatch",
+      "fullName": "Walter Langkowski",
+      "publisher": "Marvel Comics",
+      "firstAppearance": null,
+      "placeOfBirth": "Edmonton, Alberta, Canada",
+      "height": "305 cm",
+      "weight": "900 kg",
+      "occupation": "Adventurer, bio-physicist, government operative; former college lecturer, professional football player",
+      "groupAffiliation": "Omega Flight; formerly Alpha Flight, Beta Flight, Gamma Flight, Howling Commandos",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "sauron": {
+      "name": "Sauron",
+      "fullName": "Sauron",
+      "publisher": "J. R. R. Tolkien",
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "279 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "scarecrow": {
+      "name": "Scarecrow",
+      "fullName": "Jonathan Crane",
+      "publisher": "DC Comics",
+      "firstAppearance": "WORLD'S FINEST COMICS #3 (Fall, 1941)",
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "63 kg",
+      "occupation": "Special Professional Criminal",
+      "groupAffiliation": "Injustice Gang",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "scarlet-spider": {
+      "name": "Scarlet Spider",
+      "fullName": "Benjamin Reilly",
+      "publisher": "Spider-Carnage",
+      "firstAppearance": "Amazing Spider-Man # 149 (as Spider-Clone); Web of Spider-Man # 117 (as Ben Reilly)",
+      "placeOfBirth": "Place of birth unknown",
+      "height": "178 cm",
+      "weight": "74 kg",
+      "occupation": "Crime-fighter",
+      "groupAffiliation": "None; formerly New Warriors",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "scarlet-witch": {
+      "name": "Scarlet Witch",
+      "fullName": "Wanda Maximoff",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Uncanny X-Men #4 (March, 1964)",
+      "placeOfBirth": "Wundagore Mountain, Transia",
+      "height": "170 cm",
+      "weight": "59 kg",
+      "occupation": "Adventurer; formerly witchcraft tutor, housewife, terrorist",
+      "groupAffiliation": "None, Formerly Avengers, Avengers West Coast, Force Works, Queen's Vengeance, Secret Defenders, Lady Liberators, Brotherhood of Evil Mutants",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "scorpion": {
+      "name": "Scorpion",
+      "fullName": "MacDonald Gargan",
+      "publisher": "Venom III",
+      "firstAppearance": "Amazing Spider-Man #19 (1964)",
+      "placeOfBirth": null,
+      "height": "211 cm",
+      "weight": "310 kg",
+      "occupation": "U.S. government agent; former professional criminal, assassin, private detective",
+      "groupAffiliation": "Avengers (Osborn's team); formerly Thunderbolts, Masters of Evil, \"Spider-Man Revenge League\"; Sinister Twelve; formerly partners with Mister Hyde and Delilah",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "sentry": {
+      "name": "Sentry",
+      "fullName": "Robert Reynolds",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Sentry #1 (September, 2000)",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "87 kg",
+      "occupation": null,
+      "groupAffiliation": "Formerly Horsemen of Death, Osborn's Avengers, Mighty Avengers, New Avengers, partner of Scout",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "shadow-king": {
+      "name": "Shadow King",
+      "fullName": "Amahl Farouk",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #117 (1979)",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "149 kg",
+      "occupation": null,
+      "groupAffiliation": "Shadow Mob; former head of the Gladiators and the Cairo?s Thieves Quarter",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 67,
+      "firstAppearanceDate": "Jan-79",
+      "debutYear": 1979,
+      "comicStatus": "Living Characters"
+    },
+    "shang-chi": {
+      "name": "Shang-Chi",
+      "fullName": "Shang-Chi",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Special Marvel Edition #15 (December, 1973)",
+      "placeOfBirth": null,
+      "height": "178 cm",
+      "weight": "79 kg",
+      "occupation": null,
+      "groupAffiliation": "MI-5, MI-6, \"Marvel Knights\", Heroes For Hire, Freelance Restorations, Si-Fan, Secret Avengers",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 296,
+      "firstAppearanceDate": "Dec-73",
+      "debutYear": 1973,
+      "comicStatus": "Living Characters"
+    },
+    "shatterstar": {
+      "name": "Shatterstar",
+      "fullName": "Gaveedra Seven",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "New Mutants #99",
+      "placeOfBirth": "Mojoworld",
+      "height": "191 cm",
+      "weight": "88 kg",
+      "occupation": "Warrior",
+      "groupAffiliation": "X-Force, Blood Cadre Alliance (former member)",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "she-hulk": {
+      "name": "She-Hulk",
+      "fullName": "Jennifer Walters",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "She-Hulk (Vol. 1) #1",
+      "placeOfBirth": "Los Angeles, California",
+      "height": "201 cm",
+      "weight": "315 kg",
+      "occupation": "Lawyer, Magistra of the Living Tribunal",
+      "groupAffiliation": "Goodman, Lieber, Kurtzberg, & Holliway; formerly Avengers, Fantastic Four, Heroes for Hire",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "shocker": {
+      "name": "Shocker",
+      "fullName": "Herman Schultz",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #46",
+      "placeOfBirth": null,
+      "height": "175 cm",
+      "weight": "79 kg",
+      "occupation": "Professional thief, hired assassin",
+      "groupAffiliation": "Formerly Masters of Evil, Sinister Syndicate, Sinister Seven, Sinister Twelve",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "sif": {
+      "name": "Sif",
+      "fullName": "Sif",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Journey into Mystery #102 (March, 1964)",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "191 kg",
+      "occupation": null,
+      "groupAffiliation": "The Gods of Asgard",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 422,
+      "firstAppearanceDate": "Mar-64",
+      "debutYear": 1964,
+      "comicStatus": "Living Characters"
+    },
+    "silk": {
+      "name": "Silk",
+      "fullName": "Cindy Moon",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man Vol 3 #4",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Vigilante, intern at Fact Channel News, adventurer; former student",
+      "groupAffiliation": "Black Cat's Gang, Fact Channel News; formerly Spider-Army, partner of Spider-Man, Ezekiel Sims",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "silver-surfer": {
+      "name": "Silver Surfer",
+      "fullName": "Norrin Radd",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four, Vol. 1 #48",
+      "placeOfBirth": "Zenn-La",
+      "height": "193 cm",
+      "weight": "101 kg",
+      "occupation": "Adventurer, formerly Galactus' Herald",
+      "groupAffiliation": "Former member of Defenders, former member of the Star Masters",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "sinestro": {
+      "name": "Sinestro",
+      "fullName": "Thaal Sinestro",
+      "publisher": "DC Comics",
+      "firstAppearance": "Green Lantern Vol 2 #7",
+      "placeOfBirth": "Korugar City, Korugar",
+      "height": "201 cm",
+      "weight": "92 kg",
+      "occupation": null,
+      "groupAffiliation": "Sinestro Corps, formerly Green Lantern Corps, Secret Society, Injustice League",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "skaar": {
+      "name": "Skaar",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": "World War Hulk #5, 2007",
+      "placeOfBirth": "Sakaar",
+      "height": "198 cm",
+      "weight": "180 kg",
+      "occupation": "Warrior",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 92,
+      "firstAppearanceDate": "Jan-08",
+      "debutYear": 2008,
+      "comicStatus": "Living Characters"
+    },
+    "snowbird": {
+      "name": "Snowbird",
+      "fullName": "Narya",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Uncanny X-Men #120",
+      "placeOfBirth": "Near Resolute Bay, Northwest Territories, Canada",
+      "height": "178 cm",
+      "weight": "49 kg",
+      "occupation": "Goddess, adventurer, former records officer",
+      "groupAffiliation": "God Squad; formerly Alpha Flight, Eskimo Gods, Royal Canadian Mounted Police, The Flight",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "solomon-grundy": {
+      "name": "Solomon Grundy",
+      "fullName": "Cyrus Gold",
+      "publisher": "DC Comics",
+      "firstAppearance": "All-American Comics #61 (October, 1944)",
+      "placeOfBirth": "Gotham City",
+      "height": "279 cm",
+      "weight": "437 kg",
+      "occupation": null,
+      "groupAffiliation": "Formerly, Injustice Society, Injustice League, the Society, Infinity, Inc; Injustice Unlimited, Black Lantern Corps",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "songbird": {
+      "name": "Songbird",
+      "fullName": "Melissa Joan Gold",
+      "publisher": "Marvel Comics",
+      "firstAppearance": null,
+      "placeOfBirth": "Shoshoni, Wyoming",
+      "height": "165 cm",
+      "weight": "65 kg",
+      "occupation": "Adventurer; former criminal and wrestler",
+      "groupAffiliation": "Formerly Thunderbolts, Masters of Evil, Unlimited Class Wrestling Federation, Grapplers",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "spawn": {
+      "name": "Spawn",
+      "fullName": "Al Simmons",
+      "publisher": "Image Comics",
+      "firstAppearance": "Spawn #1 (May, 1992)",
+      "placeOfBirth": "Detroit, Michigan (8th level of Hell after rebirth)",
+      "height": "211 cm",
+      "weight": "405 kg",
+      "occupation": null,
+      "groupAffiliation": "Eighth Circle of Hell; formerly (as Al Simmons) CIA (U.S. Security Service), U.S. Secret Service, U.S. Marine Corps",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "spectre": {
+      "name": "Spectre",
+      "fullName": "Aztar",
+      "publisher": "Aztar",
+      "firstAppearance": "More Fun Comics #52 (February, 1940)",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "spider-gwen": {
+      "name": "Spider-Gwen",
+      "fullName": "Gwen Stacy",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Edge of Spider-Verse #2",
+      "placeOfBirth": null,
+      "height": "165 cm",
+      "weight": "56 kg",
+      "occupation": null,
+      "groupAffiliation": "Warriors of the Great Web; formerly Mary Janes, Spider-Army",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "spider-man": {
+      "name": "Spider-Man",
+      "fullName": "Peter Parker",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Fantasy #15",
+      "placeOfBirth": "New York, New York",
+      "height": "178 cm",
+      "weight": "74 kg",
+      "occupation": "Freelance photographer, teacher",
+      "groupAffiliation": "Member of the Avengers, formerly member of Outlaws, alternate Fantastic Four",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 4043,
+      "firstAppearanceDate": "Aug-62",
+      "debutYear": 1962,
+      "comicStatus": "Living Characters"
+    },
+    "spider-woman": {
+      "name": "Spider-Woman",
+      "fullName": "Jessica Drew",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Marvel Spotlight #32 (February, 1977)",
+      "placeOfBirth": "London, England",
+      "height": "178 cm",
+      "weight": "59 kg",
+      "occupation": "Form agent of HYDRA, former bounty hunter, private investigator, adventurer",
+      "groupAffiliation": "Former agent of HYDRA",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "spock": {
+      "name": "Spock",
+      "fullName": "S'chn T'gai Spock",
+      "publisher": "Star Trek",
+      "firstAppearance": "Star Trek S01E01: The Man Trap",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "81 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "star-lord": {
+      "name": "Star-Lord",
+      "fullName": "Peter Jason Quill",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Marvel Preview #4 (January, 1976)",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "79 kg",
+      "occupation": "Adventurer; Royal Prince of Spartax",
+      "groupAffiliation": "Guardians of the Galaxy (leader); formerly unnamed commando team, United Front, Imperial Guard, partner of Ship, NASA",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "stardust": {
+      "name": "Stardust",
+      "fullName": null,
+      "publisher": "Marvel Comics",
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Herald of Galactus",
+      "groupAffiliation": "Heralds of Galactus ; Formerly United Front",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "starfire": {
+      "name": "Starfire",
+      "fullName": "Koriand'r",
+      "publisher": "DC Comics",
+      "firstAppearance": "DC Comics Presents #26 (October, 1980)",
+      "placeOfBirth": "Tamaran",
+      "height": "193 cm",
+      "weight": "71 kg",
+      "occupation": "Model",
+      "groupAffiliation": "Formerly R.E.B.E.L.S., Justice League of America, Teen Titans, Outsiders",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "stargirl": {
+      "name": "Stargirl",
+      "fullName": "Courtney Whitmore",
+      "publisher": "DC Comics",
+      "firstAppearance": "Stars and S.T.R.I.P.E. #0 (July, 1999)",
+      "placeOfBirth": null,
+      "height": "165 cm",
+      "weight": "62 kg",
+      "occupation": null,
+      "groupAffiliation": "Justice Society of America",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "static": {
+      "name": "Static",
+      "fullName": "Virgil Hawkins",
+      "publisher": "DC Comics",
+      "firstAppearance": "Static #1 (June, 1993)",
+      "placeOfBirth": "Paris Island, Dakota City",
+      "height": "170 cm",
+      "weight": "63 kg",
+      "occupation": "Student",
+      "groupAffiliation": "Shadow Cabinet, Heroes, Teen Titans",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "steel": {
+      "name": "Steel",
+      "fullName": "John Henry Irons",
+      "publisher": "DC Comics",
+      "firstAppearance": "Adventures of Superman #500 (1993)",
+      "placeOfBirth": "Washington, D.C.",
+      "height": "201 cm",
+      "weight": "131 kg",
+      "occupation": "Weapons designer, former steelworker",
+      "groupAffiliation": "Reserve member of the Justice League of America",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 134,
+      "firstAppearanceDate": null,
+      "debutYear": null,
+      "comicStatus": "Living Characters"
+    },
+    "steppenwolf": {
+      "name": "Steppenwolf",
+      "fullName": null,
+      "publisher": "DC Comics",
+      "firstAppearance": "The New Gods #7",
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "91 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "storm": {
+      "name": "Storm",
+      "fullName": "Ororo Munroe",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Giant-Size X-Men #1 (May, 1975)",
+      "placeOfBirth": "New York, New York",
+      "height": "180 cm",
+      "weight": "57 kg",
+      "occupation": "Adventurer",
+      "groupAffiliation": "X-Men (Jean Grey School member, leader); formerly X-Force (Strike Team); Murder Circus (brainwashed), Extinction Team, Avengers[3], Fantastic Four, X.S.E., X-Treme X-Men, Tokyo Are",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "sunspot": {
+      "name": "Sunspot",
+      "fullName": "Roberto DaCosta",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Marvel Graphic Novel #4 (October, 1982)",
+      "placeOfBirth": "Rio de Janeiro, Brazil",
+      "height": "173 cm",
+      "weight": "77 kg",
+      "occupation": "Adventurer, businessman",
+      "groupAffiliation": "Avengers; formerly X-Men, New Mutants, Young X-Men, X-Corporation (Los Angeles branch), MLF, X-Force, Fallen Angels, Hellfire Club, Bratpack",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "superboy-prime": {
+      "name": "Superboy-Prime",
+      "fullName": "Kal-El",
+      "publisher": "DC Comics",
+      "firstAppearance": "DC Comics Presents #87 (November, 1985)",
+      "placeOfBirth": "Krypton (Earth-Prime)",
+      "height": "180 cm",
+      "weight": "77 kg",
+      "occupation": null,
+      "groupAffiliation": "Formerly Black Lantern Corps, Legion of Super-Villains, Sinestro Corps",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "supergirl": {
+      "name": "Supergirl",
+      "fullName": "Kara Zor-El",
+      "publisher": "DC Comics",
+      "firstAppearance": "Superman/Batman #8 (May, 2004)",
+      "placeOfBirth": "Argo City, Krypton",
+      "height": "165 cm",
+      "weight": "54 kg",
+      "occupation": "Intern, Adventurer, Student, Crime-Fighter",
+      "groupAffiliation": "Formerly Justice League of America, Supermen of America, Justice League of Amazons, Kent Family, Superman Family, Kryptonian Science Guild, Teen Titans, Legion of Super-Heroes, Out",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "superman": {
+      "name": "Superman",
+      "fullName": "Clark Kent",
+      "publisher": "Superman Prime One-Million",
+      "firstAppearance": "ACTION COMICS #1",
+      "placeOfBirth": "Krypton",
+      "height": "191 cm",
+      "weight": "101 kg",
+      "occupation": "Reporter for the Daily Planet and novelist",
+      "groupAffiliation": "Justice League of America, The Legion of Super-Heroes (pre-Crisis as Superboy); Justice Society of America (pre-Crisis Earth-2 version); All-Star Squadron (pre-Crisis Earth-2 versi",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 2496,
+      "firstAppearanceDate": "1986, October",
+      "debutYear": 1986,
+      "comicStatus": "Living Characters"
+    },
+    "swamp-thing": {
+      "name": "Swamp Thing",
+      "fullName": "Alec Holland",
+      "publisher": "DC Comics",
+      "firstAppearance": "Swamp Thing #1 (November, 1972)",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": "Planet Elemental, former Biochemist",
+      "groupAffiliation": "formerly (Parliament of Trees; Parliament of Stones, Parliament of Flames, Parliament of Waves, and Parliament of Vapors), The Parliament of Worlds",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 309,
+      "firstAppearanceDate": "1972, November",
+      "debutYear": 1972,
+      "comicStatus": "Living Characters"
+    },
+    "t-1000": {
+      "name": "T-1000",
+      "fullName": "Cyberdyne Systems Series 1000 Terminator",
+      "publisher": "Dark Horse Comics",
+      "firstAppearance": "Terminator 2: Judgment Day",
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "146 kg",
+      "occupation": null,
+      "groupAffiliation": "Skynet",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "taskmaster": {
+      "name": "Taskmaster",
+      "fullName": "Tony Masters",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Avengers #195",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "99 kg",
+      "occupation": "Sheriff, Assassin, Mercenary; formerly Military Trainer, Combat Instructor, Head of Initiative training camp",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "tempest": {
+      "name": "Tempest",
+      "fullName": "Angel Salvadore Bohusk",
+      "publisher": "Angel Salvadore",
+      "firstAppearance": "New X-Men #118 (November, 2001)",
+      "placeOfBirth": null,
+      "height": "163 cm",
+      "weight": "54 kg",
+      "occupation": null,
+      "groupAffiliation": "Formerly New Warriors; Special Class",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "thanos": {
+      "name": "Thanos",
+      "fullName": "Thanos",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Iron Man #55",
+      "placeOfBirth": "Titan",
+      "height": "201 cm",
+      "weight": "443 kg",
+      "occupation": "Conqueror, worshiper of Death",
+      "groupAffiliation": "Zodiac (ally); formerly Infinity Watch, Defenders",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 306,
+      "firstAppearanceDate": "Feb-73",
+      "debutYear": 1973,
+      "comicStatus": "Living Characters"
+    },
+    "the-comedian": {
+      "name": "The Comedian",
+      "fullName": "Edward Morgen Blake",
+      "publisher": "DC Comics",
+      "firstAppearance": "Watchmen #1 (September, 1986)",
+      "placeOfBirth": null,
+      "height": "188 cm",
+      "weight": "101 kg",
+      "occupation": "Former Adventurer; Government Agent",
+      "groupAffiliation": "Formerly Crimebusters, Minutemen",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "thor": {
+      "name": "Thor",
+      "fullName": "Thor Odinson",
+      "publisher": "Rune King Thor",
+      "firstAppearance": "Journey into Mystery #83 (August, 1962)",
+      "placeOfBirth": "Asgard",
+      "height": "198 cm",
+      "weight": "288 kg",
+      "occupation": "King of Asgard; formerly EMS Technician; Physician",
+      "groupAffiliation": "Avengers",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 2258,
+      "firstAppearanceDate": "Nov-50",
+      "debutYear": 1950,
+      "comicStatus": "Living Characters"
+    },
+    "tigra": {
+      "name": "Tigra",
+      "fullName": "Greer Grant Nelson",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "The Cat #1",
+      "placeOfBirth": "Presumably Chicago Illinois USA",
+      "height": "178 cm",
+      "weight": "81 kg",
+      "occupation": "Laboratory assistant, model, adventurer, NYC police",
+      "groupAffiliation": "Avengers",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "toad": {
+      "name": "Toad",
+      "fullName": "Mortimer Toynbee",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "X-Men #4 (March, 1964)",
+      "placeOfBirth": "York, England",
+      "height": "175 cm",
+      "weight": "76 kg",
+      "occupation": "Former criminal",
+      "groupAffiliation": "198; (formerly) Brotherhood of Evil Mutants, Misfits; (formerly) associate of Gideon, Emma Frost",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "toxin": {
+      "name": "Toxin",
+      "fullName": "Eddie Brock",
+      "publisher": "Anti-Venom",
+      "firstAppearance": "Venom Vol 2 #17",
+      "placeOfBirth": "San Francisco, California",
+      "height": "191 cm",
+      "weight": "117 kg",
+      "occupation": "Vigilante; former symbiote hunter, shelter attendant, government operative, journalist for the Daily Globe",
+      "groupAffiliation": "Formerly; temporary partner of Agent Venom, Savage Six, Sinister Six, Revengers, former partner of Vengeance, Spider-Man, Scarlet Spider. Volunteer at F.E.A.S.T.",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "two-face": {
+      "name": "Two-Face",
+      "fullName": "Harvey Dent",
+      "publisher": "DC Comics",
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "183 cm",
+      "weight": "82 kg",
+      "occupation": "Reformed criminal; former district attorney",
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "ultron": {
+      "name": "Ultron",
+      "fullName": "Ultron",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Avengers #54 (July, 1968)",
+      "placeOfBirth": "Created in Cresskill, New Jersey",
+      "height": "206 cm",
+      "weight": "331 kg",
+      "occupation": "Mass murderer, scientist, would-be world conqueror, ruler of Phalanx",
+      "groupAffiliation": "Phalanx; formerly Sons of Yinsen, Lethal Legion, Masters of Evil",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 181,
+      "firstAppearanceDate": "Jul-68",
+      "debutYear": 1968,
+      "comicStatus": "Deceased Characters"
+    },
+    "vegeta": {
+      "name": "Vegeta",
+      "fullName": "Vegeta",
+      "publisher": "Shueisha",
+      "firstAppearance": "Dragon Ball #17",
+      "placeOfBirth": null,
+      "height": "168 cm",
+      "weight": "73 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "venom": {
+      "name": "Venom",
+      "fullName": "Eddie Brock",
+      "publisher": "Anti-Venom",
+      "firstAppearance": "(as alien costume) Secret Wars #8, (behind the scenes) Web of Spider-Man #18, (actual appearance) Amazing Spider-Man #300",
+      "placeOfBirth": "New York, New York",
+      "height": "191 cm",
+      "weight": "117 kg",
+      "occupation": "Vigilante; former journalist for the Daily Globe, government operative",
+      "groupAffiliation": "Sinister Six (formerly)",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "vision": {
+      "name": "Vision",
+      "fullName": "Vision",
+      "publisher": "Anti-Vision",
+      "firstAppearance": "Avengers Vol.1 #57, Young Avengers # 4",
+      "placeOfBirth": null,
+      "height": "191 cm",
+      "weight": "135 kg",
+      "occupation": null,
+      "groupAffiliation": "Young Avengers, formerly; Avengers, West Coast Avengers, Defenders, Queen's Vengeance",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 1007,
+      "firstAppearanceDate": "Oct-68",
+      "debutYear": 1968,
+      "comicStatus": "Living Characters"
+    },
+    "vixen": {
+      "name": "Vixen",
+      "fullName": "Mari McCabe",
+      "publisher": "DC Comics",
+      "firstAppearance": "Action Comics #521 (July, 1981)",
+      "placeOfBirth": "Zambesi",
+      "height": "175 cm",
+      "weight": "63 kg",
+      "occupation": "Former Model",
+      "groupAffiliation": "Formerly Suicide Squad, Checkmate, Ultramarines, Birds of Prey, Justice League of America",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "vulture": {
+      "name": "Vulture",
+      "fullName": "Adrian Toomes",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #2",
+      "placeOfBirth": "Staten Island, New York City",
+      "height": "180 cm",
+      "weight": "79 kg",
+      "occupation": "Professional criminal; formerly electronics engineer",
+      "groupAffiliation": "Formerly Sinister Twelve, Sinister Six",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "war-machine": {
+      "name": "War Machine",
+      "fullName": "James Rupert Rhodes",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Iron Man #118 (1979)",
+      "placeOfBirth": "Philadelphia, Pennsylvania",
+      "height": "185 cm",
+      "weight": "95 kg",
+      "occupation": "Initiative instructor, adventurer, government agent; formerly: Sentinel Squad O*N*E combat instructor, soldier, pilot",
+      "groupAffiliation": "Initiative; formerly: Sentinel Squad O*N*E, Office of National Emergency (O*N*E), Crew, Secret Defenders, Worldwatch, Stark Enterprises, Force Works, West Coast Avengers, U.S. Mari",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "wasp": {
+      "name": "Wasp",
+      "fullName": "Janet Van Dyne",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "TALES TO ASTONISH #44",
+      "placeOfBirth": "Cresskill, New Jersey",
+      "height": "163 cm",
+      "weight": "50 kg",
+      "occupation": "Adventurer, fashion designer, independently wealthy socialite",
+      "groupAffiliation": "Avengers",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "watcher": {
+      "name": "Watcher",
+      "fullName": "Uatu",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four #13 (April, 1963)",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": "The Watchers, Friend and Ally of the Fantastic Four, among other Earth heroes",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "white-canary": {
+      "name": "White Canary",
+      "fullName": null,
+      "publisher": "DC Comics",
+      "firstAppearance": "Birds of Prey #1",
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "wildfire": {
+      "name": "Wildfire",
+      "fullName": "Drake Burroughs",
+      "publisher": "DC Comics",
+      "firstAppearance": null,
+      "placeOfBirth": null,
+      "height": "0 cm",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": "Legion of Super-Heroes",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "winter-soldier": {
+      "name": "Winter Soldier",
+      "fullName": "Bucky Barnes",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Captain America Vol 5 #1 (January, 2005) (as Winter Soldier)",
+      "placeOfBirth": null,
+      "height": "175 cm",
+      "weight": "117 kg",
+      "occupation": "Adventurer; former SHIELD operative, Assassin (See Note under \"Winter Soldier\" article), Army Mascot, Student",
+      "groupAffiliation": "Black Widow (partner), Nick Fury (employer); formerly Avengers, New Avengers, Invaders, Kid Commandos, Liberty Legion, Young Allies, Crazy S.U.E.S., Captain America (partner), Falc",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "wolverine": {
+      "name": "Wolverine",
+      "fullName": "Logan",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Incredible Hulk Vol. 2 #180",
+      "placeOfBirth": "Alberta, Canada",
+      "height": "160 cm",
+      "weight": "135 kg",
+      "occupation": "Adventurer, instructor, former bartender, bouncer, spy, government operative, mercenary, soldier, sailor, miner",
+      "groupAffiliation": "X-Men, formerly Horsemen of Apocalypse, Fantastic Four, Secret Defenders, Clan Yashida, Department H, Alpha Flight, Department K, Team X, Team_Weapon_X, Devil's Brigade, Canadian A",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 3061,
+      "firstAppearanceDate": "Oct-74",
+      "debutYear": 1974,
+      "comicStatus": "Living Characters"
+    },
+    "wonder-man": {
+      "name": "Wonder Man",
+      "fullName": "Simon Williams",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "AVENGERS #9",
+      "placeOfBirth": "Paterson, New Jersey",
+      "height": "188 cm",
+      "weight": "171 kg",
+      "occupation": "Former industrialist, now stuntman, actor, adventurer",
+      "groupAffiliation": "Former ally of the original Masters of Evil, former member of the East Coast Avengers, current member of the West Coast Avengers",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "wonder-woman": {
+      "name": "Wonder Woman",
+      "fullName": "Diana Prince",
+      "publisher": "DC Comics",
+      "firstAppearance": "All-Star Comics #8 (December, 1941)",
+      "placeOfBirth": "Themyscira",
+      "height": "183 cm",
+      "weight": "74 kg",
+      "occupation": "Adventurer, Emissary to the world of Man, Protector of Paradise Island; former Goddess of Truth",
+      "groupAffiliation": "Justice League of America, Justice Society of America (pre-Crisis Earth-2 version); All-Star Squadron (pre-Crisis Earth-2 version)",
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 1231,
+      "firstAppearanceDate": "1941, December",
+      "debutYear": 1941,
+      "comicStatus": "Living Characters"
+    },
+    "ymir": {
+      "name": "Ymir",
+      "fullName": "Ymir",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "JOURNEY INTO MYSTERY #97",
+      "placeOfBirth": "Niffleheim",
+      "height": "304.8 meters",
+      "weight": "0 kg",
+      "occupation": null,
+      "groupAffiliation": null,
+      "sources": [
+        "akabab/superhero-api",
+        "fivethirtyeight/data"
+      ],
+      "comicAppearances": 30,
+      "firstAppearanceDate": "Oct-63",
+      "debutYear": 1963,
+      "comicStatus": "Living Characters"
+    },
+    "yoda": {
+      "name": "Yoda",
+      "fullName": "Yoda",
+      "publisher": "George Lucas",
+      "firstAppearance": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+      "placeOfBirth": null,
+      "height": "66 cm",
+      "weight": "17 kg",
+      "occupation": null,
+      "groupAffiliation": "Jedi Order, Jedi High Counsl, Galactic Republic",
+      "sources": [
+        "akabab/superhero-api",
+        "akabab/starwars-api"
+      ],
+      "homeworld": null,
+      "species": "yoda's species",
+      "affiliations": [
+        "Jedi Order",
+        "Jedi High Council",
+        "Galactic Republic",
+        "Grand Army of the Republic"
+      ]
+    },
+    "zatanna": {
+      "name": "Zatanna",
+      "fullName": "Zatanna Zatara",
+      "publisher": "DC Comics",
+      "firstAppearance": "Hawkman #4",
+      "placeOfBirth": null,
+      "height": "170 cm",
+      "weight": "57 kg",
+      "occupation": null,
+      "groupAffiliation": "Misty Kilgore, Seven Soldiers of Victory, Justice League, Sentinels of Magic",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "zoom": {
+      "name": "Zoom",
+      "fullName": "Hunter Zolomon",
+      "publisher": "DC Comics",
+      "firstAppearance": "Flash Secret Files #3",
+      "placeOfBirth": null,
+      "height": "185 cm",
+      "weight": "81 kg",
+      "occupation": null,
+      "groupAffiliation": "Secret Society of Super Villains, formerly Keystone Police Department, F.B.I.",
+      "sources": [
+        "akabab/superhero-api"
+      ]
+    },
+    "c-3po": {
+      "name": "C-3PO",
+      "homeworld": "tatooine",
+      "species": "droid",
+      "affiliations": [
+        "Skywalker family",
+        "Confederacy of Independent Systems",
+        "Royal House of Naboo",
+        "Galactic Republic",
+        "House of Organa"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "r2-d2": {
+      "name": "R2-D2",
+      "homeworld": "naboo",
+      "species": "droid",
+      "affiliations": [
+        "Royal House of Naboo",
+        "Galactic Republic",
+        "501st Legion",
+        "R2-D2's battle droid squadron",
+        "D-Squad"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "leia-organa": {
+      "name": "Leia Organa",
+      "homeworld": "alderaan",
+      "species": "human",
+      "affiliations": [
+        "Elder Houses",
+        "House of Organa",
+        "Galactic Empire",
+        "Imperial Senate",
+        "Alliance to Restore the Republic"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "obi-wan-kenobi": {
+      "name": "Obi-Wan Kenobi",
+      "homeworld": "stewjon",
+      "species": "human",
+      "affiliations": [
+        "Jedi Order",
+        "Jedi High Council",
+        "Galactic Republic",
+        "212th Attack Battalion",
+        "Alliance to Restore the Republic"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "anakin-skywalker": {
+      "name": "Anakin Skywalker",
+      "homeworld": "tatooine",
+      "species": "human",
+      "affiliations": [
+        "501st Legion",
+        "Sith",
+        "Galactic Empire",
+        "Imperial High Command"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "chewbacca": {
+      "name": "Chewbacca",
+      "homeworld": "kashyyyk",
+      "species": "wookiee",
+      "affiliations": [
+        "Galactic Republic",
+        "Alliance to Restore the Republic",
+        "Leia Organa's team",
+        "Pathfinders",
+        "Endor strike team"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "lando-calrissian": {
+      "name": "Lando Calrissian",
+      "homeworld": "socorro",
+      "species": "human",
+      "affiliations": [
+        "Cloud City colony",
+        "Galactic Empire",
+        "Alliance to Restore the Republic",
+        "Gold Squadron",
+        "New Republic"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "qui-gon-jinn": {
+      "name": "Qui-Gon Jinn",
+      "homeworld": "coruscant",
+      "species": "human",
+      "affiliations": [
+        "Jedi Order",
+        "Galactic Republic"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "padm-amidala": {
+      "name": "Padmé Amidala",
+      "homeworld": "naboo",
+      "species": "human",
+      "affiliations": [
+        "Apprentice Legislators",
+        "Legislative Youth Program",
+        "Royal House of Naboo",
+        "Galactic Republic",
+        "Loyalist Committee"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "mace-windu": {
+      "name": "Mace Windu",
+      "homeworld": "haruun kal",
+      "species": "human",
+      "affiliations": [
+        "Jedi Order",
+        "Jedi High Council",
+        "Jedi assault team",
+        "Mace Windu's squad",
+        "Galactic Republic"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "ki-adi-mundi": {
+      "name": "Ki-Adi-Mundi",
+      "homeworld": "cerea",
+      "species": "cerean",
+      "affiliations": [
+        "Jedi Order",
+        "Jedi High Council",
+        "Jedi assault team",
+        "Galactic Republic",
+        "Galactic Marines"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "kit-fisto": {
+      "name": "Kit Fisto",
+      "homeworld": "glee anselm",
+      "species": "nautolan",
+      "affiliations": [
+        "Jedi Order",
+        "Jedi High Council",
+        "Jedi assault team",
+        "Mace Windu's squad",
+        "Galactic Republic"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "plo-koon": {
+      "name": "Plo Koon",
+      "homeworld": "dorin",
+      "species": "kel dor",
+      "affiliations": [
+        "Jedi Order",
+        "Jedi High Council",
+        "Jedi assault team",
+        "Galactic Republic",
+        "104th Battalion"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "jango-fett": {
+      "name": "Jango Fett",
+      "homeworld": "concord dawn",
+      "species": "human",
+      "affiliations": [
+        "Confederacy of Independent Systems",
+        "Tyranus"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "shaak-ti": {
+      "name": "Shaak Ti",
+      "homeworld": "shili",
+      "species": "togruta",
+      "affiliations": [
+        "Jedi Order",
+        "Jedi High Council",
+        "Jedi assault team",
+        "Galactic Republic",
+        "Grand Army of the Republic"
+      ],
+      "sources": [
+        "akabab/starwars-api"
+      ]
+    },
+    "maria-hill": {
+      "name": "Maria Hill",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 325,
+      "firstAppearanceDate": "Apr-05",
+      "debutYear": 2005,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "wong": {
+      "name": "Wong",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 306,
+      "firstAppearanceDate": "Jul-63",
+      "debutYear": 1963,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "heimdall": {
+      "name": "Heimdall",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 270,
+      "firstAppearanceDate": "Oct-62",
+      "debutYear": 1962,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "laura-kinney": {
+      "name": "Laura Kinney",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 265,
+      "firstAppearanceDate": "Feb-04",
+      "debutYear": 2004,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "lockjaw": {
+      "name": "Lockjaw",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 255,
+      "firstAppearanceDate": "Dec-65",
+      "debutYear": 1965,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "adam-warlock": {
+      "name": "Adam Warlock",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 252,
+      "firstAppearanceDate": "Sep-67",
+      "debutYear": 1967,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "clea": {
+      "name": "Clea",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 247,
+      "firstAppearanceDate": "Nov-64",
+      "debutYear": 1964,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "sersi": {
+      "name": "Sersi",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 236,
+      "firstAppearanceDate": "Sep-76",
+      "debutYear": 1976,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "zabu": {
+      "name": "Zabu",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 234,
+      "firstAppearanceDate": "Mar-65",
+      "debutYear": 1965,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "julia-carpenter": {
+      "name": "Julia Carpenter",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 212,
+      "firstAppearanceDate": "Oct-84",
+      "debutYear": 1984,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "jane-foster": {
+      "name": "Jane Foster",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 211,
+      "firstAppearanceDate": "Sep-62",
+      "debutYear": 1962,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "colleen-wing": {
+      "name": "Colleen Wing",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 175,
+      "firstAppearanceDate": "Nov-74",
+      "debutYear": 1974,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "valeria-richards": {
+      "name": "Valeria Richards",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 171,
+      "firstAppearanceDate": "Feb-02",
+      "debutYear": 2002,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "mad-thinker": {
+      "name": "Mad Thinker",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 133,
+      "firstAppearanceDate": "Jun-63",
+      "debutYear": 1963,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "makkari": {
+      "name": "Makkari",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 131,
+      "firstAppearanceDate": "Aug-40",
+      "debutYear": 1940,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "aragorn": {
+      "name": "Aragorn",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 128,
+      "firstAppearanceDate": "Jan-68",
+      "debutYear": 1968,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "agatha-harkness": {
+      "name": "Agatha Harkness",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 122,
+      "firstAppearanceDate": "Jan-70",
+      "debutYear": 1970,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "arcade": {
+      "name": "Arcade",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 111,
+      "firstAppearanceDate": "Jan-78",
+      "debutYear": 1978,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "nico-minoru": {
+      "name": "Nico Minoru",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 105,
+      "firstAppearanceDate": "Jul-03",
+      "debutYear": 2003,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "eternity": {
+      "name": "Eternity",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 100,
+      "firstAppearanceDate": "Nov-65",
+      "debutYear": 1965,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "ghost": {
+      "name": "Ghost",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 97,
+      "firstAppearanceDate": "Jun-87",
+      "debutYear": 1987,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "attuma": {
+      "name": "Attuma",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 94,
+      "firstAppearanceDate": "Dec-64",
+      "debutYear": 1964,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "ulik": {
+      "name": "Ulik",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 91,
+      "firstAppearanceDate": "Feb-67",
+      "debutYear": 1967,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "skurge": {
+      "name": "Skurge",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 88,
+      "firstAppearanceDate": "Apr-64",
+      "debutYear": 1964,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "bastion": {
+      "name": "Bastion",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 85,
+      "firstAppearanceDate": "May-96",
+      "debutYear": 1996,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "surtur": {
+      "name": "Surtur",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 79,
+      "firstAppearanceDate": "Oct-63",
+      "debutYear": 1963,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "arnim-zola": {
+      "name": "Arnim Zola",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 76,
+      "firstAppearanceDate": "Apr-77",
+      "debutYear": 1977,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "korg": {
+      "name": "Korg",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 67,
+      "firstAppearanceDate": "Aug-62",
+      "debutYear": 1962,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "shuri": {
+      "name": "Shuri",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 65,
+      "firstAppearanceDate": "May-05",
+      "debutYear": 2005,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "rintrah": {
+      "name": "Rintrah",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 62,
+      "firstAppearanceDate": "Dec-86",
+      "debutYear": 1986,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "gilgamesh": {
+      "name": "Gilgamesh",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 59,
+      "firstAppearanceDate": "Jul-77",
+      "debutYear": 1977,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "phyla-vell": {
+      "name": "Phyla-Vell",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 56,
+      "firstAppearanceDate": "Jan-04",
+      "debutYear": 2004,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "mister-negative": {
+      "name": "Mister Negative",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 54,
+      "firstAppearanceDate": "Jun-07",
+      "debutYear": 2007,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "in-betweener": {
+      "name": "In-Betweener",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 48,
+      "firstAppearanceDate": "Oct-75",
+      "debutYear": 1975,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "malekith": {
+      "name": "Malekith",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 45,
+      "firstAppearanceDate": "Jun-84",
+      "debutYear": 1984,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "miek": {
+      "name": "Miek",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 45,
+      "firstAppearanceDate": "Apr-06",
+      "debutYear": 2006,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "arishem": {
+      "name": "Arishem",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 44,
+      "firstAppearanceDate": "Aug-76",
+      "debutYear": 1976,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "lord-chaos": {
+      "name": "Lord Chaos",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 42,
+      "firstAppearanceDate": "Dec-77",
+      "debutYear": 1977,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "elsa-bloodstone": {
+      "name": "Elsa Bloodstone",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 42,
+      "firstAppearanceDate": "Dec-01",
+      "debutYear": 2001,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "orka": {
+      "name": "Orka",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 41,
+      "firstAppearanceDate": "Mar-70",
+      "debutYear": 1970,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "ajak": {
+      "name": "Ajak",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 40,
+      "firstAppearanceDate": "Aug-76",
+      "debutYear": 1976,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "yelena-belova": {
+      "name": "Yelena Belova",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 37,
+      "firstAppearanceDate": "Mar-99",
+      "debutYear": 1999,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "master-order": {
+      "name": "Master Order",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 36,
+      "firstAppearanceDate": "Dec-77",
+      "debutYear": 1977,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "tiamut": {
+      "name": "Tiamut",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 35,
+      "firstAppearanceDate": "Dec-77",
+      "debutYear": 1977,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "mangog": {
+      "name": "Mangog",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 33,
+      "firstAppearanceDate": "Jul-68",
+      "debutYear": 1968,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "morg": {
+      "name": "Morg",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 33,
+      "firstAppearanceDate": "Aug-92",
+      "debutYear": 1992,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "druig": {
+      "name": "Druig",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 31,
+      "firstAppearanceDate": "May-77",
+      "debutYear": 1977,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "maelstrom": {
+      "name": "Maelstrom",
+      "publisher": "Marvel Comics",
+      "comicAppearances": 28,
+      "firstAppearanceDate": "Jan-81",
+      "debutYear": 1981,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "lois-lane": {
+      "name": "Lois Lane",
+      "publisher": "DC Comics",
+      "comicAppearances": 934,
+      "firstAppearanceDate": "1938, June",
+      "debutYear": 1938,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "phantom-stranger": {
+      "name": "Phantom Stranger",
+      "publisher": "DC Comics",
+      "comicAppearances": 335,
+      "firstAppearanceDate": "1952, September",
+      "debutYear": 1952,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "orion": {
+      "name": "Orion",
+      "publisher": "DC Comics",
+      "comicAppearances": 237,
+      "firstAppearanceDate": "1971, March",
+      "debutYear": 1971,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "amanda-waller": {
+      "name": "Amanda Waller",
+      "publisher": "DC Comics",
+      "comicAppearances": 222,
+      "firstAppearanceDate": "1986, November",
+      "debutYear": 1986,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "max-mercury": {
+      "name": "Max Mercury",
+      "publisher": "DC Comics",
+      "comicAppearances": 183,
+      "firstAppearanceDate": "1940, November",
+      "debutYear": 1940,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "talia-al-ghul": {
+      "name": "Talia al Ghul",
+      "publisher": "DC Comics",
+      "comicAppearances": 177,
+      "firstAppearanceDate": "1971, May",
+      "debutYear": 1971,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "desaad": {
+      "name": "DeSaad",
+      "publisher": "DC Comics",
+      "comicAppearances": 158,
+      "firstAppearanceDate": "1971, May",
+      "debutYear": 1971,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "eradicator": {
+      "name": "Eradicator",
+      "publisher": "DC Comics",
+      "comicAppearances": 126,
+      "firstAppearanceDate": "1989, May",
+      "debutYear": 1989,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "granny-goodness": {
+      "name": "Granny Goodness",
+      "publisher": "DC Comics",
+      "comicAppearances": 115,
+      "firstAppearanceDate": "1971, June",
+      "debutYear": 1971,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "zeus": {
+      "name": "Zeus",
+      "publisher": "DC Comics",
+      "comicAppearances": 115,
+      "firstAppearanceDate": "1941, December",
+      "debutYear": 1941,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "despero": {
+      "name": "Despero",
+      "publisher": "DC Comics",
+      "comicAppearances": 98,
+      "firstAppearanceDate": "1960, November",
+      "debutYear": 1960,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "merlin": {
+      "name": "Merlin",
+      "publisher": "DC Comics",
+      "comicAppearances": 92,
+      "firstAppearanceDate": "1936, February",
+      "debutYear": 1936,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "kalibak": {
+      "name": "Kalibak",
+      "publisher": "DC Comics",
+      "comicAppearances": 82,
+      "firstAppearanceDate": "1971, March",
+      "debutYear": 1971,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "circe": {
+      "name": "Circe",
+      "publisher": "DC Comics",
+      "comicAppearances": 81,
+      "firstAppearanceDate": "1988, August",
+      "debutYear": 1988,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "victor-zsasz": {
+      "name": "Victor Zsasz",
+      "publisher": "DC Comics",
+      "comicAppearances": 73,
+      "firstAppearanceDate": "1992, June",
+      "debutYear": 1992,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "mogo": {
+      "name": "Mogo",
+      "publisher": "DC Comics",
+      "comicAppearances": 72,
+      "firstAppearanceDate": "1985, May",
+      "debutYear": 1985,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "trigon": {
+      "name": "Trigon",
+      "publisher": "DC Comics",
+      "comicAppearances": 58,
+      "firstAppearanceDate": "1981, March",
+      "debutYear": 1981,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "atrocitus": {
+      "name": "Atrocitus",
+      "publisher": "DC Comics",
+      "comicAppearances": 55,
+      "firstAppearanceDate": "2008, January",
+      "debutYear": 2008,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "merlyn": {
+      "name": "Merlyn",
+      "publisher": "DC Comics",
+      "comicAppearances": 54,
+      "firstAppearanceDate": "1971, November",
+      "debutYear": 1971,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "arkillo": {
+      "name": "Arkillo",
+      "publisher": "DC Comics",
+      "comicAppearances": 51,
+      "firstAppearanceDate": "2006, May",
+      "debutYear": 2006,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "scar": {
+      "name": "Scar",
+      "publisher": "DC Comics",
+      "comicAppearances": 49,
+      "firstAppearanceDate": "2008, January",
+      "debutYear": 2008,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "hugo-strange": {
+      "name": "Hugo Strange",
+      "publisher": "DC Comics",
+      "comicAppearances": 48,
+      "firstAppearanceDate": "1940, February",
+      "debutYear": 1940,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "poseidon": {
+      "name": "Poseidon",
+      "publisher": "DC Comics",
+      "comicAppearances": 46,
+      "firstAppearanceDate": "1940, September",
+      "debutYear": 1940,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "larfleeze": {
+      "name": "Larfleeze",
+      "publisher": "DC Comics",
+      "comicAppearances": 44,
+      "firstAppearanceDate": "2008, June",
+      "debutYear": 2008,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "veronica-cale": {
+      "name": "Veronica Cale",
+      "publisher": "DC Comics",
+      "comicAppearances": 41,
+      "firstAppearanceDate": "2003, November",
+      "debutYear": 2003,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "brainiac-8": {
+      "name": "Brainiac 8",
+      "publisher": "DC Comics",
+      "comicAppearances": 38,
+      "firstAppearanceDate": "2003, July",
+      "debutYear": 2003,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "mordru": {
+      "name": "Mordru",
+      "publisher": "DC Comics",
+      "comicAppearances": 36,
+      "firstAppearanceDate": "1968, June",
+      "debutYear": 1968,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "dex-starr": {
+      "name": "Dex-Starr",
+      "publisher": "DC Comics",
+      "comicAppearances": 35,
+      "firstAppearanceDate": "2008, December",
+      "debutYear": 2008,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "prometheus": {
+      "name": "Prometheus",
+      "publisher": "DC Comics",
+      "comicAppearances": 34,
+      "firstAppearanceDate": "1998, February",
+      "debutYear": 1998,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "felicity-smoak": {
+      "name": "Felicity Smoak",
+      "publisher": "DC Comics",
+      "comicAppearances": 33,
+      "firstAppearanceDate": "1984, May",
+      "debutYear": 1984,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "hades": {
+      "name": "Hades",
+      "publisher": "DC Comics",
+      "comicAppearances": 32,
+      "firstAppearanceDate": "1941, December",
+      "debutYear": 1941,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "jinx": {
+      "name": "Jinx",
+      "publisher": "DC Comics",
+      "comicAppearances": 30,
+      "firstAppearanceDate": "1985, August",
+      "debutYear": 1985,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "nekron": {
+      "name": "Nekron",
+      "publisher": "DC Comics",
+      "comicAppearances": 29,
+      "firstAppearanceDate": "1981, June",
+      "debutYear": 1981,
+      "comicStatus": "Deceased Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "robin-hood": {
+      "name": "Robin Hood",
+      "publisher": "DC Comics",
+      "comicAppearances": 28,
+      "firstAppearanceDate": "1938, January",
+      "debutYear": 1938,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    },
+    "drax": {
+      "name": "Drax",
+      "publisher": "DC Comics",
+      "comicAppearances": 27,
+      "firstAppearanceDate": "1971, March",
+      "debutYear": 1971,
+      "comicStatus": "Living Characters",
+      "sources": [
+        "fivethirtyeight/data"
+      ]
+    }
+  }
+}

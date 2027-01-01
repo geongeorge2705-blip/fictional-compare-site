@@ -1,0 +1,86 @@
+name: Daily OpenCode + Live Data Sync & Growth Report
+
+on:
+  schedule:
+    # Runs automatically every day at 06:00 UTC (GitHub Actions free tier)
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  daily-opencode-update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install OpenCode CLI (free built-in deepseek-v4.1-flash-free)
+        run: |
+          curl -fsSL https://opencode.ai/v2/install | bash || true
+          echo "$HOME/.opencode/bin" >> "$GITHUB_PATH"
+
+      - name: Run daily live sync + OpenCode highlight cycle
+        env:
+          OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+        run: npm run daily:cycle
+
+      - name: Regenerate sitemap snapshot & validate schema
+        run: npm run sitemap && npm run validate
+
+      - name: Run unit & HTTP integration tests
+        run: npm test
+
+      - name: Check live production & publish Daily Growth Report
+        env:
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+        run: |
+          set -euo pipefail
+          HEALTH=$(curl -sf https://fictional.cloud.run/api/v1/health)
+          REPORT=$(curl -sf https://fictional.cloud.run/api/v1/status/report)
+          URL_COUNT=$(curl -sf --compressed https://fictional.cloud.run/sitemap.xml | grep -c "<url>")
+          node -e '
+            const fs = require("fs");
+            const h = JSON.parse(process.argv[1]);
+            const r = JSON.parse(process.argv[2]);
+            const p = JSON.parse(fs.readFileSync("data/live-pulse.json","utf8"));
+            const hl = p.dailyHighlight || {};
+            const summary = [
+              "## fictional Daily Growth & OpenCode Report (" + p.date + ")",
+              "- **Live Version:** `" + h.version + "` (`" + h.build + "`)",
+              "- **Coordinated With:** `" + (p.coordinatedWith || "deterministic") + "`",
+              "- **Daily Highlight:** **" + (hl.headline || "n/a") + "** — " + (hl.body || ""),
+              "- **Catalog:** " + r.catalog.characters + " characters | **" + process.argv[3] + " sitemap URLs**",
+              "- **#1 Wiki 7d:** " + (p.wikiLeaderboard[0] ? p.wikiLeaderboard[0].name + " (" + p.wikiLeaderboard[0].views7d.toLocaleString() + ")" : "n/a"),
+              "- **#1 Viral Spike:** " + (p.wikiSpikes[0] ? p.wikiSpikes[0].title + " (#" + p.wikiSpikes[0].wikiRank + ")" : "n/a"),
+              "- **RSS Feed:** https://fictional.cloud.run/feed.xml"
+            ].join("\n");
+            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary + "\n");
+            console.log(summary);
+          ' "$HEALTH" "$REPORT" "$URL_COUNT"
+          test "$URL_COUNT" -ge 1758
+          if [ -n "${ALERT_WEBHOOK_URL:-}" ]; then
+            MSG=$(node -e 'const p=JSON.parse(require("fs").readFileSync("data/live-pulse.json","utf8")); console.log(JSON.stringify({content:`fictional Daily (${p.date}): ${p.dailyHighlight?.headline||""} — ${p.dailyHighlight?.body||""} https://fictional.cloud.run`}));')
+            curl -sf -X POST -H "Content-Type: application/json" -d "$MSG" "$ALERT_WEBHOOK_URL" || true
+          fi
+
+      - name: Commit updated live-pulse.json, sitemap & daily report
+        run: |
+          if [ -n "$(git status --porcelain data/live-pulse.json docs/daily-reports sitemap.xml)" ]; then
+            git config user.name "fictional-opencode-bot"
+            git config user.email "bot@fictional.cloud.run"
+            git add data/live-pulse.json docs/daily-reports sitemap.xml
+            git commit -m "chore(daily): OpenCode + live pulse update ($(date -u +%F))"
+            git push
+          else
+            echo "No daily changes to commit."
+          fi

@@ -1,0 +1,22 @@
+{
+  "name": "fictional-compare-site",
+  "version": "4.4.0",
+  "private": true,
+  "description": "fictional v4.4.0 — Antigravity × OpenCode Daily Edition enriched with 4 verified open-source GitHub datasets (403+ characters), 5/5 live data sources, SVG share scorecards, RSS Feed, 1,760-URL SEO Sitemap & OpenAPI 3.1",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/smoke.test.mjs",
+    "validate": "node scripts/validate-schema.mjs",
+    "sitemap": "node scripts/generate-sitemap.mjs",
+    "sw:bump": "node scripts/bump-sw-version.mjs",
+    "sync:live": "node scripts/live-data-sync.mjs",
+    "sync:weekly": "node scripts/live-data-sync.mjs --weekly",
+    "sync:github": "node scripts/sync-github-sources.mjs",
+    "daily:cycle": "node scripts/daily-opencode-cycle.mjs",
+    "sync:free": "node scripts/live-data-sync.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

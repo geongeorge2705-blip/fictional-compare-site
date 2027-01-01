@@ -1,0 +1,62 @@
+{
+  "id": "/",
+  "name": "fictional — Multiverse Character Index & Compare",
+  "short_name": "fictional",
+  "description": "Compare 1,720+ fictional superheroes, villains, and icons across 12 universes with offline portraits, Canvas Battle Arena, Web Worker Monte Carlo sim, Daily Predictions, and 66 rotating Daily Facts.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0c0d0b",
+  "theme_color": "#0c0d0b",
+  "lang": "en",
+  "categories": ["entertainment", "games", "reference"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-monochrome.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "monochrome"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/og-image.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "fictional multiverse character compare & daily fact hero"
+    },
+    {
+      "src": "/hero-art.webp",
+      "sizes": "1344x756",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "fictional cosmic hero backdrop"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Compare Matchup", "short_name": "Compare", "url": "/#compare", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Browse 1,720 Icons", "short_name": "Directory", "url": "/#directory", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Daily Rankings", "short_name": "Daily", "url": "/#daily", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Battle Arena", "short_name": "Simulate", "url": "/#simulator", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

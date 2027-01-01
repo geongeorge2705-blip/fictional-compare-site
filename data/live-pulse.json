@@ -1,0 +1,532 @@
+{
+  "version": "4.3.0",
+  "mode": "weekly-deep",
+  "cost": "$0/month (zero paid API keys)",
+  "date": "2027-01-01",
+  "refreshedAt": "2027-01-01T14:24:18.298Z",
+  "nextDailyUtc": "2027-01-02T00:00:00.000Z",
+  "nextWeeklyDeepUtc": "2027-01-03T04:00:00.000Z",
+  "lastWeeklyDeepAt": "2027-01-01T14:24:18.298Z",
+  "coordinatedWith": "OpenCode (opencode/deepseek-v4.1-flash-free)",
+  "dailyHighlight": {
+    "date": "2027-01-01",
+    "headline": "Doom holds the throne. Spider-Man is climbing the wall.",
+    "body": "Doctor Doom leads with 141,805 Wikipedia reads (7d), while Spider-Man surges +32%, Wonder Woman +43%, and Iron Man +25%. Avengers: Doomsday hits #5 on Wikipedia and Satoru Gojou tops AniList with 36,426 favorites.",
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "generatedAt": "2027-01-01T14:24:19.080Z"
+  },
+  "sources": {
+    "wikimediaPageviews": {
+      "status": "live",
+      "count": 20,
+      "errors": 0
+    },
+    "wikimediaTopSpikes": {
+      "status": "live",
+      "count": 8,
+      "error": null
+    },
+    "aniListGraphQL": {
+      "status": "live",
+      "count": 10,
+      "error": null
+    },
+    "hnAlgolia": {
+      "status": "live",
+      "count": 6,
+      "error": null
+    },
+    "wikipediaFeatured": {
+      "status": "live",
+      "error": null
+    }
+  },
+  "liveFacts": [
+    {
+      "source": "Wikimedia Pageviews (Live)",
+      "tag": "Popularity",
+      "text": "Doctor Doom (Marvel) leads tracked Wikipedia interest with 141,805 reads over the last 7 days (14,361 on 2026-12-31)."
+    },
+    {
+      "source": "Wikipedia Global Top Read",
+      "tag": "Viral Spike",
+      "text": "Avengers: Doomsday surged to #5 across ALL of English Wikipedia with 274,387 reads in a single day."
+    },
+    {
+      "source": "AniList GraphQL (Live)",
+      "tag": "Anime",
+      "text": "Satoru Gojou (JUJUTSU KAISEN) holds #1 among live AniList community favorites with 36,426 votes."
+    },
+    {
+      "source": "Wikimedia 7-Day Momentum",
+      "tag": "Rising Fast",
+      "text": "Wonder Woman is climbing fastest among tracked icons (+43% Wikipedia reader momentum this week)."
+    }
+  ],
+  "wikiLeaderboard": [
+    {
+      "name": "Doctor Doom",
+      "universe": "Marvel",
+      "article": "Doctor_Doom",
+      "views7d": 141805,
+      "latestDaily": 14361,
+      "latestDate": "2026-12-31",
+      "trendPct": 2,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Doctor_Doom"
+    },
+    {
+      "name": "Spider-Man",
+      "universe": "Marvel",
+      "article": "Spider-Man",
+      "views7d": 34778,
+      "latestDaily": 5060,
+      "latestDate": "2026-12-31",
+      "trendPct": 32,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Spider-Man"
+    },
+    {
+      "name": "Iron Man",
+      "universe": "Marvel",
+      "article": "Iron_Man",
+      "views7d": 21743,
+      "latestDaily": 2669,
+      "latestDate": "2026-12-31",
+      "trendPct": 25,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Iron_Man"
+    },
+    {
+      "name": "Batman",
+      "universe": "DC",
+      "article": "Batman",
+      "views7d": 16739,
+      "latestDaily": 2304,
+      "latestDate": "2026-12-31",
+      "trendPct": 38,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Batman"
+    },
+    {
+      "name": "Deadpool",
+      "universe": "Marvel",
+      "article": "Deadpool",
+      "views7d": 16547,
+      "latestDaily": 2123,
+      "latestDate": "2026-12-31",
+      "trendPct": 39,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Deadpool"
+    },
+    {
+      "name": "Wolverine",
+      "universe": "Marvel",
+      "article": "Wolverine_(character)",
+      "views7d": 15967,
+      "latestDaily": 2188,
+      "latestDate": "2026-12-31",
+      "trendPct": 31,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Wolverine_(character)"
+    },
+    {
+      "name": "Thanos",
+      "universe": "Marvel",
+      "article": "Thanos",
+      "views7d": 15909,
+      "latestDaily": 2157,
+      "latestDate": "2026-12-31",
+      "trendPct": 25,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Thanos"
+    },
+    {
+      "name": "Superman",
+      "universe": "DC",
+      "article": "Superman",
+      "views7d": 14759,
+      "latestDaily": 1977,
+      "latestDate": "2026-12-31",
+      "trendPct": 24,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Superman"
+    },
+    {
+      "name": "Hulk",
+      "universe": "Marvel",
+      "article": "Hulk",
+      "views7d": 14060,
+      "latestDaily": 1962,
+      "latestDate": "2026-12-31",
+      "trendPct": 36,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Hulk"
+    },
+    {
+      "name": "Gandalf",
+      "universe": "Middle-earth",
+      "article": "Gandalf",
+      "views7d": 13567,
+      "latestDaily": 1749,
+      "latestDate": "2026-12-31",
+      "trendPct": 28,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Gandalf"
+    },
+    {
+      "name": "Thor",
+      "universe": "Marvel",
+      "article": "Thor_(Marvel_Comics)",
+      "views7d": 11556,
+      "latestDaily": 1393,
+      "latestDate": "2026-12-31",
+      "trendPct": 16,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)"
+    },
+    {
+      "name": "Darth Vader",
+      "universe": "Star Wars",
+      "article": "Darth_Vader",
+      "views7d": 11048,
+      "latestDaily": 1449,
+      "latestDate": "2026-12-31",
+      "trendPct": 17,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Darth_Vader"
+    },
+    {
+      "name": "Wonder Woman",
+      "universe": "DC",
+      "article": "Wonder_Woman",
+      "views7d": 9319,
+      "latestDaily": 1177,
+      "latestDate": "2026-12-31",
+      "trendPct": 43,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Wonder_Woman"
+    },
+    {
+      "name": "Goku",
+      "universe": "Anime & Manga",
+      "article": "Goku",
+      "views7d": 5565,
+      "latestDaily": 849,
+      "latestDate": "2026-12-31",
+      "trendPct": 37,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Goku"
+    },
+    {
+      "name": "Monkey D. Luffy",
+      "universe": "Anime & Manga",
+      "article": "Monkey_D._Luffy",
+      "views7d": 4763,
+      "latestDaily": 610,
+      "latestDate": "2026-12-31",
+      "trendPct": 31,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Monkey_D._Luffy"
+    },
+    {
+      "name": "Gojo Satoru",
+      "universe": "Anime & Manga",
+      "article": "Satoru_Gojo",
+      "views7d": 4557,
+      "latestDaily": 668,
+      "latestDate": "2026-12-31",
+      "trendPct": 41,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Satoru_Gojo"
+    },
+    {
+      "name": "Kratos",
+      "universe": "Gaming",
+      "article": "Kratos_(God_of_War)",
+      "views7d": 3741,
+      "latestDaily": 549,
+      "latestDate": "2026-12-31",
+      "trendPct": 41,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kratos_(God_of_War)"
+    },
+    {
+      "name": "Naruto Uzumaki",
+      "universe": "Anime & Manga",
+      "article": "Naruto_Uzumaki",
+      "views7d": 2177,
+      "latestDaily": 317,
+      "latestDate": "2026-12-31",
+      "trendPct": 38,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Naruto_Uzumaki"
+    },
+    {
+      "name": "Master Chief",
+      "universe": "Gaming",
+      "article": "Master_Chief_(Halo)",
+      "views7d": 2176,
+      "latestDaily": 308,
+      "latestDate": "2026-12-31",
+      "trendPct": 32,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Master_Chief_(Halo)"
+    },
+    {
+      "name": "Saitama",
+      "universe": "Anime & Manga",
+      "article": "Saitama_(One-Punch_Man)",
+      "views7d": 1931,
+      "latestDaily": 225,
+      "latestDate": "2026-12-31",
+      "trendPct": -2,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Saitama_(One-Punch_Man)"
+    }
+  ],
+  "wikiSpikes": [
+    {
+      "title": "Avengers: Doomsday",
+      "article": "Avengers:_Doomsday",
+      "views": 274387,
+      "wikiRank": 5,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+      "title": "Harry Potter (TV series)",
+      "article": "Harry_Potter_(TV_series)",
+      "views": 125013,
+      "wikiRank": 10,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "article": "Spider-Man:_Brand_New_Day",
+      "views": 69110,
+      "wikiRank": 25,
+      "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day"
+    },
+    {
+      "title": "List of Marvel Cinematic Universe films",
+      "article": "List_of_Marvel_Cinematic_Universe_films",
+      "views": 44727,
+      "wikiRank": 53,
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+    },
+    {
+      "title": "Avengers: Secret Wars",
+      "article": "Avengers:_Secret_Wars",
+      "views": 43708,
+      "wikiRank": 57,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
+    },
+    {
+      "title": "Harry Potter (film series)",
+      "article": "Harry_Potter_(film_series)",
+      "views": 28168,
+      "wikiRank": 119,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter_(film_series)"
+    },
+    {
+      "title": "Harry Potter",
+      "article": "Harry_Potter",
+      "views": 20037,
+      "wikiRank": 201,
+      "url": "https://en.wikipedia.org/wiki/Harry_Potter"
+    },
+    {
+      "title": "Avengers: Endgame",
+      "article": "Avengers:_Endgame",
+      "views": 18678,
+      "wikiRank": 216,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+    }
+  ],
+  "aniListTop": [
+    {
+      "name": "Satoru Gojou",
+      "favorites": 36426,
+      "series": "JUJUTSU KAISEN",
+      "url": "https://anilist.co/character/127691"
+    },
+    {
+      "name": "Levi",
+      "favorites": 35839,
+      "series": "Attack on Titan",
+      "url": "https://anilist.co/character/45627"
+    },
+    {
+      "name": "Killua Zoldyck",
+      "favorites": 31874,
+      "series": "Hunter x Hunter (2011)",
+      "url": "https://anilist.co/character/27"
+    },
+    {
+      "name": "Eren Yeager",
+      "favorites": 29575,
+      "series": "Attack on Titan",
+      "url": "https://anilist.co/character/40882"
+    },
+    {
+      "name": "Luffy Monkey",
+      "favorites": 29099,
+      "series": "ONE PIECE",
+      "url": "https://anilist.co/character/40"
+    },
+    {
+      "name": "Emilia",
+      "favorites": 27230,
+      "series": "Re:ZERO -Starting Life in Another World-",
+      "url": "https://anilist.co/character/88572"
+    },
+    {
+      "name": "Lelouch Lamperouge",
+      "favorites": 26470,
+      "series": "Code Geass: Lelouch of the Rebellion",
+      "url": "https://anilist.co/character/417"
+    },
+    {
+      "name": "L Lawliet",
+      "favorites": 25382,
+      "series": "Death Note",
+      "url": "https://anilist.co/character/71"
+    },
+    {
+      "name": "Ken Kaneki",
+      "favorites": 24694,
+      "series": "Tokyo Ghoul",
+      "url": "https://anilist.co/character/87275"
+    },
+    {
+      "name": "Mikasa Ackerman",
+      "favorites": 24124,
+      "series": "Attack on Titan",
+      "url": "https://anilist.co/character/40881"
+    }
+  ],
+  "hnStories": [
+    {
+      "title": "Japanese anime studio Khara moving to Blender",
+      "url": "https://www.blender.org/user-stories/japanese-anime-studio-khara-moving-to-blender/",
+      "points": 937,
+      "createdAt": "2019-08-16T08:45:25Z",
+      "source": "Hacker News Algolia"
+    },
+    {
+      "title": "Why are anime catgirls blocking my access to the Linux kernel?",
+      "url": "https://lock.cmpxchg8b.com/anubis.html",
+      "points": 839,
+      "createdAt": "2025-08-20T14:54:45Z",
+      "source": "Hacker News Algolia"
+    },
+    {
+      "title": "Math breakdown: Anime homing missiles",
+      "url": "https://blog.littlepolygon.com/posts/missile/",
+      "points": 705,
+      "createdAt": "2023-02-02T18:14:42Z",
+      "source": "Hacker News Algolia"
+    },
+    {
+      "title": "Redditor creates working anime QR codes using Stable Diffusion",
+      "url": "https://arstechnica.com/information-technology/2023/06/redditor-creates-working-anime-qr-codes-using-stable-diffusion/",
+      "points": 662,
+      "createdAt": "2023-06-06T19:55:58Z",
+      "source": "Hacker News Algolia"
+    },
+    {
+      "title": "Anime fans stumbled upon a mathematical proof",
+      "url": "https://www.scientificamerican.com/article/the-surprisingly-difficult-mathematical-proof-that-anime-fans-helped-solve/",
+      "points": 513,
+      "createdAt": "2025-03-06T16:37:34Z",
+      "source": "Hacker News Algolia"
+    },
+    {
+      "title": "Anime4K: Real time high quality video upscaling",
+      "url": "https://github.com/bloc97/Anime4K",
+      "points": 387,
+      "createdAt": "2019-08-14T18:52:12Z",
+      "source": "Hacker News Algolia"
+    }
+  ],
+  "wikiFeatured": {
+    "title": "York Park",
+    "extract": "York Park is an oval-shaped stadium located in the Inveresk and York Park Precinct in Launceston, Tasmania, Australia. The stadium is primarily used as an Australian rules football ground and hosts regular matches in the Australian Football League (AFL). The stadium will become t",
+    "url": "https://en.wikipedia.org/wiki/York_Park"
+  },
+  "baseUrl": "https://fictional.cloud.run",
+  "githubDatasets": {
+    "refreshedAt": "2027-01-01T14:35:19.131Z",
+    "enrichedCount": 403,
+    "reposVerified": "4/4",
+    "repos": [
+      {
+        "repo": "akabab/superhero-api",
+        "url": "https://github.com/akabab/superhero-api",
+        "license": "MIT",
+        "status": "verified",
+        "totalRecords": 563,
+        "matchedCharacters": 312,
+        "provides": "Full names, publishers, first appearances, heights/weights, occupations, team affiliations"
+      },
+      {
+        "repo": "akabab/starwars-api",
+        "url": "https://github.com/akabab/starwars-api",
+        "license": "MIT",
+        "status": "verified",
+        "totalRecords": 87,
+        "matchedCharacters": 21,
+        "provides": "Star Wars homeworlds, species, and faction affiliations"
+      },
+      {
+        "repo": "fivethirtyeight/data",
+        "url": "https://github.com/fivethirtyeight/data/tree/master/comic-characters",
+        "license": "CC BY 4.0",
+        "status": "verified",
+        "totalRecords": 23272,
+        "matchedCharacters": 151,
+        "provides": "Historical Marvel & DC comic appearance counts and debut years"
+      },
+      {
+        "repo": "manami-project/anime-offline-database",
+        "url": "https://github.com/manami-project/anime-offline-database",
+        "license": "CC BY-SA 4.0",
+        "status": "verified",
+        "latestRelease": "2026-27",
+        "publishedAt": "2026-07-04T15:39:29Z",
+        "releaseUrl": "https://github.com/manami-project/anime-offline-database/releases/tag/2026-27",
+        "provides": "Cross-referenced MAL/AniList/AniDB/Kitsu anime catalog release tracker"
+      }
+    ],
+    "topComicAppearances": [
+      {
+        "name": "Spider-Man",
+        "universe": "Marvel",
+        "appearances": 4043,
+        "debutYear": 1962
+      },
+      {
+        "name": "Captain America",
+        "universe": "Marvel",
+        "appearances": 3360,
+        "debutYear": 1941
+      },
+      {
+        "name": "Batman",
+        "universe": "DC",
+        "appearances": 3093,
+        "debutYear": 1939
+      },
+      {
+        "name": "Wolverine",
+        "universe": "Marvel",
+        "appearances": 3061,
+        "debutYear": 1974
+      },
+      {
+        "name": "Iron Man",
+        "universe": "Marvel",
+        "appearances": 2961,
+        "debutYear": 1963
+      },
+      {
+        "name": "Superman",
+        "universe": "DC",
+        "appearances": 2496,
+        "debutYear": 1986
+      },
+      {
+        "name": "Thor",
+        "universe": "Marvel",
+        "appearances": 2258,
+        "debutYear": 1950
+      },
+      {
+        "name": "Hulk",
+        "universe": "Marvel",
+        "appearances": 2017,
+        "debutYear": 1962
+      }
+    ]
+  }
+}
