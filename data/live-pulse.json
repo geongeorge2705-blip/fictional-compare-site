@@ -1,19 +1,113 @@
 {
-  "version": "4.3.0",
-  "mode": "weekly-deep",
+  "version": "4.4.0",
+  "mode": "daily-live",
   "cost": "$0/month (zero paid API keys)",
   "date": "2027-01-01",
-  "refreshedAt": "2027-01-01T14:24:18.298Z",
+  "refreshedAt": "2027-01-01T14:41:06.419Z",
   "nextDailyUtc": "2027-01-02T00:00:00.000Z",
   "nextWeeklyDeepUtc": "2027-01-03T04:00:00.000Z",
   "lastWeeklyDeepAt": "2027-01-01T14:24:18.298Z",
   "coordinatedWith": "OpenCode (opencode/deepseek-v4.1-flash-free)",
   "dailyHighlight": {
-    "date": "2027-01-01",
-    "headline": "Doom holds the throne. Spider-Man is climbing the wall.",
-    "body": "Doctor Doom leads with 141,805 Wikipedia reads (7d), while Spider-Man surges +32%, Wonder Woman +43%, and Iron Man +25%. Avengers: Doomsday hits #5 on Wikipedia and Satoru Gojou tops AniList with 36,426 favorites.",
+    "headline": "Doctor Doom Dominates as Doomsday and Gojou Top Charts",
+    "body": "Doctor Doom leads with 141,805 reads over seven days, up 2%. Spider-Man climbs 32% to 34,778, Iron Man rises 25% to 21,743. Avengers: Doomsday tops Wikipedia; Satoru Gojou leads AniList.",
     "model": "opencode/deepseek-v4.1-flash-free",
-    "generatedAt": "2027-01-01T14:24:19.080Z"
+    "generatedAt": "2027-01-01T14:41:15.290Z",
+    "date": "2027-01-01"
+  },
+  "githubDatasets": {
+    "refreshedAt": "2027-01-01T14:35:19.131Z",
+    "enrichedCount": 403,
+    "reposVerified": "4/4",
+    "repos": [
+      {
+        "repo": "akabab/superhero-api",
+        "url": "https://github.com/akabab/superhero-api",
+        "license": "MIT",
+        "status": "verified",
+        "totalRecords": 563,
+        "matchedCharacters": 312,
+        "provides": "Full names, publishers, first appearances, heights/weights, occupations, team affiliations"
+      },
+      {
+        "repo": "akabab/starwars-api",
+        "url": "https://github.com/akabab/starwars-api",
+        "license": "MIT",
+        "status": "verified",
+        "totalRecords": 87,
+        "matchedCharacters": 21,
+        "provides": "Star Wars homeworlds, species, and faction affiliations"
+      },
+      {
+        "repo": "fivethirtyeight/data",
+        "url": "https://github.com/fivethirtyeight/data/tree/master/comic-characters",
+        "license": "CC BY 4.0",
+        "status": "verified",
+        "totalRecords": 23272,
+        "matchedCharacters": 151,
+        "provides": "Historical Marvel & DC comic appearance counts and debut years"
+      },
+      {
+        "repo": "manami-project/anime-offline-database",
+        "url": "https://github.com/manami-project/anime-offline-database",
+        "license": "CC BY-SA 4.0",
+        "status": "verified",
+        "latestRelease": "2026-27",
+        "publishedAt": "2026-07-04T15:39:29Z",
+        "releaseUrl": "https://github.com/manami-project/anime-offline-database/releases/tag/2026-27",
+        "provides": "Cross-referenced MAL/AniList/AniDB/Kitsu anime catalog release tracker"
+      }
+    ],
+    "topComicAppearances": [
+      {
+        "name": "Spider-Man",
+        "universe": "Marvel",
+        "appearances": 4043,
+        "debutYear": 1962
+      },
+      {
+        "name": "Captain America",
+        "universe": "Marvel",
+        "appearances": 3360,
+        "debutYear": 1941
+      },
+      {
+        "name": "Batman",
+        "universe": "DC",
+        "appearances": 3093,
+        "debutYear": 1939
+      },
+      {
+        "name": "Wolverine",
+        "universe": "Marvel",
+        "appearances": 3061,
+        "debutYear": 1974
+      },
+      {
+        "name": "Iron Man",
+        "universe": "Marvel",
+        "appearances": 2961,
+        "debutYear": 1963
+      },
+      {
+        "name": "Superman",
+        "universe": "DC",
+        "appearances": 2496,
+        "debutYear": 1986
+      },
+      {
+        "name": "Thor",
+        "universe": "Marvel",
+        "appearances": 2258,
+        "debutYear": 1950
+      },
+      {
+        "name": "Hulk",
+        "universe": "Marvel",
+        "appearances": 2017,
+        "debutYear": 1962
+      }
+    ]
   },
   "sources": {
     "wikimediaPageviews": {
@@ -434,99 +528,5 @@
     "extract": "York Park is an oval-shaped stadium located in the Inveresk and York Park Precinct in Launceston, Tasmania, Australia. The stadium is primarily used as an Australian rules football ground and hosts regular matches in the Australian Football League (AFL). The stadium will become t",
     "url": "https://en.wikipedia.org/wiki/York_Park"
   },
-  "baseUrl": "https://fictional.cloud.run",
-  "githubDatasets": {
-    "refreshedAt": "2027-01-01T14:35:19.131Z",
-    "enrichedCount": 403,
-    "reposVerified": "4/4",
-    "repos": [
-      {
-        "repo": "akabab/superhero-api",
-        "url": "https://github.com/akabab/superhero-api",
-        "license": "MIT",
-        "status": "verified",
-        "totalRecords": 563,
-        "matchedCharacters": 312,
-        "provides": "Full names, publishers, first appearances, heights/weights, occupations, team affiliations"
-      },
-      {
-        "repo": "akabab/starwars-api",
-        "url": "https://github.com/akabab/starwars-api",
-        "license": "MIT",
-        "status": "verified",
-        "totalRecords": 87,
-        "matchedCharacters": 21,
-        "provides": "Star Wars homeworlds, species, and faction affiliations"
-      },
-      {
-        "repo": "fivethirtyeight/data",
-        "url": "https://github.com/fivethirtyeight/data/tree/master/comic-characters",
-        "license": "CC BY 4.0",
-        "status": "verified",
-        "totalRecords": 23272,
-        "matchedCharacters": 151,
-        "provides": "Historical Marvel & DC comic appearance counts and debut years"
-      },
-      {
-        "repo": "manami-project/anime-offline-database",
-        "url": "https://github.com/manami-project/anime-offline-database",
-        "license": "CC BY-SA 4.0",
-        "status": "verified",
-        "latestRelease": "2026-27",
-        "publishedAt": "2026-07-04T15:39:29Z",
-        "releaseUrl": "https://github.com/manami-project/anime-offline-database/releases/tag/2026-27",
-        "provides": "Cross-referenced MAL/AniList/AniDB/Kitsu anime catalog release tracker"
-      }
-    ],
-    "topComicAppearances": [
-      {
-        "name": "Spider-Man",
-        "universe": "Marvel",
-        "appearances": 4043,
-        "debutYear": 1962
-      },
-      {
-        "name": "Captain America",
-        "universe": "Marvel",
-        "appearances": 3360,
-        "debutYear": 1941
-      },
-      {
-        "name": "Batman",
-        "universe": "DC",
-        "appearances": 3093,
-        "debutYear": 1939
-      },
-      {
-        "name": "Wolverine",
-        "universe": "Marvel",
-        "appearances": 3061,
-        "debutYear": 1974
-      },
-      {
-        "name": "Iron Man",
-        "universe": "Marvel",
-        "appearances": 2961,
-        "debutYear": 1963
-      },
-      {
-        "name": "Superman",
-        "universe": "DC",
-        "appearances": 2496,
-        "debutYear": 1986
-      },
-      {
-        "name": "Thor",
-        "universe": "Marvel",
-        "appearances": 2258,
-        "debutYear": 1950
-      },
-      {
-        "name": "Hulk",
-        "universe": "Marvel",
-        "appearances": 2017,
-        "debutYear": 1962
-      }
-    ]
-  }
+  "baseUrl": "https://fictional.cloud.run"
 }
