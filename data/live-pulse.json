@@ -2,18 +2,18 @@
   "version": "4.4.0",
   "mode": "daily-live",
   "cost": "$0/month (zero paid API keys)",
-  "date": "2027-01-01",
-  "refreshedAt": "2027-01-01T14:41:06.419Z",
-  "nextDailyUtc": "2027-01-02T00:00:00.000Z",
+  "date": "2027-01-02",
+  "refreshedAt": "2027-01-02T06:26:32.697Z",
+  "nextDailyUtc": "2027-01-03T00:00:00.000Z",
   "nextWeeklyDeepUtc": "2027-01-03T04:00:00.000Z",
   "lastWeeklyDeepAt": "2027-01-01T14:24:18.298Z",
   "coordinatedWith": "OpenCode (opencode/deepseek-v4.1-flash-free)",
   "dailyHighlight": {
-    "headline": "Doctor Doom Dominates as Doomsday and Gojou Top Charts",
-    "body": "Doctor Doom leads with 141,805 reads over seven days, up 2%. Spider-Man climbs 32% to 34,778, Iron Man rises 25% to 21,743. Avengers: Doomsday tops Wikipedia; Satoru Gojou leads AniList.",
+    "headline": "Doctor Doom Dominates Reads as Avengers: Doomsday Spikes",
+    "body": "Doctor Doom leads with 131,656 reads over seven days, down 4%. Spider-Man rises 36% to 35,246 and Iron Man 17% to 21,438. Avengers: Doomsday #5 tops Wikipedia at 280,088 daily reads; Satoru Gojou leads AniList with 36,430 favorites.",
     "model": "opencode/deepseek-v4.1-flash-free",
-    "generatedAt": "2027-01-01T14:41:15.290Z",
-    "date": "2027-01-01"
+    "generatedAt": "2027-01-02T06:26:38.650Z",
+    "date": "2027-01-02"
   },
   "githubDatasets": {
     "refreshedAt": "2027-01-01T14:35:19.131Z",
@@ -139,22 +139,22 @@
     {
       "source": "Wikimedia Pageviews (Live)",
       "tag": "Popularity",
-      "text": "Doctor Doom (Marvel) leads tracked Wikipedia interest with 141,805 reads over the last 7 days (14,361 on 2026-12-31)."
+      "text": "Doctor Doom (Marvel) leads tracked Wikipedia interest with 131,656 reads over the last 7 days (13,166 on 2027-01-01)."
     },
     {
       "source": "Wikipedia Global Top Read",
       "tag": "Viral Spike",
-      "text": "Avengers: Doomsday surged to #5 across ALL of English Wikipedia with 274,387 reads in a single day."
+      "text": "Avengers: Doomsday surged to #5 across ALL of English Wikipedia with 280,088 reads in a single day."
     },
     {
       "source": "AniList GraphQL (Live)",
       "tag": "Anime",
-      "text": "Satoru Gojou (JUJUTSU KAISEN) holds #1 among live AniList community favorites with 36,426 votes."
+      "text": "Satoru Gojou (JUJUTSU KAISEN) holds #1 among live AniList community favorites with 36,430 votes."
     },
     {
       "source": "Wikimedia 7-Day Momentum",
       "tag": "Rising Fast",
-      "text": "Wonder Woman is climbing fastest among tracked icons (+43% Wikipedia reader momentum this week)."
+      "text": "Gojo Satoru is climbing fastest among tracked icons (+41% Wikipedia reader momentum this week)."
     }
   ],
   "wikiLeaderboard": [
@@ -162,90 +162,90 @@
       "name": "Doctor Doom",
       "universe": "Marvel",
       "article": "Doctor_Doom",
-      "views7d": 141805,
-      "latestDaily": 14361,
-      "latestDate": "2026-12-31",
-      "trendPct": 2,
+      "views7d": 131656,
+      "latestDaily": 13166,
+      "latestDate": "2027-01-01",
+      "trendPct": -4,
       "wikiUrl": "https://en.wikipedia.org/wiki/Doctor_Doom"
     },
     {
       "name": "Spider-Man",
       "universe": "Marvel",
       "article": "Spider-Man",
-      "views7d": 34778,
-      "latestDaily": 5060,
-      "latestDate": "2026-12-31",
-      "trendPct": 32,
+      "views7d": 35246,
+      "latestDaily": 5319,
+      "latestDate": "2027-01-01",
+      "trendPct": 36,
       "wikiUrl": "https://en.wikipedia.org/wiki/Spider-Man"
     },
     {
       "name": "Iron Man",
       "universe": "Marvel",
       "article": "Iron_Man",
-      "views7d": 21743,
-      "latestDaily": 2669,
-      "latestDate": "2026-12-31",
-      "trendPct": 25,
+      "views7d": 21438,
+      "latestDaily": 2803,
+      "latestDate": "2027-01-01",
+      "trendPct": 17,
       "wikiUrl": "https://en.wikipedia.org/wiki/Iron_Man"
     },
     {
       "name": "Batman",
       "universe": "DC",
       "article": "Batman",
-      "views7d": 16739,
-      "latestDaily": 2304,
-      "latestDate": "2026-12-31",
-      "trendPct": 38,
+      "views7d": 17177,
+      "latestDaily": 2571,
+      "latestDate": "2027-01-01",
+      "trendPct": 37,
       "wikiUrl": "https://en.wikipedia.org/wiki/Batman"
     },
     {
       "name": "Deadpool",
       "universe": "Marvel",
       "article": "Deadpool",
-      "views7d": 16547,
-      "latestDaily": 2123,
-      "latestDate": "2026-12-31",
-      "trendPct": 39,
+      "views7d": 16816,
+      "latestDaily": 2455,
+      "latestDate": "2027-01-01",
+      "trendPct": 37,
       "wikiUrl": "https://en.wikipedia.org/wiki/Deadpool"
     },
     {
       "name": "Wolverine",
       "universe": "Marvel",
       "article": "Wolverine_(character)",
-      "views7d": 15967,
-      "latestDaily": 2188,
-      "latestDate": "2026-12-31",
-      "trendPct": 31,
+      "views7d": 15914,
+      "latestDaily": 2105,
+      "latestDate": "2027-01-01",
+      "trendPct": 27,
       "wikiUrl": "https://en.wikipedia.org/wiki/Wolverine_(character)"
     },
     {
       "name": "Thanos",
       "universe": "Marvel",
       "article": "Thanos",
-      "views7d": 15909,
-      "latestDaily": 2157,
-      "latestDate": "2026-12-31",
-      "trendPct": 25,
+      "views7d": 15686,
+      "latestDaily": 1938,
+      "latestDate": "2027-01-01",
+      "trendPct": 17,
       "wikiUrl": "https://en.wikipedia.org/wiki/Thanos"
     },
     {
       "name": "Superman",
       "universe": "DC",
       "article": "Superman",
-      "views7d": 14759,
-      "latestDaily": 1977,
-      "latestDate": "2026-12-31",
-      "trendPct": 24,
+      "views7d": 14830,
+      "latestDaily": 2147,
+      "latestDate": "2027-01-01",
+      "trendPct": 29,
       "wikiUrl": "https://en.wikipedia.org/wiki/Superman"
     },
     {
       "name": "Hulk",
       "universe": "Marvel",
       "article": "Hulk",
-      "views7d": 14060,
-      "latestDaily": 1962,
-      "latestDate": "2026-12-31",
-      "trendPct": 36,
+      "views7d": 14190,
+      "latestDaily": 2002,
+      "latestDate": "2027-01-01",
+      "trendPct": 30,
       "wikiUrl": "https://en.wikipedia.org/wiki/Hulk"
     },
     {
@@ -262,30 +262,30 @@
       "name": "Thor",
       "universe": "Marvel",
       "article": "Thor_(Marvel_Comics)",
-      "views7d": 11556,
-      "latestDaily": 1393,
-      "latestDate": "2026-12-31",
-      "trendPct": 16,
+      "views7d": 11075,
+      "latestDaily": 1338,
+      "latestDate": "2027-01-01",
+      "trendPct": 11,
       "wikiUrl": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)"
     },
     {
       "name": "Darth Vader",
       "universe": "Star Wars",
       "article": "Darth_Vader",
-      "views7d": 11048,
-      "latestDaily": 1449,
-      "latestDate": "2026-12-31",
-      "trendPct": 17,
+      "views7d": 10989,
+      "latestDaily": 1593,
+      "latestDate": "2027-01-01",
+      "trendPct": 18,
       "wikiUrl": "https://en.wikipedia.org/wiki/Darth_Vader"
     },
     {
       "name": "Wonder Woman",
       "universe": "DC",
       "article": "Wonder_Woman",
-      "views7d": 9319,
-      "latestDaily": 1177,
-      "latestDate": "2026-12-31",
-      "trendPct": 43,
+      "views7d": 9429,
+      "latestDaily": 1339,
+      "latestDate": "2027-01-01",
+      "trendPct": 25,
       "wikiUrl": "https://en.wikipedia.org/wiki/Wonder_Woman"
     },
     {
@@ -363,118 +363,118 @@
     {
       "title": "Avengers: Doomsday",
       "article": "Avengers:_Doomsday",
-      "views": 274387,
+      "views": 280088,
       "wikiRank": 5,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
       "title": "Harry Potter (TV series)",
       "article": "Harry_Potter_(TV_series)",
-      "views": 125013,
-      "wikiRank": 10,
+      "views": 145876,
+      "wikiRank": 11,
       "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
     },
     {
       "title": "Spider-Man: Brand New Day",
       "article": "Spider-Man:_Brand_New_Day",
-      "views": 69110,
-      "wikiRank": 25,
+      "views": 77556,
+      "wikiRank": 33,
       "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day"
     },
     {
       "title": "List of Marvel Cinematic Universe films",
       "article": "List_of_Marvel_Cinematic_Universe_films",
-      "views": 44727,
-      "wikiRank": 53,
+      "views": 47801,
+      "wikiRank": 73,
       "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
     },
     {
       "title": "Avengers: Secret Wars",
       "article": "Avengers:_Secret_Wars",
-      "views": 43708,
-      "wikiRank": 57,
+      "views": 45176,
+      "wikiRank": 83,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
     },
     {
       "title": "Harry Potter (film series)",
       "article": "Harry_Potter_(film_series)",
-      "views": 28168,
-      "wikiRank": 119,
+      "views": 29471,
+      "wikiRank": 178,
       "url": "https://en.wikipedia.org/wiki/Harry_Potter_(film_series)"
     },
     {
       "title": "Harry Potter",
       "article": "Harry_Potter",
-      "views": 20037,
-      "wikiRank": 201,
+      "views": 20680,
+      "wikiRank": 278,
       "url": "https://en.wikipedia.org/wiki/Harry_Potter"
     },
     {
       "title": "Avengers: Endgame",
       "article": "Avengers:_Endgame",
-      "views": 18678,
-      "wikiRank": 216,
+      "views": 18563,
+      "wikiRank": 342,
       "url": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
     }
   ],
   "aniListTop": [
     {
       "name": "Satoru Gojou",
-      "favorites": 36426,
+      "favorites": 36430,
       "series": "JUJUTSU KAISEN",
       "url": "https://anilist.co/character/127691"
     },
     {
       "name": "Levi",
-      "favorites": 35839,
+      "favorites": 35834,
       "series": "Attack on Titan",
       "url": "https://anilist.co/character/45627"
     },
     {
       "name": "Killua Zoldyck",
-      "favorites": 31874,
+      "favorites": 31876,
       "series": "Hunter x Hunter (2011)",
       "url": "https://anilist.co/character/27"
     },
     {
       "name": "Eren Yeager",
-      "favorites": 29575,
+      "favorites": 29569,
       "series": "Attack on Titan",
       "url": "https://anilist.co/character/40882"
     },
     {
       "name": "Luffy Monkey",
-      "favorites": 29099,
+      "favorites": 29104,
       "series": "ONE PIECE",
       "url": "https://anilist.co/character/40"
     },
     {
       "name": "Emilia",
-      "favorites": 27230,
+      "favorites": 27229,
       "series": "Re:ZERO -Starting Life in Another World-",
       "url": "https://anilist.co/character/88572"
     },
     {
       "name": "Lelouch Lamperouge",
-      "favorites": 26470,
+      "favorites": 26471,
       "series": "Code Geass: Lelouch of the Rebellion",
       "url": "https://anilist.co/character/417"
     },
     {
       "name": "L Lawliet",
-      "favorites": 25382,
+      "favorites": 25377,
       "series": "Death Note",
       "url": "https://anilist.co/character/71"
     },
     {
       "name": "Ken Kaneki",
-      "favorites": 24694,
+      "favorites": 24690,
       "series": "Tokyo Ghoul",
       "url": "https://anilist.co/character/87275"
     },
     {
       "name": "Mikasa Ackerman",
-      "favorites": 24124,
+      "favorites": 24122,
       "series": "Attack on Titan",
       "url": "https://anilist.co/character/40881"
     }
@@ -524,9 +524,9 @@
     }
   ],
   "wikiFeatured": {
-    "title": "York Park",
-    "extract": "York Park is an oval-shaped stadium located in the Inveresk and York Park Precinct in Launceston, Tasmania, Australia. The stadium is primarily used as an Australian rules football ground and hosts regular matches in the Australian Football League (AFL). The stadium will become t",
-    "url": "https://en.wikipedia.org/wiki/York_Park"
+    "title": "History of education in Wales (1870–1939)",
+    "extract": "Education was expanded greatly in Wales, a country in the United Kingdom, between the passage of the Elementary Education Act 1870 and the outbreak of the Second World War. This included the development of compulsory and publicly funded education, the creation of a national admin",
+    "url": "https://en.wikipedia.org/wiki/History_of_education_in_Wales_(1870%E2%80%931939)"
   },
   "baseUrl": "https://fictional.cloud.run"
 }
